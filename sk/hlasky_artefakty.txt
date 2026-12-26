@@ -1,0 +1,122 @@
+# artifact.c
+You are blasted by %s power!=>Zasiahla ťa moc {1g}!
+%s your grasp!=>{^1} sa ti vyšmykol[1] z ruky!
+%s beyond your control!=>{^1} sa ti vymyká spod kontroly!
+Artifacts=>Artefakty
+The magic-absorbing blade probes you!=>Čepeľ pohlcujúca mágiu ťa skúma!
+The magic-absorbing blade probes %s!=>Čepeľ pohlcujúca mágiu skúma {1a}!
+The magic-absorbing blade stuns you!=>Čepeľ pohlcujúca mágiu ťa omráčila!
+The magic-absorbing blade stuns %s!=>Čepeľ pohlcujúca mágiu omráčila {1a}!
+The magic-absorbing blade scares you!=>Čepeľ pohlcujúca mágiu ťa vystrašila!
+The magic-absorbing blade scares %s!=>Čepeľ pohlcujúca mágiu vystrašila {1a}!
+The magic-absorbing blade cancels you!=>Čepeľ pohlcujúca mágiu ťa zbavila mágie!
+The magic-absorbing blade cancels %s!=>Čepeľ pohlcujúca mágiu zbavila {1a} mágie!
+The magic-absorbing blade prods you!=>Čepeľ pohlcujúca mágiu do teba pichla!
+The magic-absorbing blade prods %s!=>Čepeľ pohlcujúca mágiu pichla do {1g}!
+The magic-absorbing blade amazes you!=>Čepeľ pohlcujúca mágiu ťa ohromila!
+The magic-absorbing blade amazes %s!=>Čepeľ pohlcujúca mágiu ohromila {1a}!
+The magic-absorbing blade tickles you!=>Čepeľ pohlcujúca mágiu ťa pošteklila!
+The magic-absorbing blade tickles %s!=>Čepeľ pohlcujúca mágiu pošteklila {1a}!
+The magic-absorbing blade purges you!=>Čepeľ pohlcujúca mágiu ťa prečistila!
+The magic-absorbing blade purges %s!=>Čepeľ pohlcujúca mágiu prečistila {1a}!
+You lose magical energy!=>Strácaš čarovnú energiu!
+You absorb magical energy!=>Pohlcuješ čarovnú energiu!
+The probe is insightful.=>Skúmanie ti prinieslo poznanie.
+The prod is insightful.=>Pichnutie ti prinieslo poznanie.
+You resist!=>Odolal[u] si!
+You are stunned and confused!=>Si omráčen[uý] a zmäten[uý]!
+You are stunned.=>Si omráčen[uý].
+You are confused.=>Si zmäten[uý].
+%s is stunned and confused!=>{^1} je omráčen[1ý] a zmäten[1ý]!
+%s is stunned.=>{^1} je omráčen[1ý].
+%s is confused.=>{^1} je zmäten[1ý].
+The fiery blade hits %s.=>Ohnivá čepeľ zasiahla {1a}.
+The fiery blade hits you.=>Ohnivá čepeľ ťa zasiahla.
+The fiery blade vaporizes part of %s!=>Ohnivá čepeľ vyparila časť {1g}!
+The fiery blade vaporizes part of you!=>Ohnivá čepeľ vyparila časť z teba!
+The fiery blade burns %s!=>Ohnivá čepeľ popálila {1a}!
+The fiery blade burns you!=>Ohnivá čepeľ ťa popálila!
+You slice %s wide open!=>Rozpáral[u] si {1a}!
+You slice deeply into %s!=>Zasekol[u] si hlboko do {1g}!
+The ice-cold blade hits %s.=>Ľadová čepeľ zasiahla {1a}.
+The ice-cold blade hits you.=>Ľadová čepeľ ťa zasiahla.
+The ice-cold blade freezes %s!=>Ľadová čepeľ mrazí {1a}!
+The ice-cold blade freezes you!=>Ľadová čepeľ ťa mrazí!
+The massive hammer hits %s.=>Mohutné kladivo zasiahlo {1a}.
+The massive hammer hits you.=>Mohutné kladivo ťa zasiahlo.
+The massive hammer hits!  Lightning strikes %s!=>Mohutné kladivo zasiahlo cieľ!  Do {1g} udrel blesk!
+The massive hammer hits!  Lightning strikes you!=>Mohutné kladivo zasiahlo cieľ!  Udrel do teba blesk!
+Somehow, you miss %s wildly.=>Akýmsi zázrakom si {1a} úplne minul[u].
+The imaginary widget hits %s.=>Vymyslená vecička zasiahla {1a}.
+The imaginary widget hits you.=>Vymyslená vecička ťa zasiahla.
+Somehow, %s misses wildly.=>Akýmsi zázrakom {1} úplne minul[1] cieľ.
+The imaginary widget hits!  A hail of magic missiles strikes %s!=>Vymyslená vecička zasiahla cieľ!  Na {1a} dopadla spŕška čarovných striel!
+The imaginary widget hits!  A hail of magic missiles strikes you!=>Vymyslená vecička zasiahla cieľ!  Dopadla na teba spŕška čarovných striel!
+%s slices through %s %s.=>{^1} preletel[1] cez {3a} {2g}.
+Good job Henry, but that wasn't Anne.=>Dobrá práca, Henrich, ale to nebola Anna.
+Somehow, %s misses you wildly.=>Akýmsi zázrakom ťa {1} úplne minul[1].
+%s slices through your %s.=>{^1} ti preletel[1] cez {2a}.
+The razor-sharp blade cuts %s in half!=>Čepeľ ostrá ako britva preťala {1a} napoly!
+%s cuts deeply into you!=>{^1} do teba hlboko zasekol[1]!
+The razor-sharp blade cuts deeply into you!=>Čepeľ ostrá ako britva sa ti hlboko zasekla do tela!
+The razor-sharp blade cuts you in half!=>Čepeľ ostrá ako britva ťa preťala napoly!
+%s beheads %s!=>{^1} odsekol[1] {2d} hlavu!
+%s decapitates %s!=>{^1} pripravil[1] {2a} o hlavu!
+%s beheads you!=>{^1} ti odsekol[1] hlavu!
+%s decapitates you!=>{^1} ťa pripravil[1] o hlavu!
+The %s blade draws the animating force from %s!=>Silu {z:2g} vysáva %{=fs}1$s čepeľ!
+The %s blade draws the life from %s!=>Život {z:2g} vysáva %{=fs}1$s čepeľ!
+%s draws the animating force from %s!=>{^1} vysáva {z:2g} silu!
+%s draws the life from %s!=>{^1} vysáva {z:2g} život!
+You feel a surge of power, but nothing seems to happen.=>Zaplavila ťa vlna moci, no zdá sa, že sa nič nedeje.
+You feel an unholy blade drain your animating force!=>Cítiš, ako ti bezbožná čepeľ vysáva silu!
+You feel an unholy blade drain your life!=>Cítiš, ako ti bezbožná čepeľ vysáva život!
+You feel an object drain your animating force!=>Cítiš, ako ti nejaká vec vysáva silu!
+You feel an object drain your life!=>Cítiš, ako ti nejaká vec vysáva život!
+The %s blade drains your animating force!=>Silu ti vysáva %{=fs}1$s čepeľ!
+The %s blade drains your life!=>Život ti vysáva %{=fs}1$s čepeľ!
+%s drains your animating force!=>{^1} ti vysáva silu!
+%s drains your life!=>{^1} ti vysáva život!
+You feel re-energized.=>Cítiš príval novej energie.
+You feel slightly better.=>Cítiš sa o čosi lepšie.
+Open a portal to which dungeon?=>Do ktorého podzemia otvoriť portál?
+You are surrounded by a shimmering sphere!=>Obklopila ťa trblietavá guľa!
+You feel weightless for a moment.=>Na chvíľu máš pocit beztiaže.
+It is lit here now.=>Teraz je tu svetlo.
+The demon disappears in a cloud of brimstone!=>Démon zmizol v oblaku síry!
+The demons disappear in a cloud of brimstone!=>Démoni zmizli v oblaku síry!
+Most of the demons disappear in a cloud of brimstone!=>Väčšina démonov zmizla v oblaku síry!
+Some of the demon disappears in a cloud of brimstone!=>Časť démona zmizla v oblaku síry!
+Some of the demons disappear in a cloud of brimstone!=>Niektorí démoni zmizli v oblaku síry!
+You feel that %s %s ignoring you.=>Cítiš, že ťa {1} ignoruje.
+You feel drained...=>Cítiš, ako z teba uniká život...
+You feel like a rabble-rouser.=>Pripadáš si ako burič.
+You feel the tension decrease around you.=>Cítiš, ako napätie okolo teba klesá.
+Your body seems to unfade...=>Zdá sa, že tvoje telo je zase viditeľné...
+%s whisper:=>{^1} šepkajú:
+%s whispers:=>{^1} šepká:
+%s is quivering.=>{^1} sa chveje.
+%s is flickering.=>{^1} bliká.
+%s is glimmering.=>{^1} sa mihoce.
+%s is gleaming.=>{^1} žiari.
+%s to the %s.=>{^1} padá na {2a}.
+%s flickers %s!=>Okolo {1g} bliká %{=ns}2$s svetlo!
+%s flickers %s.=>Okolo {1g} bliká %{=ns}2$s svetlo.
+%s glimmers %s!=>Okolo {1g} sa mihoce %{=ns}2$s svetlo!
+%s glimmers %s.=>Okolo {1g} sa mihoce %{=ns}2$s svetlo.
+%s gleams %s!=>Okolo {1g} jasne žiari %{=ns}2$s svetlo!
+%s gleams %s.=>Okolo {1g} jasne žiari %{=ns}2$s svetlo.
+%s quivers slightly.=>{^1} sa mierne chveje.
+%s stops quivering.=>{^1} sa prestal[1] chvieť.
+%s stops flickering.=>{^1} prestal[1] blikať.
+%s stops glimmering.=>{^1} sa prestal[1] mihotať.
+%s stops gleaming.=>{^1} prestal[1] žiariť.
+You can't handle %s anymore!=>{^1a} už neudržíš!
+You can't handle %s!=>{^1a} neudržíš!
+The Key feels cool.=>Kľúč je na dotyk chladný.
+The Key feels slightly warm.=>Kľúč je na dotyk trochu teplý.
+The Key feels warm.=>Kľúč je na dotyk teplý.
+The Key feels very warm.=>Kľúč je na dotyk veľmi teplý.
+The Key feels hot!=>Kľúč je na dotyk horúci!
+The Key feels very hot!=>Kľúč je na dotyk veľmi horúci!
+The Key feels like fire!=>Kľúč páli ako oheň!

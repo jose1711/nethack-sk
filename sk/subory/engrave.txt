@@ -1,0 +1,89 @@
+# Náhodné nápisy na zemi, slovenská verzia engrave.txt.
+# "Elbereth" hra porovnáva a "Vlad was here" a "ad aerarium" píše mklev.c
+# na políčka s pascou: všetky tri ostávajú, ako sú.
+#
+Elbereth
+# nápisy pri pasciach
+Vlad was here
+ad aerarium
+
+# prešmyčky a iné známe nápisy
+Elberec
+Galadriel
+Bol tu Kilroy
+Frodo žije
+
+# Cesta do stredu Zeme
+A.S. ->
+<- A.S.
+# Adventure
+Hore schodmi to nevynesieš
+# Peklo
+Lasciate ogni speranza o voi ch'entrate.
+# Väzeň
+Vy Tajte
+# Posledné Božie posolstvo stvoreniu (Douglas Adams)
+Ospravedlňujeme sa za spôsobené ťažkosti.
+# Thriller
+Do videnia budúcu stredu
+# Smokey Stover
+notary sojak
+
+Chceš sa pobaviť? Volaj 8?7-5309
+# rôzne zoologické záhrady
+Nekŕmte zvieratá, prosím.
+# palindróm
+Jeleňovi pivo nelej.
+# Siskel a Ebert
+Dva palce hore!
+# prvý program v jazyku C
+Ahoj, svet!
+# AOL
+Máš poštu!
+# Clueless
+To určite!
+# Dr. Who
+ZLÝ VLK
+
+# pouličný gang
+Aúúú!  Vlkolaci z Yendoru!
+
+# stratégia
+Kop pre víťazstvo!
+
+# Pompeje
+Bol tu Gaius Julius Primigenius.  Prečo ideš neskoro?
+
+# užitočné rady
+Tadiaľto nechoď
+Choď doľava --->
+<--- Choď doprava
+Tu je krížikom označené miesto
+X <--- Si tu.
+Tu žijú draci
+Ulož si hru a choď si spraviť úlohy!
+Bývala tu diera.  Už je preč.
+Vibrujúce políčko
+Toto je jama!
+Toto nie je podzemie, ktoré hľadáš.
+Pozor, za tými dverami je gnóm s prútikom smrti!
+
+# žarty
+Toto políčko je zámerne prázdne.
+
+# vikingské graffiti
+Tieto runy vytesal Haermund Tvrdá sekera
+
+# reklama
+Potrebuješ svetlo?  Navštív pobočku Izchakovho obchodu so svetlom v Banskom meste!
+Hady v Astrálnej sfére – čoskoro v podzemí blízko teba
+Si miliónty návštevník tohto miesta!  Počkaj 200 ťahov na svoj prútik želaní.
+
+# DnD
+Pozor, výbušné runy!
+
+# Šepot podzemia, Ben Aaronovitch
+Ak dokážeš prečítať tieto slová, patríš medzi čudákov a najskôr aj medzi mŕtvych.
+
+# Portal
+Torta je lož

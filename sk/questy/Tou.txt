@@ -1,0 +1,231 @@
+#1
+[Vojdi do sídla Cechu zlodejov a získaj od majstra zlodejov Platinovú kartu Yendorian Express.]
+#2
+"Áno, odkedy som ťa naposledy videl, je z teba skvel%{u:ý|á} %c.
+
+"Žiaľ, tu v Ankh-Morporku sa veci nemajú najlepšie.  Vymenovali nového
+majstra zlodejov a ten usporiadal večeru, aby spoznal ostatných
+predstaviteľov mesta.  Pri dverách sa mi jeden z jeho pohonkov
+ponúkol, že mi postráži peňaženku.
+
+"Viem, čo si myslíš:  'Aké milé!'  Ukázalo sa však, že aj v Cechu
+zlodejov sú ľudia, ktorým sa nedá veriť.  V peňaženke som mal – veď
+vieš, že Kráľovská mincovňa skúša kreditné karty, aby sme nemuseli
+nosiť vrecia zlata?  Väčšina prototypov nefungovala a hodí sa len na
+otváranie zámkov.  Táto, Platinová karta Yendorian Express, je
+jedinečná.  Zverili ju mne, lebo v Ankh-Morporku najviac míňam a
+najčastejšie ma prepadnú.  Keď som však peňaženku dostal späť,
+Karta chýbala.  Obrátil som sa na Patricija a ten povedal, že vec
+spadá pod doktrínu _detectores custodes_.
+
+"Sme presvedčení, že Kartu má majster zlodejov a že sa zavrel
+v sídle Cechu zlodejov.  S mocou Platinovej karty
+Yendorian Express sú zlodeji drzejší než kedykoľvek predtým.
+Občania sa boja a turistický ruch upadá.  Potrebujeme niekoho, kto
+nájde cestu do sídla Cechu zlodejov a Kartu získa späť skôr,
+než tu neostane ani jeden turista!
+
+"Tak čo, %p, si pripraven%{u:ý|á} na malú obchádzku?"
+#3
+[Nie si dosť %a.  Vráť sa, keď budeš.]
+#4
+"Ach, %p, neostal%{u:|a} si vern%{u:ý|á} tomu, čo znamená byť %a.  Vieš,
+že keď schádzaš z cesty, %d nemá radosť.  Takto sa na majstra
+zlodejov v žiadnom prípade pustiť nemôžeš!
+
+"Vráť sa do podzemia.  Popracuj na sebe.  Príď, keď budeš naozaj
+%a, a porozprávame sa."
+#5
+[Vráť sa, keď z teba bude %R.]
+#6
+"%p, zatiaľ si stále len %r.  Nemyslím si, že si už
+na majstra zlodejov pripraven%{u:ý|á}.
+
+"Pokračuj vo svojom zájazde.  Objavuj.  Foť.  Uč sa.  Vráť sa,
+keď z teba bude %R, a možno budeš mať šancu.
+Majster zlodejov tu bude aj potom, keď budeš pripraven%{u:ý|á}."
+#7
+"Twoflowera som zmlátil poriadne a teba zmlátim ešte viac, %p."
+#8
+"Tu ti nepomôže ani %d."
+#9
+"Pros o milosť a možno zvážim, či porozmýšľam, že ťa budem šetriť."
+#10
+"Mohol z teba byť dobrý zlodej, keby si len nebol%{u:|a} %a, dočerta."
+#11
+"Napíš si pohľadnice, %p.  Tvoj zájazd sa tu končí."
+#12
+"To mi Twoflower nemohol poslať na zmlátenie niečo lepšie?  Veď si len %c!"
+#13
+"S Platinovou kartou Yendorian Express narobím taký účet, že Ankh-Morpork skrachuje."
+#14
+"Majstra zlodejov nikto neporazí.  NIKTO!"
+#15
+"Chudák naivný Twoflower.  Poslal ťa, aby si ma pekne poprosil%{u:|a} o Platinovú kartu Yendorian Express?"
+#16
+"Ako sa píše %p?  Nech to na tvojom hrobe máme bez chyby."
+#17
+"Kto by si bol pomyslel, že majster zlodejov bude taký zločinec!"
+#18
+"Cestou do sídla Cechu zlodejov dávaj pozor na pasce.  Niektoré sú tu ešte od Vojen mágov!"
+#19
+"Získaj späť Platinovú kartu Yendorian Express a azda sa mi podarí zrušiť platby majstra zlodejov."
+#20
+"Keď nebudeš vedieť ako ďalej, skús sa modliť k %{d:bohu|bohyni} %d{d}.  Nálady to má rozmarné, ale turistom to občas pomôže."
+#21
+"Majstra zlodejov musíš poraziť, inak príde sem za tebou!"
+#22
+"Ak sa ti podarí Platinovú kartu Yendorian Express majstrovi zlodejov vytrhnúť, možno ti pomôže poraziť ho."
+#23
+"Ponáhľaj sa, %p!  Všetci sa na teba spoliehame."
+#24
+"Viem, že ma nesklameš, %p!"
+#25
+"Ostaň %a.  Pamätaj, turisti sa nestavajú na nijakú stranu, turisti stavajú statívy."
+#26
+"Ak ti bude niekto robiť problémy, pamätaj: s úsmevom sa dostaneš ďaleko."
+#27
+[Si späť v Ankh-Morporku, no stále je tu zlovestné ticho.]
+#28
+Prichádzaš k sebe a hľadíš na dôverne známe pamätihodnosti
+Ankh-Morporku.  S úľavou vzdycháš a nasávaš znečistený vzduch.
+
+Toto však nie je Ankh-Morpork, aký si pamätáš.  Ulice sú... tiché?
+Dvere sa zatvárajú, záclony sa mykajú a zopár obyvateľov nervózne
+pobehuje, no nepočuť ani predavačov, ako vychvaľujú svoje pochybné
+mäsové koláče, ani nákladné člny, ako sa predierajú po rieke.
+Závan zhnitej kapusty naznačuje, že o polia za mestom sa nikto
+poriadne nestará.
+
+Niečo tu nesedí.  Azda je to všetko len nejaké nedorozumenie.
+Twoflower to dá do poriadku, len čo ho nájdeš.
+#29
+Si späť v brlohu majstra zlodejov.
+#30
+Cítiš, že Platinová karta Yendorian Express je nablízku.
+#31
+Tentoraz Platinovú kartu Yendorian Express určite nájdeš!
+#32
+[Dvíhaš Platinovú kartu Yendorian Express a cítiš spokojnosť.  A teraz ju vrátiť Twoflowerovi.]
+#33
+Keď dvíhaš Platinovú kartu Yendorian Express, napĺňa ťa hlboká spokojnosť.
+To pôjde!  Radšej ju čo najskôr vráť Twoflowerovi.
+#34
+"Gehennom za 5 zorkmidov na deň – skôr za 500, ak sa pýtaš mňa."
+#35
+"Nevieš, kde by sa dali zohnať nejaké pekné pohľadnice Gnómskych baní?"
+#36
+"Už si vyskúšal%{u:|a} tie čudné záchody?"
+#37
+"Ak sa zdržíš, ukážem ti fotky zo svojej poslednej cesty."
+#38
+"Prinies%{u:ol|la} si mi nejaké suveníry?"
+#42
+"V hostinci nenocuj, vraj tam strašne varia a majú potkany."
+#43
+"A mne povedali, že je po sezóne!"
+#44
+[Máš Amulet.  Vezmi ho do Astrálnej sféry a dokonči svoju úlohu.]
+#45
+"%p!  A máš Amulet z Yendoru?  Úžasné!
+
+"Tu v Ankh-Morporku si ho však nechať nemôžeš.  Nebol by v bezpečí!
+
+"Navyše Amulet nie je pre nás turistov, čaká naň %d.  Vraj má
+chrám v Astrálnej sfére, čo je mimochodom v tomto ročnom období
+nádherné miesto na návštevu.  Nájdi tam cestu a na hlavnom oltári
+%d{g} Amulet obetuj.  To bude radosť, konečne ho mať len pre seba!
+
+Šťastnú cestu, %p."
+#46
+[Majster zlodejov ti nadáva a zomiera.]
+#47
+Majstrovi zlodejov sa podlomili nohy.  Lapá po dychu, no ešte sa mu
+podarilo zakliať:
+
+"Neutečieš, %p!  Moji chlapci pôjdu za tebou, kamkoľvek sa
+pohneš, a Platinovú kartu Yendorian Express zlodejom vrátia."
+A je po ňom.
+
+Na okamih sa ti v kútiku oka mihla postava v čiernom plášti a
+zdalo sa ti, že počuješ klopot kopýt.
+#48
+[Niekto musí poraziť majstra zlodejov.  Si pripraven%{u:ý|á}?]
+#49
+"Aloha, %p, som taký rád, že ťa vidím!  Ako pokračuje zájazd?
+
+Počuj, je mi veľmi ľúto, že ti skracujem dovolenku, ale máme tu
+taký menší problém.  Niekto musí niečo urobiť s majstrom
+zlodejov!  Nemoh%{u:ol|la} by si to byť ty?
+Ukáž sa, nech si ťa obzriem..."
+#50
+[Odíď z Ankh-Morporku a nikdy sa nevracaj.]
+#51
+"Ach nie, %p.  Ty a %c?  Kdeže.  Odíď z Ankh-Morporku a viac
+sa tu neukazuj.  Tvoje členstvo v ankh-morporskom Cechu narušiteľov
+sa ruší.  Aloha."
+#52
+"Znova aloha, %p.  Tentoraz si už pripraven%{u:ý|á}?"
+#53
+"Dúfam, že tentoraz prichádzaš pripraven%{u:ý|á}."
+#54
+[%xC dielo poskokov majstra zlodejov.]
+#55
+Toto nie je najprívetivejšia časť mesta.  Všade sú zlodejské značky
+a uličkami sa zakrádajú poskokovia majstra zlodejov.
+#56
+Vieš, že tentoraz musíš majstra zlodejov zničiť.
+#57
+[%rC ma neporazí.]
+#58
+"Tak, %p, Twoflower si myslí, že mi vezmeš
+Platinovú kartu Yendorian Express.  No nie je to roztomilé?
+
+"Kto ma má poraziť?  %rC.  Mňa!  Keď toto skončí, obujem ti
+betónové topánky a hodím ťa na rieku!"
+#59
+"Minule som ťa nechal ujsť, %p.  Tentoraz
+ťa zničím."
+#60
+[Uteč, inak budeš kruto trpieť.]
+#61
+"Tieto stretnutia ma začínajú nudiť.  Uberáš mi z drahocenného času
+na intrigy.
+
+"Ak teraz neutečieš, budeš u mňa tak trpieť, že Twoflowera
+bude hrýzť svedomie, že ťa sem poslal."
+#62
+["Vráť mi Platinovú kartu Yendorian Express a budeme vládnuť Ankh-Morporku."]
+#63
+"Ty trubka.  Veď ani nevieš, ako sa Platinová karta
+Yendorian Express používa.  Vráť mi ju, naučím ťa to
+a spolu budeme vládnuť Ankh-Morporku.  A naozaj môžeme!  Nehovorím
+to len preto, aby si mi Platinovú kartu Yendorian Express dal%{u:|a},
+prisahám.  Na zlodejskú česť!
+
+"Ale sprav to hneď, lebo mi dochádza trpezlivosť."
+#65
+[Vezmi si Platinovú kartu Yendorian Express, sprevádzať ťa bude %d, a získaj Amulet.]
+#66
+Twoflower vzal Platinovú kartu Yendorian Express,
+ohol ju v ruke, zdvihol zrak a usmial sa.
+
+"%p, kým si bol%{u:|a} preč, mal som zjavenie.  Poslal%{d:|a} ho
+%d a vraj mám Platinovú kartu Yendorian Express dať tebe.
+Nos ju so sebou na výprave za Amuletom z Yendoru a budeš cestovať
+v dobrej spoločnosti.
+
+"Pamätaj – sú veci, ktoré sa dajú kúpiť za zlato.  Na všetko ostatné
+je tu Platinová karta Yendorian Express."
+#67
+[Platinovú kartu Yendorian Express si nechaj a vráť sa portálom do Podzemia skazy.]
+#68
+"Platinová karta Yendorian Express je tvoja.  Neodchádzaj bez nej z domu!
+Podzemie skazy je hneď na druhej strane čarovného portálu, ktorým
+si priš%{u:iel|la}."
+#69
+Si späť v Ankh-Morporku.  Všetko tu vyzerá také mŕtve, až máš pocit,
+že tu čoskoro neostane ani jeden turista.
+#70
+"Pozrimeže, %p!  Porozprávaj mi všetko o svojom zájazde.  Už si
+naš%{u:iel|la} Amulet z Yendoru?"

@@ -1,0 +1,223 @@
+#1
+[Musíš preniknúť do Šógunovho hradu a získať od Ašikagu Muramasovu katanu.]
+#2
+"Dómo, %p-san, naozaj si pripraven%{u:ý|á}.  Teraz ti môžem povedať,
+čo od teba žiadam.
+
+"Daimjó Ašikaga Takaudži nás zradil.  Ukradol nám
+Muramasovu katanu a odniesol ju do svojej veže hlboko
+v Šógunovom hrade.
+
+"Ak cisárovi, keď príde na slávnosť, Muramasovu katanu
+neukážem, bude vedieť, že som nesplnil svoju povinnosť,
+a požiada ma, aby som spáchal seppuku.
+
+"Musíš preniknúť do Šógunovho hradu a získať cisárov majetok
+späť.  Ponáhľaj sa!  Cisár sem príde na čanoju, čajový obrad,
+o 5 tyčiniek.
+
+"Wakarimasu ka?"
+#3
+[Vráť sa, keď budeš myslieť aj konať ako niekto, kto je naozaj %a.]
+#4
+"%p-san, urobil%{u:|a} by si lepšie, keby si sa pridal%{u:|a} ku kjókaku.
+
+"Máš schopnosti, no kým ti bušidó nepovie, kedy a ako ich použiť,
+%{u:nie si samuraj|nie si samurajka}.  Keď budeš myslieť aj konať ako niekto,
+kto je naozaj %a, vráť sa."
+#5
+["Na porážku Ašikagu treba niekoho, kto má titul %R.  Vráť sa, keď budeš pripraven%{u:ý|á}."]
+#6
+"%p-san, učil%{u:|a} si sa dobre a robíš česť svojej rodine.
+Aby som mohol poraziť Ašikagu Takaudžiho, treba mi niekoho, kto
+má titul %R.  Choď a hľadaj učiteľov.  Nauč sa to, čo sa naučili
+oni.  Keď budeš pripraven%{u:ý|á}, vráť sa ku mne."
+#7
+"Ách, konečne sa stretávam s daimjóm kjókaku!"
+#8
+"Tvoja smrť mi česť neprinesie."
+#9
+"Vieš, že svoje meče nesmiem vrátiť do pošvy, kým nezabili."
+#10
+"Že si tu ty, len zväčšuje hanbu lorda Sata, ktorý neprišiel sám."
+#11
+"Z tvojich vlasov uvarím čaj a podám ho lordovi Satovi."
+#12
+"Strach ti vidno v očiach, zbabelec!"
+#13
+"Nepočul som o tebe, %p-san; to bol tvoj život taký bezvýznamný?"
+#14
+"Ak ma neposlúchneš, zomrieš."
+#15
+"Pokľakni a urob dva čestné rezy.  O tvojej čestnej smrti dám vedieť tvojim druhom."
+#16
+"Tvoj pán bol zlý učiteľ.  Za chyby v jeho učení zaplatíš ty."
+#17
+"Ak chceš poraziť Ašikagu, musíš premôcť sedem citov: nenávisť, zbožňovanie, radosť, úzkosť, hnev, žiaľ a strach."
+#18
+"Pamätaj, že tvoja česť je moja česť, konáš v mojom mene."
+#19
+"Pôjdem do chrámu a zapálim kadidlo za tvoj šťastný návrat."
+#20
+"Sajonara."
+#21
+"V porážke môže byť česť, no nie úžitok."
+#22
+"Ak máš uspieť, tvoje kami musí byť silné."
+#23
+"Titul %R si naozaj zaslúžiš, no teraz si musíš zaslúžiť meno samuraja."
+#24
+"Ak neuspeješ, Ašikaga sa cez krajinu preženie ako tajfún."
+#25
+"Ak si naozaj %a, %d ťa vypočuje."
+#26
+"Nabrús si meče aj dôvtip na úlohu, ktorá ťa čaká."
+#27
+[Nad mestom veje zástava Ašikagu Takaudžiho.  Čo sa stalo s lordom Satom?]
+#28
+Ešte skôr, než si tvoje zmysly privyknú, spoznávaš kami
+hradu klanu Taro.
+
+%xC, že nad mestom veje štandarda tvojho teki, Ašikagu
+Takaudžiho.  Ako sa niečo také mohlo stať?  Prečo sa tu voľne
+potulujú nindžovia?  A kde sú samurajovia tvojho daimjóa, lorda Sata?
+
+Rýchlo odriekaš modlitbu k Izanagimu a Izanami a kráčaš smerom
+k mestu.
+#29
+Opäť prichádzaš do domu, kde sídli Ašikaga Takaudži.
+#30
+[Cítiš Ašikagov posmech, no po modlitbe, ktorej adresátom je %d, ideš ďalej.]
+#31
+V mysli počuješ, ako sa ti Ašikaga Takaudži posmieva.
+
+Si ako steblo ryže, skláňaš sa k zemi a modlíš sa
+k %{d:bohu|bohyni} %d{d}.  Keď však vietor prejde, opäť hrdo
+stojíš.  Svoje kami vkladáš do rúk osudu a kráčaš vpred.
+#32
+Opäť prichádzaš do domu, kde sídli Ašikaga Takaudži, a myslíš
+len na Muramasovu katanu.
+#33
+[Cítiš moc Muramasovej katany a napĺňa ťa pokora.]
+#34
+Keď dvíhaš Muramasovu katanu, cítiš silu jej karmy.
+Hneď chápeš, prečo na jej obranu muselo zomrieť toľko dobrých
+samurajov.  Napĺňa ťa pokora, lebo vieš, že držíš jeden
+z artefaktov bohyne slnka.
+#35
+"Poď, osláv to s nami trochou saké."
+#36
+"Ikaga desu ka?"
+#37
+"Nášmu klanu a lordovi Satovi si prinies%{u:ol|la} veľkú česť."
+#38
+"Prosím, %r, posaď sa na chvíľu a povedz nám, ako si premoh%{u:ol|la} nindžov."
+#39
+"Lord Sato ešte žije!  Vďaka tebe sa z nás nestali róninovia."
+#40
+"Ak chceš uspieť, musíš kráčať ako motýľ vo vetre."
+#42
+"Bojím sa o Krajinu bohov."
+#43
+"Ašikaga Takaudži si najal nindžov – buď opatrn%{u:ý|á}."
+#44
+"Ak sa Muramasova katana nevráti, budú z nás všetkých róninovia."
+#45
+[Vezmi Amulet do Astrálnej sféry a dokonči svoju úlohu.]
+#46
+"Á, %p-sama.  Domov sa vraciaš nadarmo.
+Teraz, keď máš Amulet, ťa česť zaväzuje dokončiť výpravu,
+na ktorú si sa vydal%{u:|a}.  Na saké a príbehy bude času dosť,
+keď ju dokončíš.
+
+"A teraz choď a naše modlitby nech sú ti vetrom v chrbte."
+#47
+[Ašikaga Takaudži zomiera bez cti.]
+#48
+Tvoje znalosti liečenia ti hovoria, že Ašikagove rany sú smrteľné.
+
+Vieš, že podľa bušidó ho máš doraziť a dovoliť jeho kami zomrieť
+so cťou, no pomyslenie na toľkých samurajov, čo zahynuli pre jeho
+nečestnosť, ti bráni zasadiť poslednú ranu.
+
+Prikazuješ, aby jeho neumytú hlavu dali vranám a telo
+hodili do mora.
+#49
+[Lord Sato potrebuje niekoho, kto povedie jeho samurajov proti Ašikagovi.  Si pripraven%{u:ý|á}?]
+#50
+"Á, %p-san, rád ťa znova vidím.  Potrebujem niekoho, kto
+povedie mojich samurajov proti Ašikagovi Takaudžimu.  Ak si
+pripraven%{u:ý|á}, budeš to ty."
+#51
+[Odíď a nevracaj sa.]
+#52
+"Už %{u:nie si môj samuraj|nie si moja samurajka}, %p.
+
+"Harakiri sa ti zakazuje.  Prikazuje sa ti oholiť si hlavu a odísť
+do kláštora.  O svoje léno a rodinu prichádzaš.  Wakarimasu ka?"
+#53
+"Opäť predo mnou kľačíš, %p-san.  Si už schopn%{u:ý|á}
+byť mojím vazalom?"
+#54
+[Si naozaj %{u:samuraj|samurajka}?]
+#55
+"Začínaš skúšať moje macu, %p-san.
+Ak nevieš určiť, čo chcem v samurajovi vidieť, ako sa mám
+spoľahnúť, že prídeš na to, čo od samuraja potrebujem?"
+#56
+Inštinktívne siahaš po mečoch.  Tento kraj nepoznáš,
+no vieš, že tvoji teki sú všade.
+#57
+Dobre, že tvoji druhovia na hrade klanu Taro nevidia,
+ako sa bojíš.  Znova sa pripravuješ vykročiť vpred.
+#58
+"Á, tak si to ty, %p-san.  Ponúkam ti seppuku.
+Ak si želáš, budem tvojím sekundantom."
+#59
+"Ponúkol som ti čestný odchod.  Teraz pošlem tvoju neumytú
+hlavu lordovi Satovi."
+#60
+"Keď sa s tebou vysporiadam, prekľajem tvoje kami."
+#61
+"Bojoval%{u:|a} si s mojimi samurajmi; určite vieš, že Muramasovu
+katanu na hrad klanu Taro späť
+neodnesieš."
+#63
+[Cisár chce, aby si si vzal%{u:|a} Muramasovu katanu a získal%{u:|a} Amulet.]
+#64
+Keď sa klaniaš pred lordom Satom, víta ťa:
+
+    "Svojej rodine si prinies%{u:ol|la} veľkú česť, %p-sama.
+
+    "Kým si bol%{u:|a} preč, cisárovi radcovia zistili zo starých
+    textov, že karma samuraja, ktorý sa usiluje získať späť
+    Amulet, a karma Muramasovej katany sú spojené, tak ako sa
+    ročné obdobia spájajú do roka.
+
+    "Pretože si ukázal%{u:|a} takú vernosť, cisár žiada,
+    aby si sa zriek%{u:ol|la} iných povinností a pokračoval%{u:|a} po ceste,
+    na ktorú ťa postavil osud.  Bude mi cťou,
+    ak mi dovolíš dohliadať na tvoj dom, kým sa
+    s Amuletom nevrátiš."
+
+S týmito slovami sa lord Sato uklonil a položil svoj meč
+na Muramasovu katanu.
+#65
+[Vezmi si Muramasovu katanu, vráť sa do Podzemia skazy a získaj Amulet.]
+#66
+Lord Sato na chvíľu pevne zovrel Muramasovu katanu a potom
+znova pozrel na teba.
+
+"Nadišiel čas získať späť Amulet.  Vráť sa do Podzemia skazy
+cez čarovný portál, ktorý ťa sem priviedol, aby sa
+naplnil osud, ktorý ťa čaká."
+#67
+[Hrad klanu Taro ohrozuje Ašikaga Takaudži.]
+#68
+Si späť na hrade klanu Taro.
+
+Hneď cítiš vo svojej karme jemnú zmenu.  Akosi vieš, že ak
+na svojej výprave neuspeješ, Ašikaga Takaudži do tvojho ďalšieho
+návratu zničí kami hradu klanu Taro.
+#69
+Lord Sato sa uklonil.  "%p-sama, povedz nám, ako hľadáš Amulet."

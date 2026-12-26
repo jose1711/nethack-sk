@@ -1,0 +1,986 @@
+# lema vzor [kmeň] [g=gen.mn.] [pády prepisom: n2= ...]
+# vzory: ch=chlap(osoba,-i) cho=-ovia che=-ia z=zviera tvrdé(-y) zs=zviera mäkké(-e) hr=hrdina
+#        d=dub(-a) du=dub(-u) s=stroj(-a) su=stroj(-u)  ž=žena u=ulica dl=dlaň k=kosť  m=mesto sr=srdce v=vysvedčenie di=dievča adj=ako prídavné meno
+mravec zs mravc
+vojak ch
+včela ž g=včiel
+kráľovná adj
+chrobák z
+chuchvalec s chuchvalc
+kocka ž kock g=kociek
+kokatrica u g=kokatríc
+pyrolisk z
+šakal z
+líška ž g=líšok
+kojot z
+vlkolak ch
+pes z ps
+dingo z ding
+vlk z
+vĺča di vĺč
+warg z
+pekelník ch
+šteňa di šteň
+oko m ok g=očí pn=oči pd=očiam pa=oči pl=očiach pi=očami pc=n
+guľa u guľ g=gúľ
+mačiatko m g=mačiatok
+mačka ž g=mačiek
+kocúr z
+jaguár zs
+rys z
+panter zs
+tiger zs tigr
+gremlin ch
+chrlič ch
+hobit ch
+trpaslík ch
+bugbear ch
+pán ch pn=páni
+pani x gs=pani ds=pani as=paniu ls=panej is=paňou pn=panie g=paní pd=paniam pa=panie pl=paniach pi=paniami c=f
+vodca hr vodc
+kráľ che kráľ pn=králi
+vládca hr vládc
+požierač ch
+mán ch pn=máni
+homunkulus cho homunkul
+diablik ch pn=diablici
+lemur ch
+kvasit ch
+tengu x gs=tengua ds=tenguovi as=tengua ls=tenguovi is=tenguom pn=tenguovia g=tenguov pd=tenguom pa=tenguov pl=tenguoch pi=tenguami c=m
+rôsol du
+kobold ch
+šaman ch
+škriatok ch škriatk pn=škriatkovia
+napodobenina ž g=napodobenín
+nymfa ž g=nýmf
+goblin ch
+hobgoblin ch
+ork ch pn=orkovia
+Uruk ch pn=Urukovia
+kapitán ch
+prepichovač ch
+rothé x gs=rothé ds=rothé as=rothé ls=rothé is=rothé pn=rothé g=rothé pd=rothé pa=rothé pl=rothé pi=rothé c=n
+mumak z
+leokrota ž g=leokrôt
+wumpus z
+titanotérium x gs=titanotéria ds=titanotériu as=titanotérium ls=titanotériu is=titanotériom pn=titanotériá g=titanotérií pd=titanotériám pa=titanotériá pl=titanotériách pi=titanotériami c=n
+baluchitérium x gs=baluchitéria ds=baluchitériu as=baluchitérium ls=baluchitériu is=baluchitériom pn=baluchitériá g=baluchitérií pd=baluchitériám pa=baluchitériá pl=baluchitériách pi=baluchitériami c=n
+mastodont z
+potkan z
+potkanolak ch
+krt z
+svišť zs
+pavúk z
+stonožka ž g=stonožiek
+škorpión z
+číhač ch
+lapač ch
+poník z
+jednorožec zs jednorožc
+kôň zs koň g=koní pi=koňmi
+oblak du
+vír du
+červ z pi=červami
+červík z
+chrobáčik z
+xan z
+svetlo m g=svetiel
+zrúta ž g=zrút
+couatl z
+Aleax ch
+anjel ch pn=anjeli
+ki-rin z
+archont ch
+netopier zs
+havran z
+kentaur ch pn=kentauri
+drak z
+stopár ch
+elementál ch
+# v hre je to príšera: „uhryzol lišajníka“
+lišajník z
+pleseň k plesň gs=plesne pn=plesne pa=plesne g=plesní
+vreskúň ch
+huba ž g=húb
+gnóm cho
+čarodejník ch
+obor ch obr
+ettin ch
+titan ch
+minotaurus cho minotaur
+tárajoblud ch pn=tárajobludi
+policajt ch pn=policajti
+seržant ch
+poručík ch
+lich ch pn=lichovia
+arcilich ch pn=arcilichovia
+múmia u múmi g=múmií ds=múmii ls=múmii gs=múmie pn=múmie pd=múmiám pl=múmiách
+nága ž g=nág
+nágča di nágč
+ogor ch ogr
+tyran ch
+kaša u kaš g=kaší
+puding du
+sliz du
+mechanik ch
+inžinier ch pn=inžinieri
+netvor ch
+hrdzožrút ch
+odčarúvač ch
+užovka ž g=užoviek
+had z
+ploskolebec zs ploskolebc
+pytón z
+zmija u zmij g=zmijí ds=zmiji ls=zmiji
+kobra ž g=kobier
+trol ch pn=trolovia
+Olog ch pn=Ologovia
+hromotĺk ch
+upír ch pn=upíri
+upírka ž g=upírok
+Vlad ch
+mohylec ch mohylc
+prízrak z
+Nazgúl ch pn=Nazgúli
+xorn z
+opica u g=opíc
+ľudoop z
+sovomedveď zs
+yeti x gs=yetiho ds=yetimu as=yetiho ls=yetim is=yetim pn=yetiovia g=yetiov pd=yetiom pa=yetiov pl=yetioch pi=yetimi c=m
+sasquatch ch pn=sasquatchovia
+zombia x gs=zombie ds=zombii as=zombiu ls=zombii is=zombiou pn=zombie g=zombií pd=zombiám pa=zombie pl=zombiách pi=zombiami c=f
+ghúl ch pn=ghúli
+kostlivec ch kostlivc
+golem ch pn=golemovia
+človek ch g=ľudí pn=ľudia pd=ľuďom pa=ľudí pl=ľuďoch pi=ľuďmi
+elf ch pn=elfovia
+veľmož ch
+dvojník ch
+obchodník ch
+strážnik ch
+strážca hr strážc
+väzeň che väzň n1=väzeň pn=väzni
+Orákulum x gs=Orákula ds=Orákulu as=Orákulum ls=Orákulu is=Orákulom pn=Orákulá g=Orákul pd=Orákulám pa=Orákulá pl=Orákulách pi=Orákulami c=n
+kňaz ch pn=kňazi
+kňažka ž g=kňažiek
+veľkňaz ch pn=veľkňazi
+veľkňažka ž g=veľkňažiek
+sestra ž g=sestier
+veliteľ che pn=velitelia
+Medúza ž g=Medúz
+Krézus cho Kréz
+duch ch pn=duchovia
+tieň s
+démon ch pn=démoni
+inkubus cho inkub
+sukuba ž g=súkub
+čert ch pn=čerti
+erínya u eríny ds=erínyi ls=erínyi g=eríny
+marilith x gs=marilith ds=marilith as=marilith ls=marilith is=marilith pn=marilith g=marilith pd=marilith pa=marilith pl=marilith pi=marilith c=f
+vrock ch pn=vrockovia
+hezrou x gs=hezroua ds=hezrouovi as=hezroua ls=hezrouovi is=hezrouom pn=hezrouovia g=hezrouov pd=hezrouom pa=hezrouov pl=hezrouoch pi=hezrouami c=m
+nalfeshnee x gs=nalfeshneeho ds=nalfeshneemu as=nalfeshneeho ls=nalfeshneem is=nalfeshneem pn=nalfeshneeovia g=nalfeshneeov pd=nalfeshneeom pa=nalfeshneeov pl=nalfeshneeoch pi=nalfeshneemi c=m
+sandestin ch pn=sandestinovia
+balrog ch pn=balrogovia
+Juiblex ch
+Yeenoghu x gs=Yeenoghua ds=Yeenoghuovi as=Yeenoghua ls=Yeenoghuovi is=Yeenoghuom pn=Yeenoghuovia g=Yeenoghuov pd=Yeenoghuom pa=Yeenoghuov pl=Yeenoghuoch pi=Yeenoghuami c=m
+Orcus cho Orc
+Geryon ch
+Dispater ch
+Belzebub ch
+Asmodeus cho Asmode
+Demogorgon ch
+Smrť k
+Mor du
+Hlad du
+džin ch pn=džinovia
+medúza ž g=medúz
+piraňa u g=piraní
+žralok z
+úhor z
+kraken z
+mlok z
+gekón z
+leguán z
+krokodíl z
+jašterica u g=jašteríc
+chameleón z
+salamandra ž g=salamandier
+chvost d pi=chvostami
+archeológ ch pn=archeológovia
+archeologička ž g=archeologičiek
+barbar ch pn=barbari
+barbarka ž g=barbariek
+jaskyniar ch pn=jaskyniari
+jaskyniarka ž g=jaskyniarok
+liečiteľ che pn=liečitelia
+liečiteľka ž g=liečiteliek
+rytier ch pn=rytieri
+rytierka ž g=rytierok
+mních ch pn=mnísi
+mníška ž g=mníšok
+hraničiar ch pn=hraničiari
+hraničiarka ž g=hraničiarok
+zlodej che pn=zlodeji
+zlodejka ž g=zlodejok
+samuraj cho
+samurajka ž g=samurajok
+turista hr turist pn=turisti
+turistka ž g=turistiek
+valkýra ž g=valkýr
+čarodejnica u g=čarodejníc
+lord ch
+Pelias ch
+Karnov ch
+Hippokrates ch
+Artuš ch
+veľmajster ch veľmajstr pn=veľmajstri
+Orion ch
+majster ch majstr pn=majstri
+Twoflower ch
+Norna ž g=Norien
+Neferet x gs=Neferet ds=Neferet as=Neferet ls=Neferet is=Neferet pn=Neferet g=Neferet pd=Neferet pa=Neferet pl=Neferet pi=Neferet c=f
+prisluhovač ch
+Thoth ch
+Kyklop ch
+Ixoth ch
+Nalzok ch
+Scorpius cho Scorpi
+Ašikaga x gs=Ašikagu ds=Ašikagovi as=Ašikagu ls=Ašikagovi is=Ašikagom pn=Ašikagovia g=Ašikagov pd=Ašikagom pa=Ašikagov pl=Ašikagoch pi=Ašikagami c=m
+vrah ch pn=vrahovia
+študent ch pn=študenti
+študentka ž g=študentiek
+náčelník ch
+neandertálec ch neandertálc
+ošetrovateľ che pn=ošetrovatelia
+páža x gs=pážaťa ds=pážaťu as=páža ls=pážati is=pážaťom pn=pážatá g=pážat pd=pážatám pa=pážatá pl=pážatách pi=pážatami c=n
+opát ch pn=opáti
+akolyta hr akolyt pn=akolyti
+lovec ch lovc
+hrdlorez ch pn=hrdlorezi
+nindža hr nindž pn=nindžovia
+róši x gs=róšiho ds=róšimu as=róšiho ls=róšim is=róšim pn=róšiovia g=róšiov pd=róšiom pa=róšiov pl=róšioch pi=róšimi c=m
+sprievodca hr sprievodc
+bojovník ch
+učeň che učň n1=učeň pn=učni
+bytosť k
+# --- predmety ---
+šíp d
+šípka ž g=šípok
+hviezdica u g=hviezdic
+bumerang du pi=bumerangami
+kopija u kopij g=kopijí ds=kopiji ls=kopiji
+oštep d
+trojzubec s trojzubc
+dýka ž g=dýk
+athame x gs=athame ds=athame as=athame ls=athame is=athame pn=athame g=athame pd=athame pa=athame pl=athame pi=athame c=n
+skalpel d ls=skalpeli
+nôž s nož pi=nožmi
+stilet du
+zub d
+sekera ž g=sekier
+wakizaši x gs=wakizaši ds=wakizaši as=wakizaši ls=wakizaši is=wakizaši pn=wakizaši g=wakizaši pd=wakizaši pa=wakizaši pl=wakizaši pi=wakizaši c=n
+meč s
+šabľa u šabľ g=šablí
+katana ž g=katán
+partizána ž g=partizán
+halapartňa u halapartň g=halapartní
+motyka ž g=motýk
+kladivo m g=kladív
+palcát du
+hviezda ž g=hviezd
+kyjak d
+hadica u g=hadíc
+palica u g=palíc
+aklys du
+cep d
+nunčaky x gs=nunčakov ds=nunčakom as=nunčaky ls=nunčakoch is=nunčakmi pn=nunčaky g=nunčakov pd=nunčakom pa=nunčaky pl=nunčakoch pi=nunčakmi c=i
+bič s
+luk du
+prak du
+kuša u kuš g=kuší
+prilba ž g=prilieb
+klobúk d
+čiapka ž g=čiapok
+hrniec s hrnc
+brnenie v
+šupina ž g=šupín
+súprava ž g=súprav
+košeľa u košeľ g=košieľ
+tričko m g=tričiek
+bunda ž g=búnd
+kabátec s kabátc
+plášť s
+ovinadlo m g=ovinadiel
+rubáš s
+zástera ž g=záster
+rúcho m g=rúch
+pláštik d
+látka ž g=látok
+kus d
+štít d
+pár du
+prsteň s
+amulet du
+napodobnina ž g=napodobnín
+škatuľa u škatuľ g=škatúľ
+truhlica u g=truhlíc
+chladnička ž g=chladničiek
+vrece sr vrec pn=vrecia g=vriec
+taška ž g=tašiek
+pakľúč s
+kľúč s
+karta ž g=kariet
+sviečka ž g=sviečok
+lampáš s
+lampa ž g=lámp
+fotoaparát du
+zrkadlo m g=zrkadiel
+okuliare x gs=okuliarov ds=okuliarom as=okuliare ls=okuliaroch is=okuliarmi pn=okuliare g=okuliarov pd=okuliarom pa=okuliare pl=okuliaroch pi=okuliarmi c=ip
+páska ž g=pások
+uterák d
+sedlo m g=sediel
+vodidlo m g=vodidiel
+stetoskop du
+konzervovačka ž g=konzervovačiek
+otvárač s
+plechovka ž g=plechoviek
+figúrka ž g=figúrok
+fixka ž g=fixiek
+mína ž g=mín
+pasca u g=pascí
+píšťalka ž g=píšťaliek
+flauta ž g=fláut
+roh du
+harfa ž g=hárf
+zvon d
+zvonček d
+trúbka ž g=trúbok
+bubon d bubn
+krompáč s
+hák d
+svietnik d
+porcia u porci g=porcií ds=porcii ls=porcii gs=porcie pn=porcie pd=porciám pl=porciách
+mŕtvola ž g=mŕtvol
+vajce sr vajc g=vajec
+guľka ž g=guliek
+tyčinka ž g=tyčiniek
+kúsok d kúsk
+chaluha ž g=chalúh
+list du
+jablko m g=jabĺk
+pomaranč s
+hruška ž g=hrušiek
+melón d
+banán du
+mrkva ž g=mrkiev
+vetvička ž g=vetvičiek
+strúčik d
+hrudka ž g=hrudiek
+torta ž g=tort
+koláčik d
+palacinka ž g=palaciniek
+oblátka ž g=oblátok
+sucháre x gs=suchárov ds=suchárom as=sucháre ls=suchároch is=suchármi pn=sucháre g=suchárov pd=suchárom pa=sucháre pl=suchároch pi=suchármi c=i
+konzerva ž g=konzerv
+elixír du
+voda ž g=vôd
+zvitok d zvitk
+kniha ž g=kníh
+román du
+prútik d
+minca u g=mincí
+kryštál du ls=kryštáli
+drahokam du
+diamant du
+rubín d
+hyacint du
+zafír du
+opál du ls=opáli
+smaragd du
+tyrkys du
+citrín du
+akvamarín du
+jantár su
+topás du
+gagát du
+chryzoberyl du
+granát du
+ametyst du pi=ametystami
+jaspis du
+fluorit du
+obsidián du
+achát du
+nefrit du
+sklíčko m g=sklíčok
+kameň s
+skala ž g=skál
+balvan d
+socha ž g=sôch
+reťaz k reťaz gs=reťaze pn=reťaze pa=reťaze g=reťazí
+pľuvanec s pľuvanc
+slizovka ž g=slizoviek
+predmet du
+topánky x gs=topánok ds=topánkam as=topánky ls=topánkach is=topánkami pn=topánky g=topánok pd=topánkam pa=topánky pl=topánkach pi=topánkami c=fp
+# --- telo a svet ---
+ruka ž g=rúk
+tvár k tvár gs=tváre pn=tváre pa=tváre g=tvárí pd=tváram pl=tvárach
+prst d
+konček d
+noha ž g=nôh
+hlava ž g=hláv
+krk du
+chrbtica u g=chrbtíc
+vlasy x gs=vlasov ds=vlasom as=vlasy ls=vlasoch is=vlasmi pn=vlasy g=vlasov pd=vlasom pa=vlasy pl=vlasoch pi=vlasmi c=ip
+krv x gs=krvi ds=krvi as=krv ls=krvi is=krvou pn=krvi g=krví pd=krviam pa=krvi pl=krviach pi=krvami c=f
+pľúca x gs=pľúc ds=pľúcam as=pľúca ls=pľúcach is=pľúcami pn=pľúca g=pľúc pd=pľúcam pa=pľúca pl=pľúcach pi=pľúcami c=np
+nos d ls=nose
+žalúdok d žalúdk
+laba ž g=láb
+pazúr d
+krídlo m g=krídel
+srsť k
+kopyto m g=kopýt
+chápadlo m g=chápadiel
+telo m g=tiel
+koža u kož g=koží
+zlatka ž g=zlatiek
+zorkmid d
+strop du ls=strope
+podlaha ž g=podláh
+zem x gs=zeme ds=zemi as=zem ls=zemi is=zemou pn=zeme g=zemí pd=zemiam pa=zeme pl=zemiach pi=zemami c=f
+stena ž g=stien
+dvere x gs=dverí ds=dverám as=dvere ls=dverách is=dverami pn=dvere g=dverí pd=dverám pa=dvere pl=dverách pi=dverami c=fp
+schody x gs=schodov ds=schodom as=schody ls=schodoch is=schodmi pn=schody g=schodov pd=schodom pa=schody pl=schodoch pi=schodmi c=ip
+oltár s ls=oltári
+fontána ž g=fontán
+ľad du
+láva ž g=láv
+most d pi=mostami
+obloha ž g=oblôh
+vzduch du
+jama ž g=jám
+niečo x gs=niečoho ds=niečomu as=niečo ls=niečom is=niečím c=n
+niekto x gs=niekoho ds=niekomu as=niekoho ls=niekom is=niekým c=m
+zbraň k gs=zbrane pn=zbrane pa=zbrane g=zbraní
+štítik d
+rukavice x gs=rukavíc ds=rukaviciam as=rukavice ls=rukaviciach is=rukavicami pn=rukavice g=rukavíc pd=rukaviciam pa=rukavice pl=rukaviciach pi=rukavicami c=fp
+oblek du
+helma ž g=heliem
+kapucňa u kapucň g=kapucní
+handra ž g=handier
+fľaša u fľaš g=fliaš
+chlieb d chleb pi=chlebmi
+polievka ž g=polievok
+špenát du
+kosa ž g=kôs
+sekáč s
+kosák d
+zobák d
+poľnica u g=poľníc
+kyselina ž g=kyselín
+olej s
+čižmy x gs=čižiem ds=čižmám as=čižmy ls=čižmách is=čižmami pn=čižmy g=čižiem pd=čižmám pa=čižmy pl=čižmách pi=čižmami c=fp
+čepeľ k gs=čepele pn=čepele pa=čepele g=čepelí
+žihadlo m g=žihadiel
+skaza ž g=skáz
+žezlo m g=žeziel
+srdce sr g=sŕdc
+šupiny x gs=šupín ds=šupinám as=šupiny ls=šupinách is=šupinami pn=šupiny g=šupín pd=šupinám pa=šupiny pl=šupinách pi=šupinami c=fp
+vchod du
+mreže x gs=mreží ds=mrežiam as=mreže ls=mrežiach is=mrežami pn=mreže g=mreží pd=mrežiam pa=mreže pl=mrežiach pi=mrežami c=fp
+strom du
+časť k čast
+nápis du
+chodba ž g=chodieb
+schodisko m schodisk g=schodísk ls=schodisku
+rebrík d
+hrob du
+trón du
+drez du
+nádrž k nádrž gs=nádrže pn=nádrže pa=nádrže g=nádrží
+priekopa ž g=priekop
+doska ž g=dosiek
+diera ž g=dier
+poklop du
+teleport du
+portál du ls=portáli
+pavučina ž g=pavučín
+pole sr poľ g=polí
+miesto m g=miest
+
+oblasť k oblast
+pevnina ž g=pevnín
+močiar s
+rybník d
+náhrobok du náhrobk
+dno m g=dien
+strela ž g=striel
+lúč s
+blesk du pi=bleskami
+kužeľ s
+spŕška ž g=spŕšok
+dych du
+kúzlo m g=kúzel
+jedlo m g=jedál
+tekutina ž g=tekutín
+vosk du pi=voskami
+mäso m g=mias
+papier s
+drevo m g=driev
+kosť k
+kov du
+striebro m g=striebier
+zlato m g=zlát
+platina ž g=platín
+mitril du
+plast du
+sklo m g=skiel
+výbuch du
+stĺp d
+dolár s
+aurik d g=aurikov
+dolaroid du
+cirbozoid du
+žetón du
+kubit d
+korálka ž korálk g=korálok
+frecer s
+kredit du
+kongdolár s
+nanit d
+kvatlun d
+simoleon d
+solár s
+groš s
+vulong d
+trojuholník d
+slučka ž slučk g=slučiek
+sneh du
+klinec s klinc
+drôt du
+priestor du
+singularita ž g=singularít
+flotila ž g=flotíl
+rozbuška ž rozbušk g=rozbušiek
+horizont du
+jav du
+prieduch du
+búdka ž búdk g=búdok
+runa ž g=rún
+výťah du
+skratka ž skratk g=skratiek
+kopa ž g=kôp
+šupa ž g=šúp
+hrable x pn=hrable g=hrablí pd=hrabliam pa=hrable pl=hrabliach pi=hrabľami c=fp
+vankúš s
+plocha ž g=plôch
+jogurt du
+káva ž g=káv
+čaj su
+dúha ž g=dúh
+pena ž g=pien
+víno m g=vín
+bujón du
+nektár du
+grog du
+kečup du
+zálievka ž zálievk g=zálievok
+med du
+omáčka ž omáčk g=omáčok
+atrament du
+mlieko m g=mliek
+šťava ž g=štiav
+sirup du
+vitriol du
+masť k mast
+ocot du oct
+hladina ž g=hladín
+jaskyňa u jaskyň g=jaskýň
+pažerák d
+ničota ž g=ničôt
+bublina ž g=bublín
+plameň s
+more sr mor g=morí
+mreža u g=mreží
+vnútro m vnútr g=vnútier
+panôžka ž panôžk g=panôžok
+škvrna ž g=škvŕn
+strana ž g=strán
+výbežok du výbežk
+koniec s konc
+koreň s
+úchop du
+stred du
+povrch du
+vlnka ž vlnk g=vlniek
+snímač s
+končatina ž g=končatín
+perie x gs=peria ds=periu as=perie ls=perí is=perím pn=perie g=perí pd=periu pa=perie pl=perí pi=perím c=n
+hriva ž g=hrív
+prívesok du prívesk
+nerv du pi=nervami
+rovník d
+brva ž g=bŕv
+sila ž g=síl
+sietnica u g=sietnic
+podhubie v
+vlákno m vlákn g=vláken
+podzemok du podzemk
+hlúbik d
+výtrus du
+lupeň s
+prúd du
+jadro m jadr g=jadier
+okraj s
+medzera ž g=medzier
+dĺžka ž dĺžk g=dĺžok
+jazyk d
+článok du článk
+bunka ž bunk g=buniek
+opasok d opask
+štetinka ž štetink g=štetiniek
+lalok d
+hmatadlo m hmatadl g=hmatadiel
+chodidlo m chodidl g=chodidiel
+hlavohruď k hlavohrud gs=hlavohrude pn=hlavohrude pa=hlavohrude g=hlavohrudí
+bruško m brušk g=brušiek
+krvomiazga ž g=krvomiazg
+vačok du vačk
+pysk du
+trubica u g=trubíc
+plutva ž g=plutiev
+čeľusť k čeľust gs=čeľuste pn=čeľuste pa=čeľuste g=čeľustí
+stopka ž stopk g=stopiek
+žiabra ž g=žiabier
+nozdra ž g=nozdier
+chobot d
+rohovka ž rohovk g=rohoviek
+závit du
+nástraha ž g=nástrah
+runy x pn=runy g=rún pd=runám pa=runy pl=runách pi=runami c=fp
+plamene x pn=plamene g=plameňov pd=plameňom pa=plamene pl=plameňoch pi=plameňmi c=ip
+vlnky x pn=vlnky g=vlniek pd=vlnkám pa=vlnky pl=vlnkách pi=vlnkami c=fp
+šťavy x pn=šťavy g=štiav pd=šťavám pa=šťavy pl=šťavách pi=šťavami c=fp
+brvy x pn=brvy g=bŕv pd=brvám pa=brvy pl=brvách pi=brvami c=fp
+výtrusy x pn=výtrusy g=výtrusov pd=výtrusom pa=výtrusy pl=výtrusoch pi=výtrusmi c=ip
+prúdy x pn=prúdy g=prúdov pd=prúdom pa=prúdy pl=prúdoch pi=prúdmi c=ip
+štetinky x pn=štetinky g=štetiniek pd=štetinkám pa=štetinky pl=štetinkách pi=štetinkami c=fp
+závity x pn=závity g=závitov pd=závitom pa=závity pl=závitoch pi=závitmi c=ip
+žiabre x pn=žiabre g=žiabier pd=žiabram pa=žiabre pl=žiabrach pi=žiabrami c=fp
+# bohovia
+Quetzalcoatl ch
+Huhetotl ch
+Crom ch
+Set ch
+Anu ch
+Anšar ch
+Poseidón ch
+Lugh ch
+Manannan ch
+Issek ch
+Mog ch
+Kos ch
+Merkúr ch
+Mars ch
+Raidžin ch
+Offler ch
+Týr ch
+Odin ch
+Ptah ch
+Anhur ch
+Moloch ch
+Marťan ch
+Hermes ch Herm
+Mitra ž g=Mitier
+Aténa ž g=Atén
+Venuša u g=Venúš
+Dáma ž g=Dám
+Loki x gs=Lokiho ds=Lokimu as=Lokiho ls=Lokim is=Lokim pn=Loki g=Loki pd=Loki pa=Loki pl=Loki pi=Loki c=m
+Camaxtli x gs=Camaxtliho ds=Camaxtlimu as=Camaxtliho ls=Camaxtlim is=Camaxtlim pn=Camaxtli g=Camaxtli pd=Camaxtli pa=Camaxtli pl=Camaxtli pi=Camaxtli c=m
+Slepý x gs=Slepého ds=Slepému as=Slepého ls=Slepom is=Slepým pn=Slepí g=Slepých pd=Slepým pa=Slepých pl=Slepých pi=Slepými c=m
+dračica u g=dračíc
+Carnarvon ch
+Kaen ch
+Amon ch
+Surtur ch
+Sato ch Sat
+Takaudži x gs=Takaudžiho ds=Takaudžimu as=Takaudžiho ls=Takaudžim is=Takaudžim pn=Takaudži g=Takaudži pd=Takaudži pa=Takaudži pl=Takaudži pi=Takaudži c=m
+Zelená x gs=Zelenej ds=Zelenej as=Zelenú ls=Zelenej is=Zelenou pn=Zelená g=Zelená pd=Zelená pa=Zelená pl=Zelená pi=Zelená c=f
+# halucinácie (halucinacie.txt)
+Pacho cho Pach
+Jánošík cho
+Uhorčík cho
+Maťko cho Maťk
+Kubko cho Kubk
+vodník ch
+víla ž g=víl
+permoník ch
+zmok z
+bosorka ž g=bosoriek
+strigôň ch
+ježibaba ž g=ježibáb
+Popolvár cho
+Valibuk cho
+Lomidrevo cho Lomidrev
+Miesiželezo cho Miesiželez
+Loktibrada hr
+šarkan z
+svetlonos ch
+poludnica u g=poludníc
+Perinbaba ž g=Perinbáb
+Rumpľcimprcampr cho
+Meluzína ž g=Meluzín
+Morena ž g=Morien
+mátoha ž g=mátoh
+rybka ž g=rybiek
+Krakonoš cho
+Rumcajs cho
+Cipísek cho Cipísk
+krtko cho krtk
+Spejbl cho
+Hurvínek cho Hurvínk
+drotár ch
+hajdúch ch pn=hajdúsi
+bača hr
+valach ch pn=valasi
+kamzík z
+panáčik cho
+príšera ž g=príšer
+kapor z kapr
+buchta ž g=buchiet
+klobása ž g=klobás
+svokra ž g=svokier
+babka ž g=babiek
+vrátnik ch
+revízor ch
+kontrolór ch
+úradník ch
+hubár ch
+chalupár ch
+králik z
+paradajka ž g=paradajok
+Godzilla ž g=Godzíl
+terminátor ch
+šmolko cho šmolk
+dementor ch
+predátor ch
+fénix z pi=fénixami
+grif z
+hydra ž g=hydier
+krava ž g=kráv
+smerník d
+zásobník d
+kačica u g=kačíc
+tyranosaur z
+pterodaktyl z
+vtákopysk z
+uhorka ž g=uhoriek
+pásomnica u g=pásomníc
+vysávač s
+veľryba ž g=veľrýb
+lenivec zs lenivc
+vedec ch vedc
+# typy obchodov
+obchod du
+predajňa u predajň g=predajní
+antikvariát du
+lahôdky x n1=lahôdky pn=lahôdky g=lahôdok pd=lahôdkam pa=lahôdky pl=lahôdkach pi=lahôdkami c=f+
+klenotníctvo m g=klenotníctiev
+železiarstvo m g=železiarstiev
+# hodnosti, rasy, artefakty (väčšina vzorov overená morfologickým slovníkom)
+postava ž g=postáv
+poloboh ch pn=polobohovia
+kopáč ch
+kopáčka ž g=kopáčok
+pracovník ch
+skúmateľ ch pn=skúmatelia
+skúmateľka ž g=skúmateliek
+speleológ ch pn=speleológovia
+speleologička ž g=speleologičiek
+zberateľ ch pn=zberatelia
+zberateľka ž g=zberateliek
+kurátor ch
+kurátorka ž g=kurátoriek
+banditka ž g=banditiek
+lúpežník ch
+zabijak ch
+náčelníčka ž g=náčelníčok
+dobyvateľ ch pn=dobyvatelia
+dobyvateľka ž g=dobyvateliek
+domorodec ch domorodc
+domorodkyňa u g=domorodkýň
+pútnik ch
+pútnička ž g=pútničiek
+tulák ch
+tuláčka ž g=tuláčok
+pocestná adj
+lovkyňa u g=lovkýň
+kočovník ch
+svetobežník ch
+svetobežníčka ž g=svetobežníčok
+priekopník ch
+priekopníčka ž g=priekopníčok
+zberač ch
+zberačka ž g=zberačiek
+mastičkár ch
+mastičkárka ž g=mastičkárok
+balzamovač ch
+ošetrovateľka ž g=ošetrovateliek
+bylinkár ch
+bylinkárka ž g=bylinkárok
+magister ch magistr
+magistra ž g=magistier
+lekár ch
+lekárka ž g=lekárok
+chirurg ch pn=chirurgovia
+chirurgička ž g=chirurgičiek
+dvoran ch pn=dvorania
+dvoranka ž g=dvoraniek
+seržantka ž g=seržantiek
+zemepán ch
+čakateľ ch pn=čakatelia
+čakateľka ž g=čakateliek
+novic ch
+novicka ž g=noviciek
+zasvätenec ch zasvätenc
+žiak ch
+žiačka ž g=žiačok
+majsterka ž g=majsteriek
+ašpirant ch
+ašpirantka ž g=ašpirantiek
+adept ch
+adeptka ž g=adeptiek
+kaplán ch
+kanonik ch
+láma hr
+patriarcha hr
+lupič ch
+lupička ž g=lupičiek
+vreckár ch
+vreckárka ž g=vreckárok
+vlamač ch
+vlamačka ž g=vlamačiek
+podvodník ch
+podvodníčka ž g=podvodníčok
+zelenáč ch
+pozorovateľ ch pn=pozorovatelia
+pozorovateľka ž g=pozorovateliek
+stopárka ž g=stopárok
+prieskumník ch
+prieskumníčka ž g=prieskumníčok
+zved ch pn=zvedovia
+lukostrelec ch lukostrelc
+lukostrelkyňa u g=lukostrelkýň
+výletník ch
+výletníčka ž g=výletníčok
+návštevník ch
+návštevníčka ž g=návštevníčok
+účastník ch
+účastníčka ž g=účastníčok
+cestovateľ ch pn=cestovatelia
+cestovateľka ž g=cestovateliek
+moreplavec ch moreplavc
+objaviteľ ch pn=objavitelia
+objaviteľka ž g=objaviteliek
+dobrodruh ch pn=dobrodruhovia
+dobrodružka ž g=dobrodružiek
+junák ch
+deva ž g=diev
+bitkár ch
+bitkárka ž g=bitkárok
+bojovníčka ž g=bojovníčok
+zápasník ch
+zápasníčka ž g=zápasníčok
+chmaták ch
+chmatáčka ž g=chmatáčok
+ozbrojenec ch ozbrojenc
+šermiar ch
+šermiarka ž g=šermiarok
+hrdina hr
+hrdinka ž g=hrdiniek
+šampión ch
+šampiónka ž g=šampiónok
+zaklínač ch
+vyvolávač ch
+divotvorca hr
+divotvorkyňa u g=divotvorkýň
+kúzelník ch
+kúzelníčka ž g=kúzelníčok
+černokňažník ch
+mág ch pn=mágovia
+polobohyňa u g=polobohýň
+elfka ž g=elfiek
+trpaslíčka ž g=trpaslíčok
+gnómka ž g=gnómok
+orkyňa u g=orkýň
+vykopávač ch
+vykopávačka ž g=vykopávačiek
+odkrývač ch
+odkrývačka ž g=odkrývačiek
+plieniteľ ch pn=plienitelia
+plieniteľka ž g=plieniteľiek
+drancovník ch
+drancovníčka ž g=drancovníčok
+lúpežníčka ž g=lúpežníčok
+nájazdník ch
+nájazdníčka ž g=nájazdníčok
+pustošiteľ ch pn=pustošitelia
+pustošiteľka ž g=pustošiteľiek
+zabijačka ž g=zabijačiek
+troglodyt ch
+troglodytka ž g=troglodytiek
+kočovníčka ž g=kočovníčok
+balzamovačka ž g=balzamovačiek
+panoš ch
+panoška ž g=panošiek
+korúhevník ch
+korúhevníčka ž g=korúhevníčok
+kavalier ch
+kavalierka ž g=kavalieriek
+zemepánka ž g=zemepánok
+paladin ch
+paladinka ž g=paladiniek
+zasvätenkyňa u g=zasvätenkýň
+akolytka ž g=akolytiek
+kaplánka ž g=kaplánok
+kanonička ž g=kanoničiek
+kradoš ch
+kradoška ž g=kradošiek
+zelenáčka ž g=zelenáčok
+zvedka ž g=zvediek
+kušiar ch
+kušiarka ž g=kušiariek
+ostrostrelkyňa u g=ostrostrelkýň
+moreplavkyňa u g=moreplavkýň
+ozbrojenkyňa u g=ozbrojenkýň
+zaklínačka ž g=zaklínačiek
+vyvolávačka ž g=vyvolávačiek
+očarúvač ch
+očarúvačka ž g=očarúvačiek
+černokňažníčka ž g=černokňažníčok
+nekromant ch
+nekromantka ž g=nekromantiek
+mágyňa u g=mágýň
+pracovníčka ž g=pracovníčok
+bandita hr pn=banditi
+pocestný adj
+putujúci adj
+putujúca adj
+matriarcha ž g=matriárch
+ostrostrelec ch ostrostrelc
+hatamoto cho hatamot
+rónin cho
+šógun cho
+medailón du
+Excalibur du
+Búrkonos d
+Mjölnir du
+Štiepač s
+Temnozub d
+Orkrist du
+Grayswandir du
+Obrobijec ch Obrobijc
+Ogrobijec ch Ogrobijc
+napravač ch
+napravačka ž g=napravačiek

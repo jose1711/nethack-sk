@@ -1,0 +1,231 @@
+#1
+["Nájdi Thotha Amona, poraz ho a vráť nám Ahrimanovo srdce."]
+#2
+"Svet naliehavo potrebuje tvoju pomoc, %p.
+
+"Asi pred šiestimi mesiacmi som sa dozvedel, že záhadný čarodejník,
+známy ako Thoth Amon, začal okolo seba zhromažďovať veľkú bandu
+hrdlorezov a lúpežníkov.
+
+"Zhruba v tom istom čase ľudia, s ktorými si kedysi jazdil%{u:|a},
+"oslobodili" z turánskej karavány mocný čarovný talizman,
+Ahrimanovo srdce.
+
+"Thoth Amon a jeho Čierna horda sa prihnali do Oázy Dualov,
+porazili tamojších ľudí a vyhnali ich do púšte.  Zmocnil sa
+Ahrimanovho srdca a chce si ho podrobiť.  Vycítil som
+jemné zmeny v prúdoch osudu a pridal som sa k týmto ľuďom.
+Potom som poslal po teba.
+
+"Ak si Thoth Amon dokáže Ahrimanovo srdce podrobiť, bude
+takmer nezničiteľný.  Potom zotročí myseľ ľudí na celom svete.
+Si naša jediná nádej.  Bohovia sú ti naklonení a s pomocou
+%d{g} môžeš Thotha Amona poraziť jedine ty.
+
+"Musíš ísť do Oázy Dualov.  Odtiaľ môžeš Thotha Amona
+vystopovať, poraziť ho a vrátiť nám Ahrimanovo srdce.  Až
+potom bude svet v bezpečí."
+#3
+["Takto %a %c nekoná.  Vráť sa, keď svoje viny odčiníš."]
+#4
+"%p!  Zabud%{u:ol|la} si, čo znamená byť %a!
+Ak sa v tomto stave pokúsiš premôcť Thotha Amona, určite
+ti zotročí dušu.  Tvoja jediná nádej, a aj naša, je v očistení.
+Choď a vráť sa, keď budeš pripraven%{u:ý|á}."
+#5
+["Máš primálo skúseností.  Vráť sa, keď z teba bude %R."]
+#6
+"%p, obávam sa, že na stretnutie s Thothom Amonom máš ešte
+primálo skúseností.  Poraziť by ho moh%{u:ol|la} len %R
+s pomocou %d{g}."
+#7
+"Moje zvieratká si dnes večer pochutia na tvojej mŕtvole!"
+#8
+"Ty máš byť %r?  Na smiech."
+#9
+"Utekaj, kým môžeš, %c.  Moje ďalšie kúzlo bude tvoje posledné."
+#10
+"Do tvojej kože si dám zviazať ďalšiu knihu kúziel."
+#11
+"%d ťa už neochráni.  Tu zomrieš."
+#12
+"Si príliš %a, a to ťa oslabuje.  Mňa neporazíš."
+#13
+"Len poď, %c.  Zabijem ťa a potom pošlem hordu na tvoj kmeň."
+#14
+"Keď budeš po smrti, moja horda dorazí Peliasa aj tvoj kmeň."
+#15
+"Bojuj, %c, alebo sa mocného Thotha Amona bojíš?"
+#16
+"Je po tebe, %c.  Moje víťazstvo je úplné."
+#17
+"Thoth Amon sa vyzná v čiernej mágii, no studená oceľ ho zraní."
+#18
+"Pamätaj, že Thoth Amon je veľký čarodejník.  Žil už za čias Atlantídy."
+#19
+"Ak neuspeješ, %p, dlho týchto ľudí neochránim."
+#20
+"Do Oázy Dualov sa musíš zakrádať veľmi potichu.  Horda bude v strehu."
+#21
+"V núdzi vzývaj %d{a}."
+#22
+"Nech ťa %d chráni a vedie tvoje kroky."
+#23
+"Ak sa ti dostane do rúk Ahrimanovo srdce, nos ho pre šťastie."
+#24
+"Proti čarom Thotha Amona sa ja nepostavím.  Tebe však pomôže %d."
+#25
+"Neboj sa Thotha Amona.  Viem, že ho dokážeš poraziť."
+#26
+"Čaká ťa veľká cesta, %p, no najprv musíš poraziť Thotha Amona."
+#27
+[Prichádzaš k táboru kmeňa Dualov, no blízko cítiš zlú mágiu.]
+#28
+Ostražito sa rozhliadaš a všetkými zmyslami hľadáš známky
+možného nebezpečenstva.  V diaľke %x známe obrysy
+tábora kmeňa Dualov.
+
+Ale prečo, hovoríš si, by tam mal byť Pelias?
+
+Zrazu sa ti zježili chĺpky na krku, lebo vo vzduchu cítiš
+prítomnosť zlej mágie.
+
+Bez rozmýšľania si pripravuješ zbraň a popod nos si mrmleš:
+
+    "%d je mi svedkom, že dnes potečie krv."
+#29
+[Toto je určite brloh Thotha Amona.]
+#30
+Chĺpky na šiji sa ti ježia, lebo v samom vzduchu okolo seba
+cítiš akúsi silu.  Premáhaš pradávny strach, ktorý ťa núti
+obrátiť sa a utekať.  Toto je určite brloh Thotha Amona.
+#31
+Znova cítiš, že vzduch okolo teba je ťažký od zlovoľnej čarovnej sily.
+#32
+[Cítiš, ako ti rukami prúdi moc Ahrimanovho srdca.]
+#33
+Keď dvíhaš Ahrimanovo srdce, cítiš, ako ti jeho moc
+prúdi rukami.  Akoby bolo naraz na dvoch či viacerých miestach,
+hoci ho držíš v ruke.
+#34
+"Boje tu boli dobré – pôda je nasiaknutá krvou našich nepriateľov!"
+#35
+"Pamätaj, že sláva je drviť nepriateľov pod nohami!"
+#36
+"Zase nastanú dobré časy, keď je horda porazená."
+#37
+"Víťazstvom nad Thothom Amonom si nášmu kmeňu získal%{u:|a} veľkú česť."
+#38
+"Raz sa staneš dôstojn%{u:ým nástupcom|ou nástupkyňou} Peliasa."
+#41
+"Odkedy prišla horda, veľa sa toho vyplieniť nedá."
+#42
+"Horda má veľa bojovníkov, ale málo odvahy."
+#43
+"Pelias je čudák, ale pomáhal nám brániť sa."
+#44
+["Vezmi Amulet k oltáru %d{g} v Astrálnej sfére a obetuj ho."]
+#45
+"To je zázrak, %p.  Bál som sa, že na svojej výprave nemôžeš
+uspieť, a ty tu stojíš a máš Amulet
+z Yendoru!
+
+"Odkedy si odiš%{u:iel|la}, bez prestania študujem texty mágov.
+V Knihe Skelos som našiel toto:
+
+    %d dá poslať na svet dieťa.  To dieťa zosilnie skúškami
+    v boji i v mágii, lebo tak znie vôľa %d{g}.
+    Hovorí sa, že dieťa %d{g} získa späť Amulet z Yendoru,
+    ktorý na počiatku vekov ukradli Stvoriteľovi.
+
+"Keďže Amulet teraz máš ty, %p, tuším, že Kniha
+hovorí o tebe.
+
+    Dieťa %d{g} vezme Amulet a vydá sa do Astrálnej sféry,
+    kde stojí Veľký chrám %d{g}.  Amulet
+    tam na oltári prinesie ako obetu.  Potom sa dieťa
+    postaví po boku %d{g} ako naveky prvé medzi barbarmi.
+
+"To je všetko, čo viem, %p.  Dúfam, že ti to pomôže."
+#46
+[Thoth Amon ťa preklial, no cítiš, že tá ohromná čarovná moc slabne.]
+#47
+Thoth Amon klesol na zem a vyriekol proti tebe poslednú kliatbu.  Potom
+sa jeho telo pomaly stratilo, akoby sa rozplynulo vo vzduchu.  Pomaly
+si uvedomuješ, že ohromná čarovná moc, ktorá bola vo vzduchu,
+začína slabnúť.
+#48
+["Konečne si späť.  Musíš sa vydať na veľkú výpravu."]
+#49
+"Á, %p.  Konečne si späť.  Svet zúfalo potrebuje
+tvoju pomoc.  Musíš sa vydať na veľkú výpravu.
+
+"Najprv však musím zistiť, či si na takú úlohu pripraven%{u:ý|á}."
+#50
+["Tvojou zradou trpí %d a Thoth Amon nás čoskoro zničí.  Zmizni!"]
+#51
+"Fuj!  Zradil%{u:|a} si bohov, %p.  Nikdy nedosiahneš
+slávu, po ktorej túžiš.  Zi%{u:šiel|šla} si z pravej cesty, a tým sa
+ti táto budúcnosť zavrela.
+
+"Budem týchto ľudí chrániť, ako sa len dá, ale Thoth Amon ma čoskoro
+premôže a zničí všetkých, čo ťa kedysi volali %s.  A teraz zmizni!"
+#52
+"%p, si späť.  Si už na tú úlohu pripraven%{u:ý|á}?"
+#53
+"Znova stojíš predo mnou, %p.  Iste sa ti už podarilo pripraviť sa."
+#54
+[Oáza Dualov je na dosah.]
+#55
+Púštny vánok k tebe nesie vôňu vody.  Vieš,
+že Oáza Dualov je na dosah.
+#56
+Opäť máš možnosť vkradnúť sa do Oázy Dualov.
+#57
+[Thoth Amon sa chvasce, že zabil mnohých.  "Priprav sa na smrť, %c."]
+#58
+"Tak.  Toto na mňa posiela ten druhotriedny čarodejník Pelias.
+Pred tebou som zabil už mnohých.  Veľa zábavy si s tebou neužijem.
+
+"Priprav sa na smrť, %c."
+#59
+"Už som s tebou stratil priveľa času.  Teraz zomrieš."
+#60
+"Zase si tu, %c!  Už si pripraven%{u:ý|á} na smrť?"
+#61
+"Vezmem si späť Ahrimanovo srdce, ty úbohá napodobenina bojovníka.
+A tvoj život tiež."
+#62
+Opäť sa blížiš k táboru kmeňa Dualov.  Vieš, že Pelias
+ťa tam bude čakať.
+#63
+[Pelias ti káže strážiť Ahrimanovo srdce a vrátiť sa po víťazstve.]
+#64
+Keď Pelias uvidel Ahrimanovo srdce, usmial sa a povedal:
+
+    Výborne, %p.  Zachránil%{u:|a} si svet pred istou skazou.
+    Čo teraz máme spraviť s Ahrimanovým srdcom?
+
+    Títo ľudia, akokoľvek sú statoční, ho neustrážia pred inými
+    čarodejníkmi, ktorí ho vycítia, tak ako ho vycítil Thoth Amon.
+
+    Vezmi si Ahrimanovo srdce so sebou, %p.  Bude ťa
+    na cestách chrániť a ty ho ustrážiš najlepšie.  Vydávaš sa
+    na výpravu oveľa väčšiu, než tušíš.
+
+    Pamätaj na mňa, %p, a vráť sa po víťazstve.  Vtedy
+    ti poviem, čo musíš urobiť.  Keď nadíde čas,
+    pochopíš.
+#65
+["Ahrimanovo srdce si nechaj.  Vráť sa do Podzemia skazy hľadať Amulet."]
+#66
+Pelias s úctou hľadí na Ahrimanovo srdce a potom znova na teba.
+
+"Odteraz je v tvojej opatere a nadišiel čas pokračovať v hľadaní
+Amuletu.  Podzemie skazy čaká na tvoj návrat cez
+čarovný portál, ktorý ťa sem priviedol."
+#67
+Znova, a možno naposledy, ako sa ti zdá, prichádzaš
+k táboru kmeňa Dualov.
+#68
+"Povedz nám, %p, darilo sa ti na tvojej veľkej výprave?"

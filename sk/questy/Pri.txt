@@ -1,0 +1,139 @@
+#1
+[Nalzok vtrhol do Veľkého chrámu a zmocnil sa Mitry svätosti.  Poraz ho a získaj ju späť.]
+#2
+"Áno, %p.  Teraz si naozaj pripraven%{u:ý|á}.  Počúvaj ma
+a poviem ti, čo sa prihodilo:
+
+"Nedávno počas jednej z Veľkých slávností vtrhol Nalzok s légiou
+nemŕtvych do Veľkého chrámu.  Mnoho akolytov zabili, a medzi nimi
+aj toho, ktorý niesol Mitru svätosti.
+
+"Napokon Nalzok z pomstychtivosti znesvätil tunajší oltár.
+Bez neho sme nemohli podniknúť protiútok.  Akolytov teraz
+ostalo tak málo, že nemŕtvych ledva držia od tela.
+
+"Potrebujeme, aby si naš%{u:iel|la} Nalzokov chrám a odtiaľ sa
+vydal%{u:|a} do Nalzokovho brlohu.  Ak sa ti ho podarí poraziť
+a Mitru svätosti vrátiť sem, dokážeme zahnať légie
+nemŕtvych, ktoré prznia túto krajinu.
+
+"%d nech ťa sprevádza, %p."
+#3
+[Zi%{u:šiel|šla} si z pravej cesty.  Vráť sa, keď sa očistíš.]
+#5
+[%rC Nalzokovi neodolá.  Vráť sa, keď z teba bude %R.]
+#6
+"Žiaľ, %p, ešte nenadišiel čas.  %{u:Obyčajný|Obyčajná} %r by
+Nalzokovej moci nikdy neodolal%{u:|a}.  Choď znova do sveta a vráť sa,
+keď dosiahneš hodnosť, ktorá znie %R."
+#20
+"Maj sa na pozore, okolo Nalzokovho chrámu je veľký cintorín."
+#21
+"Na Nalzoka možno zapôsobíš čarovným chladom."
+#22
+"Získaj Mitru svätosti a nasaď si ju, ak môžeš.  Pomôže ti proti Nalzokovi."
+#24
+"Légie nemŕtvych sú najslabšie za denného svetla."
+#26
+"Nasaď si Mitru svätosti.  Pomôže ti proti nemŕtvym."
+#27
+[Si pri Veľkom chráme, dvere sú zatvorené.  Najvyšší kňaz potrebuje tvoju pomoc!]
+#28
+Ocitáš sa na dohľad od Veľkého chrámu.  Niečo tu očividne
+nie je v poriadku.  Dvere Veľkého chrámu, inokedy otvorené
+dokorán, sú zatvorené.  Vonku sa šuchtajú čudné ľudské
+postavy.
+
+Uvedomuješ si, že najvyšší kňaz potrebuje tvoju pomoc!
+#29
+[Všade okolo je zápach síry, škreky a stony nemajú konca.]
+#30
+Všade okolo teba je zápach síry a na myseľ ti dolieha škrek
+a ston mučených duší.
+
+Pred tebou je medzi bublajúcimi jamami lávy malá čistina...
+#32
+[Dvíhaš Mitru svätosti a pri tebe je %d; vráť ju najvyššiemu kňazovi.]
+#33
+Keď dvíhaš Mitru svätosti, cítiš, ako ti dušu napĺňa
+%d.  Teraz už vieš, prečo ju Nalzok z Veľkého chrámu
+ukradol.  Kto by ju nosil a slúžil pri tom správnemu
+bohu, ten by jeho plány ľahko zmaril.
+
+Vnímaš posolstvo a vieš, že ho posiela %d.  Nemá slová, no
+máš dojem, že sa musíš čo najskôr vrátiť
+k najvyššiemu kňazovi.
+#34
+"Pozdravujem ťa, %r.  Rád ťa znova vidím."
+#36
+"Vitaj späť, %s!  S Mitrou svätosti nám nijaký nemŕtvy neodolá."
+#37
+"Nalzokovi je koniec, buď zvelebené meno %d{g}."
+#39
+"Pozdravujem ťa, vážen%{u:ý|á} %r.  Rád ťa vidím."
+#44
+[Vezmi Amulet do Astrálnej sféry a obetuj ho na oltári %d{g}.]
+#45
+"Zvíťazil%{u:|a} si, %p!  %d je určite s tebou.  Teraz
+musíš vziať Amulet a obetovať ho na oltári %d{g} v
+Astrálnej sfére.  Tuším, že v tomto živote ťa už nikdy
+neuvidím, no dúfam, že sa stretneme pri nohách %d{g}."
+#46
+[Nalzok zomiera.  Moloch o tebe vie a na Nalzoka sa hnevá.]
+#47
+Cítiš, ako sebou éter prudko trhol, keď sa Nalzokovo telo
+rozplynulo v oblaku jedovatého plynu.
+
+Zrazu zahrmel hlas:
+
+    "Porazil%{u:|a} si najmenšieho z mojich prisluhovačov, %r.
+    Vedz, že Moloch odteraz o tebe vie.
+    A s tebou, Nalzok, si to za tvoje zlyhanie
+    vybavím, keď sa mi bude chcieť."
+
+Potom počuješ Nalzokov hlas, ako vreští hrôzou...
+#48
+[Si späť a my potrebujeme tvoju pomoc.  Si pripraven%{u:ý|á}?]
+#50
+[Si kacír%{u:|ka} a odchýlil%{u:|a} si sa od učenia %d{g}.]
+#54
+[Si pri Nalzokovom chráme.  Stopa k Nalzokovi vedie ďalej.]
+#55
+Stojíš pred veľkým cintorínom.  Obloha je plná mrakov, ktoré smerom
+k stredu akoby hustli.  Cítiš prítomnosť nemŕtvych, a je ich
+viac než kedykoľvek predtým.
+
+Spomínaš si, ako ti najvyšší kňaz Nalzokov chrám opisoval.
+Nalzokovu stopu nájdeš niekde pred sebou.
+#57
+[Posiela ťa najvyšší kňaz, no akolyta z teba nie je.  Zničím ťa.]
+#58
+"Á, tak najvyšší kňaz poslal po Mitru svätosti
+ďalšieho akolytu.
+
+"Nie, vidím, že akolyta z teba nie je.  Možno sa dnes predsa len
+zabavím.  Priprav sa na smrť, %r!  Mitru svätosti
+nikdy nezískaš."
+#63
+[Gratulujem, %p.  Mitru svätosti si nechaj, choď a získaj Amulet.]
+#64
+"Si späť, %p.  A vidím, že máš Mitru svätosti.
+Gratulujem.
+
+"Meditoval som a dostal som pokyn od posla, za ktorým stojí
+%d.  Príkaz znie, aby si si Mitru svätosti
+nechal%{u:|a}.  S ňou musíš získať Amulet
+z Yendoru.
+
+"Choď a %d nech vedie tvoje kroky."
+#65
+[Mitra svätosti je teraz tvoja.  Vráť sa do Podzemia skazy a nájdi Amulet.]
+#66
+Najvyšší kňaz opakuje, že Mitra svätosti je teraz tvoja.
+
+"Nadišiel čas pokračovať v hľadaní Amuletu.
+Podzemie skazy čaká na tvoj návrat cez čarovný portál,
+ktorý ťa sem priviedol."
+#67
+Opäť hľadíš na Veľký chrám.  Tušíš, že sem možno prichádzaš
+naposledy.

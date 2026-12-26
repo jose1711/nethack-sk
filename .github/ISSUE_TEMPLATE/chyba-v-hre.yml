@@ -1,0 +1,16 @@
+name: Pád hry alebo iný problém
+description: Hra spadla, nedá sa zostaviť alebo sa správa inak, než má
+labels: [hra]
+body:
+  - type: textarea
+    id: popis
+    attributes:
+      label: Čo sa stalo
+      description: Čo si urobil(a) a čo hra spravila. Pri chybe zostavenia prilož koniec súboru build.log.
+    validations:
+      required: true
+  - type: input
+    id: system
+    attributes:
+      label: Systém a terminál
+      placeholder: napr. Ubuntu 26.04, GNOME Terminal

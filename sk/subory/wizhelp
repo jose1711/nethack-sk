@@ -1,0 +1,51 @@
+Stručný prehľad ladiaceho režimu:
+
+^E  ==  odhaliť tajné dvere a pasce v okolí
+^F  ==  zmapovať úroveň; odhalí pasce a tajné chodby, ale nie tajné dvere
+^G  ==  vytvoriť príšeru podľa názvu alebo triedy
+^I  ==  identifikovať veci v inventári
+^T  ==  teleportovať sa v rámci úrovne
+^V  ==  teleportovať sa medzi úrovňami; '?' ponúkne zvláštne miesta
+^W  ==  želať si vec, pascu alebo niektorý druh terénu
+^X  ==  zobraziť stav a vlastnosti postavy (rozšírený výpis)
+
+#debugfuzzer    == hra hrá sama, kým nenastane chyba; varovania
+                   "impossible" sa menia na havarijné ukončenie
+#levelchange    == nastaviť úroveň skúseností postavy
+#lightsources   == zobraziť pohyblivé zdroje svetla
+#migratemons    == zobraziť sťahujúce sa príšery; [Zos] prípadne ich vytvoriť
+#panic          == vyskúšať havarijné ukončenie (pozor: táto hra sa skončí)
+#polyself       == premeniť sa
+#stats          == zobraziť štatistiku pamäte
+#terrain        == zobraziť úroveň (viac možností ako v bežnej hre)
+#timeout        == zobraziť časovače a dočasné vlastnosti postavy
+#vision         == zobraziť pole viditeľnosti
+#wizborn        == zobraziť počty vzniknutých, mŕtvych a vyhubených príšer
+#wizcast        == čarovať ľubovoľné kúzlo
+#wizdispmacros  == [Zos] skontrolovať vnútorné triedenie zobrazenia
+#wizfliplevel   == prevrátiť túto úroveň podzemia
+#wizintrinsic   == nastaviť trvanie vybraných vlastností
+#wizkill        == odstrániť príšery z hry
+#wizloaddes     == načítať a spustiť lua skript s opisom zvláštnej úrovne
+#wizloadlua     == načítať a spustiť lua skript
+#wizmakemap     == vytvoriť túto úroveň podzemia nanovo
+#wizmondiff     == [Zos] skontrolovať nezrovnalosti v obťažnosti príšer
+#wizobjprobs    == [Zos] zobraziť skutočné pravdepodobnosti vzniku vecí
+#wizrumorcheck  == skontrolovať zoznam klebiet; ukáže aj prvý, druhý a posledný
+                   náhodný nápis, náhrobný nápis a halucinovanú príšeru
+#wizseenv       == zobraziť, z ktorých strán sú miesta na mape videné
+#wizsmell       == ovoňať príšeru
+#wiztelekinesis == čarovne odsunúť príšeru
+#wizwhere       == zobraziť umiestnenie všetkých zvláštnych úrovní
+#wmode          == zobraziť režimy stien
+
+Voľby:
+debug_hunger    == postava nehladuje
+debug_mongen    == príšery náhodne nevznikajú
+debug_overwrite_stairs
+                == schody sa dajú nahradiť iným terénom
+monpolycontrol  == pri každej premene príšery sa spýtať na novú podobu
+sanity_check    == pred každým ťahom skontrolovať príšery, veci a mapu
+wizweight       == pri názvoch vecí ukazovať aj ich hmotnosť
+
+[Zos] = dostupné len pri určitých voľbách zostavenia

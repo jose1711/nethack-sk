@@ -1,0 +1,200 @@
+#1
+[Nájdi Surturovu jaskyňu, poraz lorda Surtura a vráť sa s Guľou osudu.]
+#2
+"Nie je to jasné, %p, lebo bez našej relikvie vidím len málo.
+Teraz je však pravdepodobné, že lorda Surtura dokážeš poraziť a
+Guľu osudu získať späť.
+
+"Nedávno lord Surtur a jeho prisluhovači zaútočili na toto miesto.
+Otvorili obrovské sopečné prieduchy, ktoré %x okolo kopca, a vyrazili
+do boja.  Vedela som, že sa to stane, a vyprosila som si skupinu
+bojovníkov na obranu tohto miesta.  Tých pár, čo tu %x, sú najmocnejší
+z Valhaly a jediní, čo ostali zo stovky.  Poslal%{d:|a} ich %d.
+
+"Napriek veľkej a slávnej bitke, ktorú sme zviedli, sa lordovi Surturovi
+napokon podarilo Guľu osudu ukradnúť.  Tým sa narušila rovnováha
+vesmíru a ak sa Guľa nevráti do mojej opatery, lord Surtur môže
+spustiť Ragnarök.
+
+"Musíš nájsť vchod do Surturovej jaskyne.  Odtiaľ choď dolu
+a nájdeš brloh lorda Surtura.  Poraz ho a vráť mi
+Guľu osudu."
+#3
+[Takto %a %c nekoná.  Vráť sa, keď sa očistíš.]
+#4
+"NIE!  To je hrozné.  Vidím, ako sa stávaš spojenkyňou lorda Surtura
+a vedieš jeho vojská v posledných veľkých bitkách.  To sa nesmie
+stať!  Zabudla si, čo znamená byť %a.  Musíš sa očistiť a vrátiť sa,
+až keď znova dosiahneš čistotu."
+#5
+[Vráť sa, keď z teba bude %R.]
+#6
+"Vidím, ako bojuješ s lordom Surturom, %p.  Nie si však pripravená
+a ak budeš pokračovať, zahynieš jeho rukou.  Nie.  Takto to nejde.
+Choď späť do sveta a získaj viac skúseností v boji.
+Lorda Surtura dokážeš poraziť, až keď sa vrátiš ako %R."
+#7
+"Som tvoja smrť, %c."
+#8
+"Nemôžeš zvíťaziť, %r.  Každý tvoj krok som predvídal."
+#9
+"Keď mi nebudeš stáť v ceste, Valhala bude moja."
+#10
+"Keď som bral Guľu osudu, pobil som desiatky tých najlepších, čo ich %d má.  Naozaj si myslíš, že mi odolá jediná %c?"
+#11
+"Kto odnáša do Valhaly duše valkýr, %r?"
+#12
+"Nie, %d ti tu nepomôže."
+#13
+"Si mi ty ale nástroj v rukách %d{g}, %p.  Slaboch si!"
+#14
+"Ešte som nevidel, aby bola nejaká %c v boji taká nemotorná."
+#15
+"Teraz zomrieš, sestrička."
+#16
+"Telo ti zničím teraz, dušu, keď moje hordy dobyjú Valhalu!"
+#17
+"Choď s požehnaním %d{g}."
+#18
+"V núdzi vzývaj %d{a}."
+#19
+"Ak môžeš, použi Guľu osudu.  Ochráni ťa."
+#20
+"Na lorda Surtura výborne platí čarovný chlad."
+#21
+"Ak sa chceš postaviť lordovi Surturovi, musíš byť odolná voči ohňu."
+#22
+"Nech %d posilní tvoju ruku s mečom."
+#23
+"Spoľahni sa na %d{a}.  V núdzi ťa neopustí."
+#24
+"S každou chvíľou je pravdepodobnejšie, že príde Ragnarök.  Musíš sa ponáhľať, %p."
+#25
+"Ak lord Surtur ovládne Guľu osudu, bude dosť mocný, aby sa %d{d} postavil oveľa skôr, než určil osud.  To sa nesmie stať!"
+#26
+"Pamätaj na svoj výcvik, %p.  Môžeš uspieť."
+#27
+[Prichádzaš pod Svätyňu osudu.  Niečo nie je v poriadku; je tu láva.]
+#28
+Zjavuješ sa na úpätí zasneženého kopca.  Na vrchole stojí miesto,
+ktoré dobre poznáš, Svätyňa osudu.  Hneď si uvedomuješ,
+že niečo tu vôbec nie je v poriadku!
+
+Miestami sa sneh a ľad roztopili na pariace sa kaluže vody.
+Kopec obkolesujú fumaroly a jazierka bublajúcej lávy.
+Vzduchom sa nesie zápach síry a %x, ako sa k tebe blížia tvory,
+ktoré by v takomto prostredí nemali vedieť žiť.
+#29
+[Toto je brloh lorda Surtura.]
+#30
+Cez mraky sírnych plynov %x skalnú palisádu, ktorú obkolesuje
+priekopa bublajúcej lávy.  Spomínaš si, že ti ju Norna kedysi
+opisovala.  Toto je brloh lorda Surtura.
+#31
+Znova stojíš na dohľad od brlohu lorda Surtura.
+#32
+[Guľu osudu musíš vrátiť Norne.]
+#33
+Keď dvíhaš Guľu osudu, myseľ sa ti zrazu plní obrazmi a vnímaš
+všetky možnosti každej voľby, ktorú by si mohla urobiť.
+Začínaš svoje myšlienky ovládať a usmerňovať a uvedomuješ si,
+že Guľu osudu musíš ihneď vrátiť Norne.
+#34
+"Buď zdravá, statočná %c."
+#35
+"%d nech vedie tvoje kroky, %p."
+#36
+"Norna nám povedala, že sa ti to podarilo!"
+#37
+"Guľu osudu si získala späť práve včas, %p."
+#38
+"Guľa osudu je opäť naša, buď zvelebené meno %d{g}."
+#41
+"Norna slabne.  Bez Gule osudu je jej jasnozrivosť zahmlená."
+#42
+"Musíš sa ponáhľať, %p, inak môže naozaj prísť Ragnarök."
+#43
+"S tým ohavným lordom Surturom by som si to vybavila sama, ale %d mi to zakazuje."
+#44
+[Vezmi Amulet do chrámu %d{g} v Astrálnej sfére a obetuj ho.]
+#45
+"Výborne, %p.  Vidím, že si získala Amulet!
+
+"Musíš ho vziať do Veľkého chrámu %d{g} v Astrálnej sfére.
+Tam musíš Amulet obetovať.  Čaká naň %d.
+
+"A teraz choď, dcéra moja.  Tvoj osud ti povedať nemôžem, lebo moc
+Amuletu ruší moju.  Dúfam, že uspeješ."
+#46
+[Lord Surtur zomiera.]
+#47
+Na tvári lorda Surtura sa zjavilo prekvapenie a hrôza.
+
+    "Nie!!!  Guľa osudu mi klamala!  Oklamali ma!"
+
+Zrazu sa lord Surtur chytil za hlavu, v mukách zreval a zomrel.
+#48
+[Potrebujeme tvoju pomoc.  Si pripravená?]
+#49
+"Á, %p, dcéra moja.  Konečne si späť vo Svätyni
+osudu.  Zúfalo potrebujeme tvoju pomoc, no musím zistiť, či si
+už na takú úlohu pripravená.
+
+"Dovoľ mi čítať tvoj osud..."
+#50
+["Zmizni mi z očí a nikdy sa nevracaj."]
+#51
+"Nie, %p.  Tvoj osud je spečatený.  Musím sa poobzerať po inej
+hrdinke.  Zmizni mi z očí a nikdy sa nevracaj.  Vedz, že v tomto
+živote už nikdy neuspeješ a brány Valhaly sú pre teba zavreté."
+#52
+"Dovoľ mi teraz čítať tvoju budúcnosť, %p, možno sa ti ju podarilo
+dostatočne zmeniť..."
+#53
+"Znova budem čítať tvoj osud, dcéra moja.  Dúfajme obidve, že si
+sa zmenila a si na túto úlohu pripravená..."
+#54
+[Toto je vchod do Surturovej jaskyne.]
+#55
+Ľad a sneh vystriedalo dno údolia.  Pred sebou %x obrovský
+okrúhly kopec, okolo ktorého sú jazierka lávy.  Toto je teda vchod
+do Surturovej jaskyne.  Vyzerá to však, že bez boja sa dnu
+nedostaneš.
+#56
+Znova stojíš pred vchodom do Surturovej jaskyne.
+#57
+["Guľa osudu mi ukázala, že ťa musím zabiť."]
+#58
+"Tak!  Norna napokon predsa niekoho poslala.  A je to %c!
+
+"Myslel som si, že keď Guľu osudu ovládnem, budem môcť vyzvať na boj
+%d{a}, no ukázala mi, že najprv musím zabiť teba!  Tak poď, sestrička.
+Keď ťa porazím, môžem konečne začať poslednú bitku, a mojím
+súperom bude %d."
+#59
+"Znova ma vyzývaš, %r.  Dobre.  Teraz ťa zabijem."
+#60
+"Ešte si sa nepoučila?  Lorda Surtura neporazíš!"
+#61
+"Zabijem ťa, %c, a Guľu osudu ti vyrvem z dolámaných rúk."
+#62
+Znova si blízko príbytku, kde žije Norna.
+#63
+[Vezmi si Guľu osudu.  Hľadaj Amulet.]
+#64
+Keď sa blížiš, Norna vstáva a dotýka sa Gule osudu.
+
+"Guľu osudu si môžeš vziať so sebou, %p.  Odobrala som jej
+moc predpovedať budúcnosť, lebo takú moc nemá mať nijaký
+smrteľník.  Jej ostatné schopnosti sú ti však k dispozícii.
+
+"Teraz musíš v mene %d{g} začať hľadať Amulet z Yendoru.
+Nech tvoje kroky vedie %d, dcéra moja."
+#65
+[Guľa osudu je odteraz v tvojej opatere.  Vráť sa portálom a nájdi Amulet.]
+#67
+Znova sa zjavuješ blízko príbytku, kde žije Norna.  Nedá ti pokoj
+pocit, že sem možno prichádzaš naposledy.
+#68
+"Vítam ťa, %p.  Tvojmu hľadaniu Amuletu som nemohla venovať
+toľko pozornosti, koľko by som chcela.  Ako sa ti darí?"

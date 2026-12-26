@@ -1,0 +1,4 @@
+#!/bin/sh
+# NetHack po slovensky; vlastné voľby sa dajú pridať: NETHACKOPTIONS="role:Valkyrie" ./nethack-sk
+D=$(dirname "$(readlink -f "$0")")
+NETHACKOPTIONS="language:sk${NETHACKOPTIONS:+,$NETHACKOPTIONS}" exec "$D/hra/bin/nethack" "$@"

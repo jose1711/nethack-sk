@@ -1,0 +1,48 @@
+# NetHack po slovensky
+
+Slovenský preklad hry [NetHack](https://www.nethack.org/) so skloňovaním: „3 dýky dopadli na padací poklop“, „Zasiahla si ľudskú zombiu“. Vety sa prispôsobia aj rodu postavy.
+
+> **Preložil to jazykový model.** Všetky texty preložila umelá inteligencia (LLM Claude) a s ňou vznikli aj úpravy kódu. Človek skontroloval len časť prekladu. Automatické kontroly strážia skloňovanie, rody a jednotnosť názvov, no kostrbatú či nevhodnú vetu nezachytia. **Ak nejakú nájdeš, [nahlás ju](../../issues/new/choose).** Opravy cez pull request sú tiež vítané.
+
+Preložené sú hlášky, názvy príšer a predmetov, questy, encyklopédia, veštby, pomocník aj tutoriál. Želania sa dajú písať po slovensky, aj bez diakritiky. Pribudla ponuka príkazov na klávese Enter, takže netreba poznať všetky skratky.
+
+Nie je to oficiálna verzia NetHacku. Vychádza z vývojovej vetvy `i18n-wip` (NetHack 5.0), takže môže obsahovať aj chyby samotnej hry.
+
+## Inštalácia (Linux)
+
+Treba `git`, `make`, prekladač C, Python 3 a vývojové súbory knižnice `ncurses`:
+
+- Debian, Ubuntu: `sudo apt install git build-essential python3 libncurses-dev`
+- Arch Linux: `sudo pacman -S --needed git base-devel python ncurses`
+
+```sh
+git clone https://github.com/jose1711/nethack-sk.git
+cd nethack-sk
+./zostav.sh
+./nethack-sk
+```
+
+`zostav.sh` stiahne NetHack v správnej verzii, pridá preklad a nainštaluje hru do priečinka `hra/`. Do systému nič nezapisuje. Terminál musí používať UTF-8. Na iných systémoch ako Linux to nie je vyskúšané.
+
+## Ovládanie
+
+- **Enter** otvorí ponuku: najprv veci naokolo (dvere, schody, predmety), potom všetky príkazy so skratkami.
+- **?** je pomocník, **/** vysvetlí, čo je na mape, **S** hru uloží.
+- V ponukách sa chodí šípkami, funguje aj myš.
+- Vlastné nastavenia patria do `~/.nethackrc`. Pôvodné ovládanie vráti `OPTIONS=windowtype:tty,number_pad:0`.
+
+## Ako nahlásiť chybu
+
+[Založ hlásenie](../../issues/new/choose) a napíš, čo hra vypísala. Pomôže aj to, čo sa práve dialo a ako by to malo byť správne. Netreba poznať kód ani anglický originál.
+
+## Ako opraviť preklad
+
+Texty sú v priečinku `sk/`, jeden riadok je `originál=>preklad`. Po úprave spusti `./zostav.sh`, ktorý zároveň skontroluje značky a jednotnosť názvov. Formát opisuje [docs/VYVOJ.md](docs/VYVOJ.md).
+
+## Licencia
+
+[NetHack General Public License](LICENSE), rovnako ako samotný NetHack. Zmenené súbory NetHacku sú vypísané na začiatku `patches/nethack-sk.patch`.
+
+---
+
+**In English:** an unofficial Slovak translation of NetHack 5.0 with full declension, built on the upstream `i18n-wip` branch. All texts were translated by an LLM (Claude) and only partly reviewed by a human. Please report mistakes in the issues.

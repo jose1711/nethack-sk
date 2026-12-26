@@ -1,0 +1,6 @@
+# slovenské predvoľby (sk/predvolby.txt): okná, myš, šípky a numerická klávesnica
+OPTIONS=windowtype:curses,mouse_support,number_pad:1
+# výber vecí ponukou namiesto písmen, otázky áno/nie tiež ponukou
+OPTIONS=force_invmenu,query_menu,hilite_pet
+# zbierať samo len peniaze
+OPTIONS=autopickup,pickup_types:$

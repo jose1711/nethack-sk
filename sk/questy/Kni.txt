@@ -1,0 +1,207 @@
+#1
+[Prejdi cez Sklený ostrov k Ixothovi.  Znič ho a vráť sa s Merlinovým čarovným zrkadlom.]
+#2
+"Á, %p.  Veru, si pripraven%{u:ý|á} ako nikto pred tebou.
+Počuj teda Naše slová:
+
+"Ako si cestou na hrad Kamelot videl%{u:|a}, na týchto poliach sa
+nedávno zviedla veľká bitka.  Vedz, že sám Merlin Nám prišiel
+na pomoc, keď sme tu bojovali s ohavným Ixothom.  Uprostred tej
+bitky zasadil Ixoth Merlinovi strašný úder a zrazil ho.  A keď boli
+Naše sily zatlačené, ukradol Ixoth Merlinovo čarovné zrkadlo.
+
+"Napokon sme bitku zvrátili, no padlo pri tom mnoho rytierov.
+Merlina odniesol jeho učeň, no dosiaľ sa nezotavil.  Bolo Nám
+povedané, že kým má Ixoth Merlinovo čarovné zrkadlo,
+Merlinovi sa zdravie nevráti.
+
+"Týmto ťa poverujeme tou najdôležitejšou z povinností:
+
+"Choď odtiaľto do močarísk a tam nájdeš
+Sklený ostrov.  Odtiaľ musíš vystopovať Ixotha.  Znič
+tú beštiu a vráť Nám Merlinovo čarovné zrkadlo.  Iba tak
+dokážeme Merlinovi vrátiť zdravie."
+#3
+[Choď a kajaj sa.  Vráť sa, keď budeš naozaj %a.]
+#4
+"Robíš Nám hanbu, %p!  Zi%{u:šiel|šla} si z cesty rytierskej cti!
+Choď Nám z očí a kajaj sa.  Vrátiť sa smieš, až keď budeš
+opäť čist%{u:ý|á}."
+#5
+[Na stretnutie s Ixothom nie si pripraven%{u:ý|á}.  Vráť sa, keď z teba bude %R.]
+#6
+"Veru, %p, dobre si si počínal%{u:|a}.  Že si dosiaľ nažive,
+slúži tvojej udatnosti ku cti, no na to, čo žiadame od
+Nášho šampióna, ešte nie si pripraven%{u:ý|á}.  %rC, nech by bol%{u:|a}
+akokoľvek čist%{u:ý|á}, by ohavného Ixotha nikdy neporazil%{u:|a}.
+
+"Choď do sveta a zdokonaľ sa.  Pred Našu tvár sa vráť,
+keď získaš vznešený titul %R."
+#7
+"%{u:Obyčajný|Obyčajná} %r mi nikdy neodolá!"
+#8
+"Teraz ťa zabijem a budem hodovať!"
+#9
+"Úbož%{u:iak|iačka}!  A to má byť %c.  Akú smrť si želáš?"
+#10
+"Najprv ty, %p, a potom si pochutím na kráľovi Artušovi."
+#11
+"Ha!  Zlyhal%{u:|a} si, %r.  Teraz zomrieš."
+#12
+"Zomri, %c.  Proti mojej sile nie si nič."
+#13
+"Vycicám ti špik z kostí, %c."
+#14
+"Tak sa pozrime...  Pečené?  Nie.  Vyprážané?  Ani.  Na rošte?  Ó áno, tak mám rytierov na večeru najradšej."
+#15
+"Sily ťa opúšťajú, %p.  Hodina tvojej smrti sa blíži."
+#16
+"Len si vzývaj %d{a}, %p.  Nič ti to nepomôže."
+#17
+"Pamätaj, %p, vždy kráčaj cestou %d{g}."
+#18
+"Hoci je Ixoth veru mocný nepriateľ, v tvoje víťazstvo pevne veríme."
+#19
+"Maj sa na pozore, Ixoth sa obklopil hordami ohavných tvorov."
+#20
+"Hovorí sa, že v Ixothovom brlohu je nahromadený veľký poklad."
+#21
+"Ak získaš Merlinovo čarovné zrkadlo, %p, zmaríš ním Ixothovu mágiu."
+#22
+"Brány Skleného ostrova strážia neviditeľné sily, %p.  Kráčaj opatrne."
+#23
+"Vráť Nám rýchlo Merlinovo čarovné zrkadlo, %p."
+#24
+"Znič Ixotha, %p, inak hrad Kamelot určite padne."
+#25
+"V núdzi vzývaj %d{a}."
+#26
+"Ak máš nájsť Sklený ostrov, musíš si zachovať čisté srdce."
+#27
+[Po bitke ostali okrem iného dlhé ryhy v hradbách Kamelotu.]
+#28
+Zjavuješ sa v tieni hradu Kamelot.  Hneď si všímaš,
+že niečo nie je v poriadku.  Polia okolo hradu sú pošliapané
+a zvädnuté, akoby sa tu nedávno zviedla veľká bitka.
+
+Keď sa rozhliadaš ďalej, %x v hradbách Kamelotu dlhé ryhy.
+Vieš len o jednom tvorovi, ktorý zanecháva takéto stopy...
+#29
+[%xC vchod do jaskyne v úbočí kopca.]
+#30
+Keď vychádzaš z močarísk, %x pred sebou obrovskú, zívajúcu dieru
+v úbočí kopca.  Zvnútra sa šíri ohavný zápach zdochlín.
+
+Kaluže po oboch stranách vchodu sú znečistené krvou a z hladiny
+trčia kusy hrdzavého kovu a zlámané zbrane.
+#31
+Znova stojíš pri vchode do Ixothovho brlohu.
+#32
+[Cítiš mágiu Merlinovho čarovného zrkadla.]
+#33
+Keď dvíhaš Merlinovo čarovné zrkadlo, cítiš, ako sa okolo teba
+vytvára jeho ochranné pole.  V mysli ti čosi slabo zašumelo,
+akoby si bol%{u:|a} na dvoch miestach naraz a na tom druhom sa práve
+prebúdzal%{u:|a} z dlhého spánku.
+#34
+"Buď zdrav%{u:ý|á}, %p!  Veru, vyzeráš dobre."
+#35
+"Tak čo, %p, naš%{u:iel|la} si Ixotha v močariskách pri Sklenom ostrove?"
+#36
+"Ctihodn%{u:ý|á} %p, zavŕšil%{u:|a} si svoj spravodlivý zámer na Ixothovom tele?"
+#37
+"Veru, lepšieho šampióna by nemal ani sám %l, %p."
+#38
+"Naozaj si získal%{u:|a} späť Merlinovo čarovné zrkadlo?"
+#40
+"Hovorí sa, %p, že v močariskách pri Sklenom ostrove videli Ixotha."
+#41
+"Si teraz naša jediná nádej, %p."
+#43
+"Keď zaútočil Ixoth, zahynulo mnoho udatných rytierov."
+#44
+[Vezmi Amulet do Astrálnej sféry a odovzdaj ho.  Čaká naň %d.]
+#45
+"Vidíme, že sa ti to podarilo, %p!  Teraz ti prikazujeme vziať
+Amulet do Astrálnej sféry a obetovať ho na počesť %d{g}.
+
+"Merlin Nám poradil, že na dosiahnutie tohto cieľa musíš kráčať
+stále nahor cez Sféry živlov.
+
+"%d nech je s tebou, %p."
+#46
+[%n zomiera a preklína ťa.]
+#47
+Ixoth klesol na zem, z otvorenej papule sa mu valila krv a
+vzdorovito preklial teba aj kráľa Artuša:
+
+    "Ešte si nevyhral%{u:|a}, %r.  Prisahám na bohov, že sa vrátim
+    a budem ťa prenasledovať až do hrobu!"
+
+Ixoth divoko švihal chvostom a pokúšal sa k tebe doplaziť, no
+zrútil sa na zem a zahynul v kaluži vlastnej krvi.
+#48
+[Kráľ Artuš skúma, či si pripraven%{u:ý|á} na veľký čin.]
+#49
+"Á, %p.  Vidíme, že k tebe dorazila Naša výzva.
+Zúfalo potrebujeme tvoju udatnosť.  Najprv však musíme
+posúdiť, či si na taký veľký čin pripraven%{u:ý|á}."
+#50
+[%cC ako ty je hanbou rytierskeho stavu.]
+#51
+"Svojou nečistou prítomnosťou robíš hanbu tomuto vznešenému dvoru.
+Boli sme k tebe zhovievaví, no už dosť.  Tvoje meno tu viac nezaznie.
+Týmto ťa zbavujeme titulu, pozemkov aj rytierskeho stavu.
+Zmizni Nám z očí!"
+#52
+"Opäť ťa vítame, %p.  Dúfame, že teraz si už pripraven%{u:ý|á}."
+#53
+"Znova stojíš pred Nami, %p.  Si už pripraven%{u:ý|á}?"
+#54
+[Si pri Sklenom ostrove a %x svätyňu.]
+#55
+Stojíš na úpätí Skleného ostrova.  Na vrchole %x svätyňu.
+Akoby sa tu zbiehali čudné sily a na šiji sa ti ježia
+chĺpky.
+#56
+Znova stojíš na úpätí Skleného ostrova.
+#57
+[Ixoth sa ti posmieva a vyhráža sa Kamelotu.]
+#58
+"Ha!  Ďalší nicotný tvor hľadá smrť, tentoraz %c.  Dnes sa dobre
+navečeriam a zajtra padne hrad Kamelot!"
+#59
+"Zase ma vyzývaš, %r?  Nech je teda tak.  Zomrieš tu."
+#60
+"Si naozaj hlúp%{u:y|a}, %r.  Hneď ťa sprevadím zo sveta."
+#61
+"Tak ty si trúfaš siahnuť na MÔJ majetok!  Tú čačku si vezmem späť,
+ty nicotn%{u:ý|á} %r.  Zomrieš v mukách!"
+#62
+Opäť stojíš v tieni hradu Kamelot.
+#63
+[Merlinovo čarovné zrkadlo je teraz tvoje.  Pomôže ti pri hľadaní Amuletu.]
+#64
+Keď prichádzaš ku kráľovi Artušovi, žiari radosťou a hovorí:
+
+    "Výborne!  Naozaj si šampión hradu Kamelot.  Dostali
+    sme správu, že Merlin sa zotavuje a čoskoro bude
+    opäť s Nami.
+
+    "Odkázal Nám, že strážiť jeho čarovné zrkadlo
+    máš odteraz ty.  Cíti, že na svojich cestách
+    možno budeš jeho moc potrebovať.  Želáme si, aby si
+    Merlinovo čarovné zrkadlo nosil%{u:|a} pri sebe, kým
+    budeš hľadať bájny Amulet z Yendoru."
+#65
+[Merlinovo čarovné zrkadlo je v tvojej opatere.  Vráť sa do Podzemia skazy a nájdi Amulet.]
+#66
+"Opatrne, %p!  Merlinovo čarovné zrkadlo by sa mohlo rozbiť a bola
+by to tragická strata.  Odteraz je v tvojej opatere a nadišiel čas
+pokračovať v hľadaní Amuletu.  Podzemie skazy čaká na tvoj
+návrat cez čarovný portál, ktorý ťa sem priviedol."
+#67
+Znova stojíš pred hradom Kamelot.  Matne tušíš, že pred kráľom
+Artušom stojíš možno naposledy.
+#68
+"Rád ťa vidím, %p.  Ako pokračuje tvoje hľadanie Amuletu z Yendoru?"

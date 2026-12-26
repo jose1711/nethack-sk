@@ -1,0 +1,39 @@
+ Ako funguje nastavovanie volieb počas hry:
+
+ Jednoduchá ponuka volieb ukazuje len malú časť volieb.  Každá zmena
+ sa vykoná hneď a ponuka sa potom zobrazí znova, aby sa dalo meniť
+ ďalej.
+
+ Úplná ponuka volieb ukazuje súčasné hodnoty všetkých volieb a dovolí
+ ti vybrať tie, ktoré chceš zmeniť.  Samotným výberom sa ešte nič
+ nezmení, zmeny sa vykonajú až po zatvorení ponuky.  Vo väčšine
+ rozhraní NetHacku sa ponuka zatvára klávesom <enter> alebo <return>,
+ v iných treba kliknúť na [ok].  Kláves <escape> alebo kliknutie na
+ [cancel] ponuku zatvorí a nevykonané zmeny zahodí.
+
+ Ponuka volieb sa nezmestí na jednu obrazovku.  Niektoré rozhrania
+ ju delia na strany; '>' prejde na ďalšiu stranu a '<' na predošlú.
+ Písmená na výber (a-z) sa tam zvyčajne na každej strane opakujú.
+ Iné rozhrania majú jednu dlhú stranu s posuvníkom.  Keď sa na nej
+ minú písmená a-z a A-Z, ďalšie položky už písmeno nemajú a vyberajú
+ sa kliknutím.
+
+ Voľby typu áno/nie (True/False alebo On/Off) stačí na prepnutie
+ vybrať.  Zložené voľby majú ako hodnotu číslo, jednu z viacerých
+ možností alebo niečo zložitejšie a sú v druhej časti ponuky za
+ voľbami áno/nie.  Pri nich sa ťa hra spýta na novú hodnotu.
+
+ Na začiatku oboch častí sú hodnoty niekoľkých volieb, ktoré sa
+ nedajú vybrať, lebo sa nastavujú len pred začiatkom hry.  Za
+ zloženými voľbami je ešte zopár "iných" volieb, ktoré majú viac
+ hodnôt naraz a pracuje sa s nimi o niečo zložitejšie.
+
+ Niektoré zmeny platia len do uloženia (alebo ukončenia) tejto hry.
+ Zvyčajne ide o veci, ktoré by sa nemuseli hodiť, keby sa uložená hra
+ obnovila na inom počítači s inými možnosťami.  Ostatné voľby sa uložia
+ spolu s hrou a po obnovení zostanú nastavené.  Nič z toho, čo nastavíš
+ v ponuke, neovplyvní iné hry, či už uložené, alebo nové.  Na to treba
+ voľby zapísať do konfiguračného súboru.  Ani potom sa však nezmenia
+ uložené hry, ktoré majú vlastné hodnoty volieb: po obnovení použijú
+ tie svoje.
+

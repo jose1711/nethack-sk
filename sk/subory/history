@@ -1,0 +1,374 @@
+História NetHacku k verzii 5.0
+
+Pohľaď, smrteľník, na počiatky NetHacku...
+
+Pôvodný Hack napísal Jay Fenlason, pomáhali mu Kenny Woodland, Mike Thome
+a Jon Payne.
+
+Andries Brouwer ho v Stichting Mathematisch Centrum (dnes Centrum Wiskunde &
+Informatica) od základu prepísal a urobil z Hacku celkom inú hru.  Zdrojový
+kód Hacku pre systémy UNIX(tm) zverejnil v diskusnej skupine Usenetu
+net.sources (neskôr comp.sources): verziu 1.0 v decembri 1984, potom verzie
+1.0.1, 1.0.2 a nakoniec 1.0.3 v júli 1985.  Na diskusie o hre vznikla skupina
+net.games.hack (neskôr rec.games.hack, ktorú napokon nahradila skupina
+rec.games.roguelike.nethack).
+
+Don G. Kneller preniesol Hack 1.0.3 do prostredia Microsoft(tm) C
+a MS-DOS(tm), čím vznikol PC HACK 1.01e, vo verzii 1.03g pridal podporu
+grafiky DEC Rainbow a potom vydal ešte najmenej štyri verzie (3.0, 3.2, 3.51
+a 3.6; sú to staré čísla verzií Hacku, nie dnešného NetHacku).
+
+R. Black preniesol PC HACK 3.51 do prostredia Lattice(tm) C a na počítač Atari
+520/1040ST, čím vznikol ST Hack 1.03.
+
+Mike Stephenson tieto rozličné verzie znova spojil, prevzal mnoho pridaných
+funkcií a v roku 1987 vydal NetHack 1.4.  Potom riadil celý zástup ľudí, ktorí
+NetHack 1.4 vylepšovali a opravovali, a vydal NetHack 2.2 a 2.3.  Rovnako ako
+Hack sa šírili zverejnením zdrojového kódu na Usenete; keď tam ich platnosť
+vypršala, zostali dostupné v rôznych archívoch cez ftp a uucp.
+
+Neskôr Mike viedol rozsiahle prepísanie hry.  V jeho tíme boli Ken Arromdee,
+Jean-Christophe Collet, Steve Creps, Eric Hendrickson, Izchak Miller, Eric S.
+Raymond, John Rupley, Mike Threepoint a Janet Walz a výsledkom bol NetHack
+3.0c.
+
+Na Atari preniesol NetHack 3.0 Eric R. Smith, do OS/2 Timo Hakulinen a do VMS
+David Gentzel.  Všetci traja a Kevin Darcy sa neskôr pridali k hlavnému
+vývojovému tímu NetHacku a podieľali sa na ďalších vydaniach verzie 3.0.
+
+Olaf Seibert preniesol NetHack 2.3 a 3.0 na Amigu.  Norm Meluch, Stephen
+Spackman a Pierre Martineau navrhli prekryvný kód (overlay) pre PC NetHack
+3.0. Johnny Lee preniesol NetHack 3.0 na Macintosh.  Spolu s ďalšími
+obyvateľmi podzemia potom verzie pre PC, Macintosh a Amigu vylepšovali aj
+v ďalších vydaniach 3.0.
+
+Verzia 3.0 prešla desiatimi pomerne rýchlo vydanými opravami ("patch-level").
+Základné vydanie sa vtedy označovalo 3.0 a ďalšie rozlične "3.0a" až "3.0j",
+"3.0 patchlevel 1" až "3.0 patchlevel 10" alebo "3.0pl1" až "3.0pl10", a nie
+3.0.0 a 3.0.1 až 3.0.10; trojdielne číslovanie sa začalo používať až od verzie
+3.1.0.
+
+Vývojový tím NetHacku viedol Mike Stephenson a jeho prácu koordinovali Izchak
+Miller a Janet Walz.  Patrili doň už aj Ken Arromdee, David Cohrs,
+Jean-Christophe Collet, Kevin Darcy, Matt Day, Timo Hakulinen, Steve Linhart,
+Dean Luick, Pat Rankin, Eric Raymond a Eric Smith.  Tím sa pustil do zásadného
+prepracovania verzie 3.0.  Zmenil stavbu hry a prepísal veľké časti kódu.
+Pridal viacero podzemí, nové zobrazenie, osobitné výpravy pre jednotlivé
+postavy, nový záver hry a mnoho ďalších noviniek.  Tak vznikol NetHack 3.1;
+verzia 3.1.0 vyšla v januári 1993.
+
+Ken Lorber, Gregg Wonderly a Greg Olson vyvinuli NetHack 3.1 pre Amigu;
+pomáhali im Richard Addison, Mike Passaretti a Olaf Seibert.
+
+Norm Meluch a Kevin Smolkowski preniesli NetHack 3.1 na PC; pomáhali im Carl
+Schelin, Stephen Spackman, Steve VanDevender a Paul Winner.
+
+Jon W{tte a Hao-yang Wang vyvinuli NetHack 3.1 pre Macintosh v prostredí MPW;
+pomáhali im Ross Brown, Mike Engber, David Hairston, Michael Hamel, Jonathan
+Handler, Johnny Lee, Tim Lennan, Rob Menke a Andy Swanson.  Na ich prácu
+nadviazal Bart House verziou pre Think C.
+
+Timo Hakulinen preniesol NetHack 3.1 do OS/2, Eric Smith na Atari.  O verziu
+NetHacku 3.1 pre VMS sa s pomocou Joshuu Delahuntyho postaral Pat Rankin.
+Michael Allison preniesol NetHack 3.1 do Windows NT.
+
+Dean Luick s pomocou Davida Cohrsa vyvinul NetHack 3.1 pre X11.  Mapu kreslil
+ako text, nie graficky, ale obsahoval nh10.bdf, voliteľné vlastné písmo pre
+X11, ktoré má namiesto písmen a interpunkcie drobné obrázky; bol to predchodca
+dlaždíc.  Obrázky nerozlišujú jednotlivé druhy príšer a vecí, len ich triedy
+(jeden vlastný obrázok je pre celý hmyz "a", iný pre všetku zbroj "[" a tak
+ďalej; chrobáky a mravce ani plášte a čižmy svoj vlastný obrázok nemajú).
+
+Warwick Allison napísal pre Atari verziu NetHacku s grafickým zobrazením, kde
+sa malé obrázky nazývali "ikony" a boli rozdielne pre jednotlivé druhy príšer
+a vecí, nielen pre ich triedy.  Daroval ich vývojovému tímu, ktorý ich
+premenoval na "dlaždice" (tiles); tento názov odvtedy prevzali aj mnohé iné
+hry.  Podpora dlaždíc sa potom dostala aj na ďalšie platformy (najprv MS-DOS,
+neskôr aj Windows, Qt a X11).
+
+Vývojový tím NetHacku 3.2 tvorili Michael Allison, Ken Arromdee, David Cohrs,
+Jessie Collet, Steve Creps, Kevin Darcy, Timo Hakulinen, Steve Linhart, Dean
+Luick, Pat Rankin, Eric Smith, Mike Stephenson, Janet Walz a Paul Winner.
+Verziu 3.2.0 vydal v apríli 1996.
+
+Verzia 3.2 vyšla pri desiatom výročí vzniku vývojového tímu.  O oddanosti hre
+svedčí, že na začiatku prác na nej bolo v tíme stále všetkých trinásť členov
+pôvodného vývojového tímu NetHacku.  Medzi vydaniami 3.1.3 a 3.2.0 jeden zo
+zakladajúcich členov tímu, Dr. Izchak Miller, ochorel na rakovinu a zomrel.
+Vývojári toto vydanie hry venovali jemu.
+
+Verzia 3.2 bola stabilnejšia než predošlé.  Opravilo sa v nej mnoho chýb,
+odstránili sa možnosti zneužitia a hra sa doladila, aby sa hrala lepšie.
+
+V čase NetHacku 3.1 a 3.2 viacerí nadšenci pridali do hry vlastné úpravy
+a tieto "varianty" zverejnili:
+
+Tom Proudfoot a Yuval Oren vytvorili NetHack++, ktorý čoskoro premenovali na
+NetHack--, lebo si niektorí ľudia mysleli, že ide o prepis zdrojového kódu z C
+do C++.  Nezávisle od nich napísal Stephen White NetHack Plus.  Tom Proudfoot
+neskôr spojil NetHack Plus so svojím NetHack-- a vznikol SLASH.  Larry
+Stewart-Zerba a Warwick Allison vylepšili čarovanie úpravou Wizard Patch.
+Warwick Allison tiež preniesol NetHack do rozhrania Qt.
+
+Warren Cheung spojil SLASH s Wizard Patch do variantu Slash'EM a s pomocou
+Kevina Huga pridal ďalšie novinky.  Kevin sa neskôr pridal k vývojovému tímu
+NetHacku a najlepšie z týchto nápadov preniesol do NetHacku 3.3.
+
+Poslednou aktualizáciou verzie 3.2 bolo opravné vydanie 3.2.3, ktoré vyšlo
+súčasne s 3.3.0 v decembri 1999, tesne pred rokom 2000.  Keďže už existovala
+novšia verzia, 3.2.3 vyšla len ako oprava zdrojového kódu, bez hotových
+balíkov pre systémy, ktoré ich inak dostávali.
+
+(Pre každého, kto by chcel oživiť starú verziu:  všetky verzie pred 3.2.3 mali
+chybu roku 2000.  V súbore s najlepšími výsledkami a v súbore so záznamom boli
+dátumy s dvojciferným rokom a po roku 99 (1999) nasledoval rok 100 (2000).
+Zapísalo sa to bez problémov, no do súboru tým pribudol stĺpec navyše
+a záznamy sa potom nedali správne prečítať.  Prekážalo to pri zaraďovaní
+nových výsledkov aj pri vyberaní mien starých postáv pre náhodných duchov
+a sochy v práve hranej hre.)
+
+Vývojový tím NetHacku 3.3 tvorili Michael Allison, Ken Arromdee, David Cohrs,
+Jessie Collet, Steve Creps, Kevin Darcy, Timo Hakulinen, Kevin Hugo, Steve
+Linhart, Ken Lorber, Dean Luick, Pat Rankin, Eric Smith, Mike Stephenson,
+Janet Walz a Paul Winner.  Verziu 3.3.0 vydal v decembri 1999 a verziu 3.3.1
+v auguste 2000.
+
+Verzia 3.3 priniesla mnoho prvenstiev.  Ako prvá oddelila rasu od povolania.
+Povolanie Elf zmizlo a nahradila ho rasa elfov; vedľa známej ľudskej rasy sa
+v hre prvý raz objavili aj rasy trpaslíkov, gnómov a orkov.  K archeológom,
+barbarom, jaskyniarom, liečiteľom, rytierom, kňazom, zlodejom, samurajom,
+turistom, valkýram a, samozrejme, čarodejníkom pribudli mnísi a hraničiari.
+Bola to aj prvá verzia, v ktorej sa dalo jazdiť na zvierati, a prvá, ku ktorej
+existovala verejná webová stránka so zoznamom všetkých nájdených chýb.  Hoci
+tento zoznam neustále rástol, verzia 3.3 bola dosť stabilná na to, aby
+vydržala viac ako rok a pol.
+
+Vývojový tím NetHacku 3.4 tvorili na začiatku Michael Allison, Ken Arromdee,
+David Cohrs, Jessie Collet, Kevin Hugo, Ken Lorber, Dean Luick, Pat Rankin,
+Mike Stephenson, Janet Walz a Paul Winner; tesne pred vydaním NetHacku 3.4.0
+v marci 2002 sa pridal Warwick Allison.
+
+Podobne ako pri verzii 3.3 rôzni ľudia prispeli k celej hre aj k jej podpore
+na jednotlivých platformách:
+
+Pat Rankin udržiaval verziu 3.4 pre VMS.
+
+Michael Allison udržiaval NetHack 3.4 pre platformu MS-DOS.  Povzbudzovali ho
+Paul Winner a Yitzhak Sapir.
+
+Dean Luick, Mark Modrall a Kevin Hugo udržiavali a vylepšovali verziu 3.4 pre
+Macintosh.
+
+Michael Allison, David Cohrs, Alex Kompel, Dion Nicolaas a Yitzhak Sapir
+udržiavali a vylepšovali verziu 3.4 pre Microsoft Windows.  Alex Kompel
+prispel novým grafickým rozhraním pre Windows a do verzie 3.4.1 aj verziou pre
+Windows CE.
+
+Ron Van Iwaarden bol v niekoľkých posledných vydaniach jediným správcom
+NetHacku pre OS/2.  Ronov posledný počítač s OS/2, žiaľ, začiatkom roka 2006
+prestal fungovať.  Veľká vďaka patrí Ronovi za to, že NetHack v OS/2 udržal
+toľké roky pri živote.
+
+Janne Salmijarvi a Teemu Suikki udržiavali a vylepšovali verziu 3.4 pre Amigu,
+ktorú Janne Salmijarvi oživil v čase vydania 3.3.1.
+
+Christian "Marvin" Bressler udržiaval verziu 3.4 pre Atari, ktorú oživil
+v čase vydania 3.3.1.
+
+Vydaním NetHacku 3.4.3 v decembri 2003 sa začala dlhá prestávka.  Verzia 3.4.3
+bola mimoriadne stabilná a komunita sa s ňou zabávala viac ako desať rokov.
+Vývojový tím NetHacku medzitým v zákulisí pomaly a potichu pracoval na hre
+ďalej.  V tom istom období vzniklo v komunite niekoľko nových variantov, najmä
+sporkhack (Derek S. Ray), unnethack (Patric Mueller), nitrohack a jeho
+nástupcovia (pôvodne Daniel Thaler, potom Alex Smith) a Dynahack (Tung
+Nguyen). Niektoré z nich komunita dodnes vyvíja, udržiava a hrá.
+
+V septembri 2014 niekto iný verejne vydal priebežnú snímku vyvíjaného kódu.
+Keďže kód bol rozpracovaný a neprešiel ladením, aby sa dal riadne vydať,
+rozhodlo sa, že čísla verzií z tejto snímky sa vyradia a v oficiálnom vydaní
+NetHacku sa nikdy nepoužijú.  Na oficiálnej stránke vývojového tímu
+nethack.org sa objavilo oznámenie, že oficiálne vydania 3.4.4, 3.5 ani 3.5.0
+nikdy nebudú.
+
+V januári 2015 sa začali prípravy na vydanie NetHacku 3.6.
+
+Na začiatku vývoja budúcej verzie 3.6.0 tvorili vývojový tím NetHacku Warwick
+Allison, Michael Allison, Ken Arromdee, David Cohrs, Jessie Collet, Ken
+Lorber, Dean Luick, Pat Rankin, Mike Stephenson, Janet Walz a Paul Winner.
+Začiatkom roka 2015, ešte pred vydaním 3.6.0, sa k nim pridali Sean Hunt, Pasi
+Kallinen a Derek S. Ray.
+
+Ku koncu vývoja verzie 3.6.0 zomrel spisovateľ Terry Pratchett, ktorý bol
+veľkou inšpiráciou mnohých humorných a zábavných vecí v hre.  NetHack 3.6.0 mu
+vzdal hold.
+
+Verzia 3.6.0 vyšla v decembri 2015 a spojila prácu vývojového tímu od vydania
+3.4.3 s niektorými obľúbenými úpravami od komunity.  Opravilo sa mnoho chýb
+a časť kódu dostala novú štruktúru.
+
+Vývojový tím NetHacku spolu so Steveom VanDevenderom a Kevinom Smolkowskim
+zabezpečil, že NetHack 3.6 fungoval na rôznych druhoch UNIXu, a udržiaval
+rozhranie X11.
+
+Ken Lorber, Haoyang Wang, Pat Rankin a Dean Luick udržiavali NetHack 3.6 pre
+MacOS.
+
+Michael Allison, David Cohrs, Bart House, Pasi Kallinen, Alex Kompel, Dion
+Nicolaas, Derek S. Ray a Yitzhak Sapir udržiavali NetHack 3.6 pre Microsoft
+Windows.
+
+Pat Rankin sa usiloval udržať NetHack 3.6 funkčný na VMS, no mal k nemu len
+obmedzený prístup.  Kevin Smolkowski ho aktualizoval a vyskúšal na najnovšej
+verzii OpenVMS (V8.4 v čase písania) na platformách Alpha a Integrity (čiže
+Itanium, čiže IA64), nie však na VAX.
+
+Ray Chason oživil verziu 3.6 pre MS-DOS a potrebné úpravy poskytol celej
+komunite.
+
+Koncom apríla 2018 vyšiel NetHack 3.6.1 s niekoľkými stovkami opráv verzie
+3.6.0 a s niektorými novinkami.  Vývojový tím vtedy tvorili Warwick Allison,
+Michael Allison, Ken Arromdee, David Cohrs, Jessie Collet, Pasi Kallinen, Ken
+Lorber, Dean Luick, Patric Mueller, Pat Rankin, Derek S. Ray, Alex Smith, Mike
+Stephenson, Janet Walz a Paul Winner.
+
+Začiatkom mája 2019 vyšla verzia 3.6.2 s ďalšími 320 opravami, s niekoľkými
+vylepšeniami a s prevzatým rozhraním curses.
+
+Koncom mája 2019 sa k vývojovému tímu NetHacku pridal Bart House, ktorý do hry
+celé desaťročia prispieval prácou na jej verziách pre rôzne platformy.
+
+NetHack 3.6.3 vyšiel 5. decembra 2019 s viac ako 190 opravami NetHacku 3.6.2.
+
+NetHack 3.6.4 vyšiel 18. decembra 2019 s bezpečnostnou opravou a niekoľkými
+opravami chýb.
+
+NetHack 3.6.5 vyšiel 27. januára 2020 s niekoľkými bezpečnostnými opravami
+a malým počtom opráv chýb.
+
+NetHack 3.6.6 vyšiel 8. marca 2020 s bezpečnostnou opravou a niekoľkými
+opravami chýb.
+
+NetHack 3.6.7 vyšiel 16. februára 2023 s bezpečnostnou opravou a niekoľkými
+opravami chýb.
+
+Práce na ďalšom veľkom vydaní po NetHacku 3.6 sa začali v roku 2015, približne
+v čase vydania NetHacku 3.6.0.  Prebiehali súbežne s jednotlivými vydaniami
+NetHacku 3.6 v rokoch 2015 až 2023 a pokračovali do konca apríla 2026.  Vývoj
+sa prvý raz verejne zdieľal priamo počas práce, na GitHube a SourceForge.
+Niesol označenie NetHack-3.7 work-in-progress (WIP), hoci číslo ďalšej verzie
+ešte nebolo definitívne určené.
+
+Zverejnenie vývoja prinieslo veľa dobrého a aj niekoľko problémov.  Ľudia
+mohli zmeny a novinky sledovať a kritizovať takmer okamžite a často to aj
+robili. Systém pull requestov na GitHube uľahčil priame prispievanie do
+vývoja. Príspevky vyriešili veľmi, veľmi veľa chýb v hre a všetkým, ktorí
+prispeli, ďakujeme.
+
+Začiatkom roka 2026, keď bola hra dosť stabilná, aby sa dalo uvažovať
+o oficiálnom vydaní, vývojový tím posúdil povahu a počet zmien.  Bolo jasné,
+že rozsahom aj hĺbkou stačia na veľké vydanie, a rozhodlo sa pre verziu 5.0.
+Je to nové hlavné vydanie po 3.x, ktoré sa nedá zameniť s existujúcimi
+variantmi, čo by sa pri čísle 4.0 mohlo stať.
+
+NetHack 5.0.0 vyšiel 2. mája 2026.
+
+Zdrojový kód NetHacku 5.0.0 sa upravil a zmodernizoval tak, aby zodpovedal
+norme C99.  Vydanie 5.0.0 obsahovalo viac ako 3100 opráv, zmien a vylepšení.
+
+NetHack 5.0 bol prvou verziou, ktorá nahradila niekdajšie prekladače úrovní
+a podzemí založené na lex a yacc novým riešením s interpretom jazyka Lua.  Lua
+sa v NetHacku 5.0.0 používa aj na texty výprav.  Celý vývojový tím oceňuje
+prácu, ktorou sa o to zaslúžil Pasi Kallinen.
+
+V čase vydania NetHacku 5.0 patrili k súčasným a bývalým členom hlavného
+vývojového tímu Warwick Allison, Michael Allison, Ken Arromdee, David Cohrs,
+Jessie Collet, Bart House, Kevin Hugo, Pasi Kallinen, Ken Lorber, Dean Luick,
+Pat Rankin, Derek S. Ray, Alex Smith, Patric Mueller, Mike Stephenson, Janet
+Walz a Paul Winner.
+
+Ken Lorber, Pat Rankin, Patrick Mueller a Michael Allison pomohli zabezpečiť,
+že NetHack 5.0 funguje na macOS.
+
+Ingo Paschke akýmsi zázrakom oživil NetHack 5.0 pre Amigu pomocou krížového
+prekladača na modernej platforme.  Svoju prácu zverejnil, takže vďaka nemu
+môže NetHack 5.0 pre Amigu ľahko zostaviť každý.
+
+Na údržbe NetHacku 5.0 pre MS-DOS má najväčší podiel Ray Chason, ktorý naň
+preniesol aj rozhranie curses.  Michael Allison dohliadal na to, aby zmeny
+v jadre NetHacku 5.0 fungovali aj v MS-DOS a táto verzia nezanikla.  Je to
+možné a zväčša bezbolestné aj vďaka krížovému prekladu.
+
+K verzii NetHacku 5.0 pre Windows od začiatku jej vývoja pred viac ako
+jedenástimi rokmi prispeli Michael Allison, David Cohrs, Bart House, Pasi
+Kallinen, Alex Kompel, Dion Nicolaas, Derek S. Ray a Yitzhak Sapir.
+
+Vývojový tím si so smútkom pripomína zosnulého Rona Van Iwaardena a jeho
+prínos. V niekoľkých minulých vydaniach bol jediným správcom NetHacku pre
+OS/2.  Ron nám bude chýbať.
+
+NetHack 5.0.1 vyšiel 23. decembra 2026 s viac ako 200 opravami chýb
+a bezpečnostnými opravami.  Vďaka Ingovi Paschkemu sa vrátila podpora starých
+počítačov Mac s procesorom m68k, Atari a PowerPC Mac.  Ray Chason potrebne
+zmodernizoval prácu s písmami v X11.  Joris Goosen pridal verziu pre Nintendo
+3DS.
+
+
+Oficiálnu webovú stránku NetHacku spravuje Ken Lorber na adrese
+https://www.nethack.org/.
+
+V mene komunity NetHacku opäť veľmi pekne ďakujeme: M. Drew Streib a Pasi
+Kallinen prevádzkujú verejný server NetHacku nethack.alt.org, Keith Simpson
+a Andy Thomson zase hardfought.org.  Vďaka patrí aj všetkým nemenovaným
+obyvateľom podzemia, ktorí venujú čas a námahu každoročným turnajom NetHacku,
+ako sú Junethack, The November NetHack Tournament a kedysi devnull.net (už
+neexistuje, ale nezabudli sme naň).
+
+                           - - - - - - - - - -
+
+Z času na čas pošle nejaký skazený jedinec zo siete mimoriadne zaujímavú
+úpravu, ktorá hre pomôže.  Vývojový tím NetHacku si mená najhorších z týchto
+zloduchov občas poznačí do tohto zoznamu obyvateľov podzemia:
+
+    Adam Aronow               Irina Rempt-Drijfhout     Mike Gallop
+    Alex Kompel               Izchak Miller             Mike Passaretti
+    Alex Smith                J. Ali Harlow             Mike Stephenson
+    Andreas Dorn              Janet Walz                Mikko Juola
+    Andy Church               Janne Salmijarvi          Nathan Eady
+    Andy Swanson              Jean-Christophe Collet    Norm Meluch
+    Andy Thomson              Jeff Bailey               Olaf Seibert
+    Ari Huttunen              Jochen Erwied             Pasi Kallinen
+    Bart House                John Kallen               Pat Rankin
+    Benson I. Margulies       John Rupley               Patric Mueller
+    Bill Dyer                 John S. Bien              Paul Winner
+    Boudewijn Waijers         Johnny Lee                Pierre Martineau
+    Bruce Cox                 Jon W{tte                 Ralf Brown
+    Bruce Holloway            Jonathan Handler          Ray Chason
+    Bruce Mewborne            Joshua Delahunty          Richard Addison
+    Cameron Root              Karl Garrison             Richard Beigel
+    Carl Schelin              Keizo Yamamoto            Richard P. Hughey
+    Chris Russo               Keith Simpson             Rob Menke
+    David Cohrs               Ken Arnold                Robin Bandy
+    David Damerell            Ken Arromdee              Robin Johnson
+    David Gentzel             Ken Lorber                Roderick Schertler
+    David Hairston            Ken Washikita             Roland McGrath
+    Dean Luick                Kestrel Gregorich-Trevor  Ron Van Iwaarden
+    Del Lamb                  Kevin Darcy               Ronnen Miller
+    Derek S. Ray              Kevin Hugo                Ross Brown
+    Deron Meranda             Kevin Sitze               Sascha Wostmann
+    Dion Nicolaas             Kevin Smolkowski          Scott Bigham
+    Dylan O'Donnell           Kevin Sweet               Scott R. Turner
+    Eric Backus               Lars Huttar               Sean Hunt
+    Eric Hendrickson          Leon Arnott               Stephen Spackman
+    Eric R. Smith             M. Drew Streib            Stefan Thielscher
+    Eric S. Raymond           Malcolm Ryan              Stephen White
+    Erik Andersen             Mark Gooderum             Steve Creps
+    Fredrik Ljungdahl         Mark Modrall              Steve Linhart
+    Frederick Roeber          Marvin Bressler           Steve VanDevender
+    G. Branden Robinson       Matthew Day               Teemu Suikki
+    Gil Neiger                Merlyn LeRoy              Tim Lennan
+    Greg Laskin               Michael Allison           Timo Hakulinen
+    Greg Olson                Michael Feir              Tom Almy
+    Gregg Wonderly            Michael Hamel             Tom West
+    Hao-yang Wang             Michael Meyer             Warren Cheung
+    Helge Hafting             Michael Sokolov           Warwick Allison
+    Ingo Paschke              Mike Engber               Yitzhak Sapir

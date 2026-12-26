@@ -1,0 +1,196 @@
+#1
+[Vezmi hlavnému vrahovi Zlodejský univerzálny kľúč a prines ho majstrovi zlodejov.]
+#2
+"Všetci, čo nejdú vziať Zlodejský univerzálny kľúč tomu
+hlupákovi, hlavnému vrahovi, nech ustúpia o krok dozadu.  Dobrá voľba,
+%p, lebo by som ťa poslal tak či tak.  Ostatní moji hrdlorezi
+sú pre mňa pricenní.
+
+"Vec sa má takto.  Ja chcem Zlodejský univerzálny kľúč.  Hlavný vrah
+ho má.  Ty ho pôjdeš získať a
+prinesieš mi ho.  Taká jednoduchá úloha, že ju pochopíš
+aj ty."
+#3
+[Vráť sa, keď budeš naozaj %a.]
+#4
+"Možno by som ťa mal na chvíľu priviazať tu k môjmu hniezdu.  Keby si
+videl%{u:|a}, ako sa správa ten, kto je naozaj %a, azda by ťa to
+priviedlo k rozumu.  Lenže pohľad na teba by som tak dlho nezniesol.
+Vráť sa, keď sa ti bude dať veriť, že sa budeš správať, ako sa patrí."
+#5
+[%rC na túto prácu nemá dosť výcviku.]
+#6
+"Za celý čas, čo si bol%{u:|a} preč, sa ti podarilo dosiahnuť len to, že si
+%r?  Takých som za ten čas vycvičil desaťkrát toľko.
+Možno by som mal poslať niektorého z nich, nie?  A kde by si
+potom bol%{u:|a} ty, %p?  Aha, už viem, veď som ťa chcel zabiť!"
+#7
+"Smiem navrhnúť kompromis?  Zaujíma ťa zlato alebo drahokamy?"
+#8
+"Prosím, nenúť ma zabiť ťa."
+#9
+"Na všetkých nás doľahli zlé časy.  Nedáš si povedať?"
+#10
+"Majstra zlodejov som poznal a ty, chvalabohu, nie si ako on."
+#11
+"Je škoda, že sa nestretávame za príjemnejších okolností."
+#12
+"Kedysi som bol ako ty teraz, %p.  Ver mi – naša cesta je lepšia."
+#13
+"Ostaň so mnou a zverím ti stráženie Zlodejského univerzálneho kľúča."
+#14
+"Keď sa vrátiš, s kľúčom alebo bez neho, majster zlodejov ťa dá zabiť."
+#15
+"Nemýľ sa.  Pre Zlodejský univerzálny kľúč som pripravený zabíjať."
+#16
+"Môžem ťa znova stretnúť s Dvojicou.  Ach, tých príbehov, čo si porozprávate."
+#17
+"Asi tomu nerozumieš.  Zlodejský univerzálny kľúč tu nie je, tak čo tu ešte robíš?"
+#18
+"Nech ťa %d prekľaje olovenými prstami.  Hýb sa!"
+#19
+"Nemáme na to celý rok.  HÝB SA!"
+#20
+"Čo povieš na náhrdelník z jaziev?  Ja som na to ten pravý klenotník!"
+#21
+"Lenivé hovädo.  Možno by som mal zavolať niekoho iného..."
+#22
+"Možno by som ti mal otvoriť lebku a pozrieť sa, či sú v nej moje pokyny."
+#23
+"Na onom svete túto úlohu nesplníš, to je ti jasné."
+#24
+"V každom živom človeku je mŕtvy, čo sa chce dostať von, a ja mám tvoj kľúč!"
+#25
+"Žrádlo pre pekelné psy nám už dochádza, tak čo keby si sa poh%{u:ol|la}!"
+#26
+"Vieš, že na zapískanie Zlodejský univerzálny kľúč nepríde.  Musíš si poň zájsť."
+#27
+[Si v Ransmannsby, kde ťa vycvičili.  Nájdi majstra zlodejov.]
+#28
+Nečakane sa ocitáš späť v Ransmannsby, kde z teba vycvičili
+zlodej%{u:a|ku}.  Rýchlo robíš cechové znamenie a dúfaš, že do brlohu
+majstra zlodejov dorazíš ty AJ správa o tvojom príchode.
+#29
+[Cítiš prítomnosť Zlodejského univerzálneho kľúča.]
+#30
+Cítiš prítomnosť Zlodejského univerzálneho kľúča a rastie v tebe
+veľká odvaha.  Alebo je to strach?
+#31
+Chĺpky na šiji ti šepkajú – je to strach.
+#32
+[Dvíhaš Zlodejský univerzálny kľúč a vieš, že majster zlodejov ho nemá dostať.]
+#33
+Keď dvíhaš Zlodejský univerzálny kľúč, chĺpky na šiji ti
+vypadávajú.  Zrazu chápeš, prečo bol hlavný vrah ochotný
+zomrieť, len aby sa nedostal do rúk majstra zlodejov.  Akosi
+vieš, že musíš urobiť to isté.
+#34
+"V dome lady Tyvefelle som sa poriadne prerátal; ledva som vyviazol živý a ešte som tam nechal pakľúč."
+#35
+"Si späť?  Veď už ani Dvojica sa nevracia."
+#36
+"Nedal%{u:|a} by si starému kapsárovi zorkmid na grog?"
+#37
+"Fritz sa chcel pridať na druhú stranu a teraz je z neho žrádlo pre pekelné psy."
+#38
+"Pozor, čo kradneš, šéf vraj už vie dokonale meniť kamene na bezcenné sklíčka."
+#39
+"Dom lady Tyvefelle je vraj len slabo strážený."
+#44
+[Vezmi Amulet do Astrálnej sféry a nájdi chrám %d{g}.]
+#45
+"Vidím, že s tvojimi schopnosťami a mojím rozumom by sme mohli vládnuť svetu.
+
+"Na to, aby sme boli všemocní, stačí, aby si tú svoju cetku
+vzal%{u:|a} hore do Astrálnej sféry.  Tam ti %d
+ukáže, čo s ňou.  Potom budeme neporaziteľní!"
+#46
+[Hlavný vrah ti pred smrťou hovorí, aby si kľúč používal%{u:|a} múdro.]
+#47
+"Viem, na čo myslíš, %p.  Ešte nie je neskoro použiť
+Zlodejský univerzálny kľúč múdro.  Pre dobro ľudí zo
+svojho cechu urob, čo je správne."
+
+Sedíš a čakáš, kým si po hlavného vraha príde smrť, a potom
+sa obrňuješ na ďalšie stretnutie s majstrom zlodejov!
+#48
+[Cechu dlhuješ príspevky.  Ak na to máš, môžeš si ich odpracovať.]
+#49
+"Pozrimeže, chlapci, kto to prišiel domov – %p.  Zdá sa, že
+meškáš s príspevkami.  Mal by som ťa zabiť, nech to týmto
+ostatným naničhodným kapsárom slúži ako príklad, ale mám lepší plán.
+Ak si pripraven%{u:ý|á}, moh%{u:ol|la} by si si dlh odpracovať jednou maličkosťou
+pre mňa.  Tak sa pozrime, či si pripraven%{u:ý|á}..."
+#50
+[Musíš ísť.]
+#51
+"Nuž, hrdlorezi, zdá sa, že tu niekto zabudol, kto je tu šéfom.
+Zdá sa, že si tu niekto myslí, že velí každý, kto je
+%r.  Omyl.  SMRTEĽNÝ OMYL!"
+
+Koniec nadávok majstra zlodejov už nepočuješ, lebo sa zrazu
+ocitáš celkom inde.
+#52
+[Si hlúp%{u:y|a}, alebo pripraven%{u:ý|á}?]
+#53
+"No, nečakal som, že ťa ešte uvidím.  Znamená to, že si buď hlúp%{u:y|a},
+alebo konečne pripraven%{u:ý|á} prijať moju ponuku.  Pre tvoje dobro dúfajme,
+že ťa späť nepriviedla hlúposť."
+#54
+"Nepomýlil%{u:|a} si si ma s nejakým iným majstrom zlodejov?  Zrejme
+ma máš za takého hlupáka, ako naznačuje
+tvoje správanie.  Varujem ťa, neskúšaj moju trpezlivosť."
+#55
+Tie prekliate chĺpky hovoria, že k Zlodejskému univerzálnemu kľúču máš bližšie.
+#56
+Nechceš predstúpiť pred majstra zlodejov bez kľúča, a tak pokračuješ.
+#57
+"Á!  Ty budeš ten... ehm, `hrdina' majstra zlodejov.  Teší ma."
+#58
+"Zase sa stretávame.  Prosím, ešte si to rozmysli."
+#59
+[Majstrovi zlodejov sa nedá veriť.]
+#60
+"Iste vieš, %p, že dohodám, ktoré ponúka majster zlodejov,
+sa nedá veriť.  Ukážem ti, ako pokračovať vo výprave
+tak, aby si naňho už nikdy nenatrafil%{u:|a}."
+#61
+[Majster zlodejov nesmie dostať Zlodejský univerzálny kľúč.]
+#62
+"Prosím, zamysli sa na chvíľu nad tým, čo robíš.  Naozaj veríš,
+že %d chce, aby Zlodejský univerzálny kľúč
+mal práve majster zlodejov?"
+#63
+Opäť sa ocitáš späť v Ransmannsby.  Milé spomienky vystriedal
+strach, lebo vieš, že ťa tu čaká majster zlodejov.
+#64
+[Vezmi si Zlodejský univerzálny kľúč so sebou a choď.]
+#65
+"No, nech ma porazí.  Máš ho.  Som na teba hrdý, bude z teba
+%r, ako sa patrí.
+
+"Kým si bol%{u:|a} preč, rozmýšľal som.  Ty a Zlodejský univerzálny kľúč
+by ste mi spolu mohli priniesť viac pokladov než každý zvlášť, tak
+čo keby si si ho vzal%{u:|a} so sebou.  Chcem len podiel z koristi, ku ktorej
+prídeš.  To je lepšia ponuka, než akú dostal hlavný vrah.
+
+"Ale videl%{u:|a} si, čo sa mu stalo, keď odmietol.
+Nenúť ma hľadať ďalšieho, koho by som tentoraz poslal za tebou."
+#66
+[Vezmi si Zlodejský univerzálny kľúč a získaj Amulet.]
+#67
+Majstra zlodejov zjavne láka vymeniť Zlodejský univerzálny kľúč
+za obyčajný, ktorý vo vrecku nahmatal, no keď si všimol,
+že si v strehu, očividne stratil odvahu.
+
+"Choď uchmatnúť Amulet, kým ťa niekto nepredbehne.
+Podzemie skazy je tam, odkiaľ si priš%{u:iel|la}, za čarovným portálom."
+#68
+Prehrabuješ si rukou vlasy, dúfaš, že tie malé na šiji ostanú
+ležať, a pripravuješ sa na stretnutie s majstrom zlodejov.
+#69
+[Čo keby si Zlodejský univerzálny kľúč za niečo vymenil%{u:|a}?]
+#70
+"Aký šikovný zlodejíček, však, %p.  Nechceš
+vymeniť Zlodejský univerzálny kľúč?  Obzri sa, za kľúč ti
+dám čokoľvek, čo je v tejto pevnosti."

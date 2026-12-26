@@ -1,0 +1,159 @@
+y k u   7 8 9   Príkazy na pohyb:
+ \|/     \|/            yuhjklbn: jeden krok daným smerom
+h-.-l   4-.-6           YUHJKLBN: ísť daným smerom, kým nenarazíš na stenu
+ /|\     /|\                        alebo na niečo iné
+b j n   1 2 3           g<smer>:  bežať daným smerom, kým sa neobjaví
+     numerická                      niečo zaujímavé
+    klávesnica          G<smer>,  to isté, ale rozvetvenie chodby sa
+ <  hore                ^<smer>:    neráta za zaujímavé (^ tu znamená
+                                    kláves Control, nie striešku)
+ >  dolu                m<smer>:  pohyb bez zbierania vecí a bez boja
+                        F<smer>:  útok, aj keď príšeru nevnímaš
+                Pri zapnutej voľbe number_pad sa chodí číselnými klávesmi.
+                Príkazom YUHJKLBN potom podľa platformy zodpovedá Shift+číslo
+                (na numerickej klávesnici), Meta+číslo alebo Alt+číslo.
+                Či pri zapnutom number_pad funguje Control+<smer>, závisí
+                od možností platformy.
+                Číslica '5' slúži ako predpona 'G'; ak je number_pad
+                nastavený na 2, slúži ako 'g'.
+                Pri number_pad 3 sú úlohy kláves 1,2,3 a 7,8,9 vymenené;
+                4 je spojenie možností 3 a 2.
+                Pri number_pad -1 sa chodí písmenami, ale 'y' a 'z' sú
+                vymenené (klávesnica QWERTZ).
+
+Všeobecné príkazy:
+?     help      zobraziť niektorý z informačných textov
+#quit quit      skončiť bez uloženia hry
+S     save      uložiť hru (dá sa v nej neskôr pokračovať) a skončiť
+                [pokračuješ tak, že hru spustíš znova s rovnakým menom
+                postavy; bez uloženia skončíš príkazom #quit]
+!     sh        odísť do príkazového riadka (ak je to dovolené; späť 'exit')
+^Z    suspend   odsunúť hru na pozadie (nezávisle od nastavenia terminálu)
+                [v systémoch typu UNIX(tm) sa vrátiš príkazom 'fg']
+O     options   nastaviť voľby
+/     what-is   čo znamená symbol na mape
+\     known     zobraziť, čo je už objavené
+|     perminv   ovládať stále okno inventára namiesto postavy a mapy
+v     chronicle zobraziť dôležité udalosti
+V     version   zobraziť číslo verzie
+^A    again     zopakovať posledný príkaz
+^R    redraw    prekresliť obrazovku
+^P    prevmsg   zopakovať predošlú správu (ďalšie ^P ukážu staršie)
+#               uvádza rozšírený príkaz (ich zoznam: #?)
+&     what-does čo robí daný kláves
+
+Riadiace znaky sa píšu ako '^' a písmeno.  Podrž Ctrl (Control) tak ako
+Shift a stlač písmeno.  Na veľkosti písmen pri nich nezáleží: ^D je to isté
+ako ^d a Ctrl+d to isté ako Ctrl+Shift+d.  Niekoľko riadiacich znakov nemá
+písmeno; NetHack používa ^[ v rovnakom význame ako Escape (a naopak)
+a ^_ na príkaz #retravel, ostatné nepoužíva.
+
+Herné príkazy:
+^D    kick      kopnúť (do dverí alebo do niečoho iného)
+^T    Tport     teleportovať sa (ak to vieš)
+^X    show      zobraziť tvoje vlastnosti
+a     apply     použiť nástroj (krompáč, kľúč, fotoaparát a pod.)
+A     takeoffall  vybrať viac kusov zbroje, doplnkov a zbraní, ktoré si
+                vyzlečieš, dáš dolu alebo odložíš z ruky (trvá to rovnako
+                dlho ako po jednom príkazmi T, R a w-)
+c     close     zavrieť dvere
+C     call      pomenovať príšeru, jednu vec alebo druh vecí
+d     drop      položiť vec.  d7a:  položiť sedem kusov veci 'a'
+D     Drop      položiť vybrané druhy vecí
+e     eat       niečo zjesť
+E     engrave   napísať text do prachu na podlahe  (E-  prstom)
+f     fire      vystreliť muníciu z tulca
+F     fight     so smerom: bojovať s príšerou
+i     invent    zobraziť inventár (všetko, čo nesieš)
+I     Invent    zobraziť vybranú časť inventára, napríklad
+                  I(  všetky nástroje alebo  I"  všetky amulety
+                  IB  veci, o ktorých vieš, že sú požehnané
+                  IU  neprekliate,  IC  prekliate,  IX  veci, o ktorých
+                      nevieš, či sú požehnané alebo prekliate
+                  Iu  v obchode: nezaplatené veci, ktoré nesieš
+                  Ix  v obchode: poplatky a spotrebovaný tovar
+o     open      otvoriť dvere
+p     pay       zaplatiť účet (v obchode)
+P     puton     nasadiť si doplnok (prsteň, amulet a pod.; dá sa tak obliecť
+                aj zbroj, ale v ponuke vhodných vecí nie je)
+q     quaff     niečo vypiť (elixír, vodu a pod.)
+Q     quiver    vybrať muníciu do tulca (skončiť sa dá príkazom '#quit')
+r     read      čítať zvitok alebo knihu kúziel
+R     remove    dať si dolu doplnok (prsteň, amulet a pod.; dá sa tak
+                vyzliecť aj zbroj)
+s     search    hľadať tajné dvere, skryté pasce a príšery
+t     throw     hodiť zbraň alebo z nej vystreliť
+T     takeoff   vyzliecť kus zbroje (dá sa tak dať dolu aj doplnok, ale
+                v ponuke vhodných vecí nie je)
+w     wield     vziať zbraň do ruky  (w-  nič, odložíš terajšiu zbraň)
+W     wear      obliecť si kus zbroje (dá sa tak nasadiť aj doplnok, ale
+                v ponuke vhodných vecí nie je)
+x     xchange   vymeniť hlavnú a záložnú zbraň
+X     twoweapon zapnúť/vypnúť boj dvoma zbraňami, ak ho povolanie dovoľuje
+z     zap       použiť prútik  (pri number_pad -1 je to y, nie z)
+Z     Zap       čarovať kúzlo  (pri number_pad -1 je to Y, nie Z)
+<     up        vyjsť po schodoch
+>     down      zísť po schodoch
+^     trap_id   zistiť druh už nájdenej pasce
+),[,=,",(       zobraziť používané veci s daným symbolom
+*               zobraziť všetko z ),[,=,",( naraz
+$     gold      spočítať zlato
++     spells    zobraziť známe kúzla a prípadne zmeniť ich poradie
+`     classkn   zobraziť objavené veci jedného druhu
+_     travel    cestovať najkratšou cestou na vybrané miesto na mape
+^_    retravel  pokračovať v ceste na naposledy vybrané miesto
+.     rest      chvíľu počkať
+,     pickup    zobrať všetko, čo unesieš
+@               zapnúť/vypnúť automatické zbieranie (voľba autopickup)
+:     look      pozrieť sa, čo je na tomto mieste
+;     farlook   pozrieť sa, čo je na inom mieste na mape (ak na veciach stojí
+                príšera, opíše len ju; z kôpky vecí opíše len vrchnú)
+
+Na klávesnici s klávesom Meta (niekde ho zastupuje Alt, takže Alt+e vytvorí
+'M-e') sa dajú tieto rozšírené príkazy zadať aj s ním, nielen s predponou #.
+Na rozdiel od riadiacich znakov tu na veľkosti písmen záleží, takže M-a je
+niečo iné ako M-A.  To druhé zadáš tromi klávesmi naraz: Meta+Shift+a.
+
+M-?             zobraziť rozšírené príkazy (ak to platforma dovoľuje)
+M-2   twoweapon zapnúť/vypnúť boj dvoma zbraňami (nie pri number_pad)
+M-a   adjust    zmeniť písmená v inventári
+M-A   annotate  pridať krátku poznámku k tejto úrovni podzemia (pozri M-O)
+M-c   chat      porozprávať sa s niekým
+M-C   conduct   zobraziť dobrovoľné výzvy
+M-d   dip       namočiť vec do niečoho
+M-e   enhance   zobraziť zručnosti v zbraniach a kúzlach, prípadne ich zlepšiť
+M-f   force     vypáčiť zámok
+M-g   genocided zobraziť vyhubené a vyhynuté druhy príšer
+M-i   invoke    vyvolať zvláštnu moc veci
+M-j   jump      skočiť na iné miesto
+M-l   loot      prehľadať truhlicu na zemi
+M-m   monster   po premene: použiť zvláštnu schopnosť príšery
+M-n   name      pomenovať príšeru, jednu vec alebo druh vecí
+M-N   name      to isté ako M-n  (oboje je to isté ako C)
+M-o   offer     priniesť obetu bohom
+M-O   overview  zobraziť navštívené úrovne a poznámky k nim
+M-p   pray      modliť sa k bohom o pomoc
+M-q   quit      skončiť bez uloženia hry (s uložením: S)
+M-r   rub       trieť lampu alebo kameň
+M-R   ride      nasadnúť na osedlané zviera alebo z neho zosadnúť
+M-s   sit       sadnúť si
+M-t   turn      odohnať nemŕtvych, ak to povolanie dovoľuje
+M-T   tip       vysypať obsah truhlice alebo vreca
+M-u   untrap    zneškodniť pascu
+M-V   vanquished zobraziť druhy a počty porazených príšer
+M-v   version   zobraziť voľby, s ktorými bola táto verzia zostavená
+M-w   wipe      utrieť si tvár
+M-X   explore   prejsť z bežnej hry do prieskumného režimu bez bodovania
+
+Pri zapnutej voľbe 'number_pad' slúžia písmená, ktorými sa inak chodí,
+na iné príkazy:
+
+n               a číslo: koľkokrát zopakovať nasledujúci príkaz
+h     help      zobraziť niektorý z informačných textov, ako '?'
+j     jump      skočiť na iné miesto
+k     kick      do niečoho kopnúť (zvyčajne do dverí)
+l     loot      prehľadať truhlicu na zemi
+N     name      pomenovať vec alebo druh vecí
+u     untrap    zneškodniť pascu (zvyčajne na nejakej veci)
+
+Ďalšie príkazy sú dostupné v ladiacom režime (wizard mode).

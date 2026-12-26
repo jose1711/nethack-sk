@@ -1,0 +1,46 @@
+        Niektoré klávesy sa v závislosti od hardvéru, operačného systému
+        alebo rozhrania NetHacku nemusia dať použiť.
+
+        Napríklad ^S a ^Q často riadia tok dát (XON/XOFF): ^S pozastaví
+        výpis a ^Q ho znova spustí.  V takom prípade sa ani jeden z nich
+        do NetHacku čakajúceho na príkaz nedostane.  Preto sa ako príkazy
+        nepoužívajú, no ak k NetHacku neprejdú, '&' ti to nemá ako povedať.
+
+        ^M, čiže <return> alebo <enter>, sa pravdepodobne ešte pred
+        odovzdaním NetHacku zmení na ^J, čiže <linefeed> (nový riadok).
+        Ako príkaz sa teda nepoužíva.  Môže sa zdať, že '&' opisuje
+        nesprávny znak, ale ak po stlačení ^M opíše ^J, je to v poriadku.
+
+        Znak NUL sa na niektorých klávesniciach píše ako ^<medzerník>, na
+        iných ako ^@ a na ďalších sa možno napísať vôbec nedá.  Ako príkaz
+        sa nepoužíva a skôr než sa dostane k '&', zmení sa na ESC.
+        Na rozdiel od ^M túto zmenu robí priamo NetHack.  Výsledok je však
+        podobný: ak zadáš NUL a dozvieš sa niečo o ESC, je to v poriadku.
+
+        Samotné ESC je to isté ako ^[ a tiež vie prekvapiť.  Rôzne funkčné
+        klávesy vrátane šípok môžu posielať takzvanú escape sekvenciu,
+        teda ESC + [ + niečo ďalšie.  NetHack potom nevie, aký príkaz bol
+        zamýšľaný: spracuje ESC a všetko za ním považuje za klávesy, ktoré
+        stlačil hráč.  (Ak po stlačení funkčného klávesu vyskočí ponuka so
+        zbrojou, ktorú má postava na sebe, stalo sa toto: do NetHacku
+        prišla escape sekvencia, jej ESC zrušilo rozpracovaný príkaz, znak
+        '[' sa vykonal ako príkaz na zobrazenie zbroje a "niečo ďalšie" sa
+        pri zatváraní ponuky zrejme potichu zahodilo ako neplatná voľba.)
+
+        Voľba 'altmeta' je určená pre klávesnice, na ktorých <alt> alebo
+        <option> spolu s iným znakom pošle ESC a potom ten znak; NetHack
+        ho má vtedy brať ako znak s klávesom Meta.  Ak je zapnutá, je ESC
+        ešte zradnejšie.  Keď NetHack uvidí ESC, musí počkať na ďalší znak,
+        aby sa vedel rozhodnúť, čo robiť.  Ak teda stlačíš samotné ESC,
+        musíš ho stlačiť ešte raz, inak bude NetHack čakať.  (Potom sa to
+        berie ako ESC, nie ako M-ESC.)
+
+        V niektorých systémoch pošle ^\ bežiacemu procesu signál QUIT.
+        Ten ho pravdepodobne ukončí a možno aj uloží výpis pamäte (core
+        dump).  Žiadny príkaz NetHacku ho nepoužíva, preto ho nestláčaj.
+
+        Na záver:  zápis ^x znamená podržať kláves <control> (<ctrl>) tak
+        ako Shift a stlačiť 'x'.  Riadiace znaky sa berú ako veľké písmená,
+        ale Shift pri nich stláčať netreba.  Pri znakoch s klávesom Meta je
+        to naopak:  môžu byť malé aj veľké, takže na veľké písmeno treba
+        okrem <meta> alebo <alt> podržať aj Shift.

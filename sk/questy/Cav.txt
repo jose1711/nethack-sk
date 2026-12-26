@@ -1,0 +1,216 @@
+#1
+[Nájdi a poraz pestrofarebnú dračicu, získaj Žezlo moci a vráť sa s ním.]
+#2
+"Teraz si už naozaj pripraven%{u:ý|á}, %p.  Rozpoviem ti príbeh
+o veľkom utrpení tvojho ľudu:
+
+"Krátko po tom, čo si odiš%{u:iel|la} hľadať svoje videnie, vtrhli do jaskýň
+tvory, ktoré na nás poslala pestrofarebná dračica.
+
+"Sama na nás zaútočiť nemohla, lebo je priveľká, no jej prisluhovači
+nás odvtedy neprestajne sužujú.  Pri prvých útokoch mnohí zahynuli a
+prisluhovačom dračice sa podarilo ukradnúť Žezlo moci.
+Odniesli ho do Dračieho brlohu a tam sa nikto
+z našich neandertálskych bojovníkov nedokázal dostať.
+
+"Musíš nájsť Dračí brloh a v ňom vyrvať Žezlo moci
+pestrofarebnej dračici.  Stráži ho rovnako žiarlivo
+ako všetky poklady, čo získa.  No s ním môžeme mať
+v našich jaskyniach opäť bezpečie.
+
+"Prosím ťa, %p, získaj pre nás Žezlo moci a prines ho sem."
+#3
+["Takto %a %c nekoná.  Choď a očisti sa."]
+#4
+"%p!  Odchýlil%{u:|a} si sa od môjho učenia.  Už nežiješ tak,
+ako má žiť %a %c.  Vyháňam ťa z týchto jaskýň, choď
+do sveta a očisti sa.  Potom azda budeš môcť túto výpravu
+splniť."
+#5
+["%rC má primálo skúseností.  Vráť sa, keď pokročíš."]
+#6
+"Žiaľ, %p, na takú ťažkú výpravu, akú ti chcem zveriť,
+máš ešte primálo skúseností.
+
+"%rC by nemoh%{u:ol|la} prežiť skúšky, ktoré treba podstúpiť pri hľadaní
+Dračieho brlohu, nieto sa ešte postaviť samotnej pestrofarebnej dračici.
+
+"Skúšaj ďalšie dobrodružstvá a naučíš sa, čo budeš potrebovať.
+Tak znie vôľa %d{g}."
+#7
+"Si slaboch, %c.  Matke všetkých drakov sa nevyrovnáš."
+#8
+"Som čoraz hladnejšia, %r.  Vyzeráš ako chutné predjedlo!"
+#9
+"Naobeduješ sa so mnou?  Hlavný chod si ty, %c."
+#10
+"So Žezlom moci som neporaziteľná!  Nemôžeš uspieť."
+#11
+"Tvoj učiteľ, šaman Karnov, zlyhal.  Teba sa už báť nemusím."
+#12
+"Tu zomrieš, %c.  %rC ma nemá šancu poraziť."
+#13
+"Ty, %{u:obyčajný|obyčajná} %r, si trúfaš na pestrofarebnú dračicu?  Ha!"
+#14
+"Som Matka všetkých drakov!  Nemáš nádej, že ma porazíš."
+#15
+"Pazúry mám teraz ostré.  Roztrhám ťa na kusy!"
+#16
+"%d ťa opúšťa, %c.  Toto je moje panstvo."
+#17
+"Dračici jej vlastný dych neublíži.  Použi na ňu takú mágiu, akú sama nepoužíva."
+#18
+"Keď stretneš pestrofarebnú dračicu, žiadaj o pomoc %d{a}."
+#19
+"V komnate pestrofarebnej dračice sa nebude kam ukryť."
+#20
+"Najväčšiu šancu proti dračici máš, ak budeš stále v pohybe."
+#21
+"Nenechaj sa rozptýliť veľkými pokladmi v brlohu dračice.  Sústreď sa na Žezlo moci."
+#22
+"Žezlo moci je jediná vec, ktorej sa pestrofarebná dračica naozaj bojí."
+#23
+"Nedaj sa oklamať veľkosťou dračice.  Je rýchla a povráva sa, že ovláda mágiu."
+#24
+"Poslal by som s tebou družinu neandertálcov, no všetky sily potrebujeme na vlastnú obranu."
+#25
+"Pamätaj, vždy buď %a.  V tom je tvoja sila."
+#26
+"Keby sme mali amulet odrazu, toto by sa nestalo."
+#27
+[Vraciaš sa do Jaskýň predkov, ale niečo tu nie je v poriadku.]
+#28
+Zostupuješ po schodoch, na ktoré sa len matne pamätáš.  Šaman
+Karnov ti ich ukázal, keď si sa vydával%{u:|a} hľadať svoje videnie.
+
+Prichádzaš späť do Jaskýň predkov, no niečo sa ti tu
+nezdá.  Chýba obvyklý dym a žiara ohňov z vonkajších jaskýň
+a vlhký vzduch napĺňa znepokojivé ticho.
+#29
+[Vstupuješ do veľkej jaskyne.  Je v nej pestrofarebná dračica.]
+#30
+Ocitáš sa vo veľkej jaskyni s pekne vyhladenými stenami, na ktorých
+však vidno stopy po ohni.
+
+Podlaha je posiata kosťami a všade sa povaľujú rozhádzané veci.
+Vzduch je ťažký od zápachu sírnych výparov.
+
+Pestrofarebnú dračicu vidno celkom jasne, no zdá sa, že spí.
+#31
+Opäť sa ocitáš v brlohu pestrofarebnej dračice.
+#32
+[Žezlo moci ťa napĺňa pocitom sily.]
+#33
+Keď dvíhaš Žezlo moci, spočiatku sa ti zdá ťažké, no ako ho
+držíš, do rúk sa ti vlieva sila.
+
+Zrazu máš pocit, že si pln%{u:ý|á} moci a že ti v ceste nemôže
+stáť vôbec nič.
+#34
+"Vrátili sa dažde a krajina sa znova zelená."
+#35
+"Mier je späť, poďakujme sa, veď pri nás stojí %d!"
+#36
+"Vitaj späť!  Naš%{u:iel|la} si Žezlo moci?"
+#37
+"Tak nám rozprávaj, %p, ako si bojoval%{u:|a} s pestrofarebnou dračicou."
+#38
+"Šaman Karnov starne.  Keď sa pominie, možno nás povedieš ty."
+#39
+"Odkedy nám obri zatarasili cestu von, nedokážeme nazbierať toľko jedla."
+#40
+"Odkedy dračica poslala svojich prisluhovačov, bez prestania bojujeme."
+#41
+"Počul som, že sa ti podarilo nájsť svoje videnie.  Je to tak?"
+#42
+"Tak mi povedz, %p, ako sa ti darilo?"
+#43
+"Šaman Karnov starne.  Nevieme, kto nás povedie, keď sa pominie."
+#45
+"Vidím, že sa ti to podarilo, %p.
+
+"Keď je teraz Amulet z Yendoru tvoj, musíš urobiť toto:
+
+"Vystúp hore, pod šíre nebo.  Amulet, ktorý nesieš, ťa potom
+vezme do Astrálnej sféry, odkiaľ Veľký chrám %d{g}
+pôsobí na celý náš svet.
+
+"Obetuj Amulet na oltári.  Tak sa %d stane %{d:najvyšším vládcom|najvyššou vládkyňou}!"
+#46
+Pestrofarebná dračica klesá na zem a hlavami mláti okolo seba.
+Zomiera a okolo nej sa valí oblak jedovatých výparov.
+#47
+["Si späť.  Súrne potrebujeme tvoju pomoc."]
+#48
+"Vrátil%{u:|a} si sa z hľadania svojho videnia, %p.  Vďaka ti, %d.
+
+"Súrne potrebujeme tvoju pomoc, %{u:synu môj|dcéra moja}.
+
+"Najprv však musím zistiť, či už zvládneš výpravu, o ktorú
+ťa chcem požiadať."
+#49
+["Zradil%{u:|a} si nás, čo ctíme zákon.  Zmizni!"]
+#50
+"%p!  Spečatil%{u:|a} si náš osud.  Zdá sa, že sa napraviť nevieš,
+a tak musím na tvoje miesto vybrať niekoho iného.
+
+"Zmizni z Jaskýň predkov!  Zradil%{u:|a} si nás, lebo si si namiesto
+pravej cesty zákona vybral%{u:|a} cestu chaosu.
+
+"V našich očiach si už po smrti."
+#51
+"Opäť si medzi nami, %p.  Pozriem sa, či si už pripraven%{u:ý|á}."
+#52
+"Á, %p.  Si konečne pripraven%{u:ý|á}?"
+#53
+[%xC mnoho stôp po veľkých pazúroch, kosti a pach zdochlín.]
+#54
+%xC na zemi mnoho stôp po veľkých pazúroch.  Chodby pred tebou
+sú väčšie než vo väčšine jaskýň, v akých si kedy bol%{u:|a}.
+
+Zvnútra cítiš pach zdochlín a popri stenách chodieb
+sa povaľujú kosti.
+#55
+Opäť sa blížiš k Dračiemu brlohu.
+#56
+[Pestrofarebná dračica sa vyhráža, že ťa zožerie.]
+#57
+"Tak ty, čo počúvaš šamana Karnova, chceš vniknúť do brlohu
+pestrofarebnej dračice.  Sem dolu smie len moje jedlo.  Priprav
+sa, že ťa zožeriem!"
+#58
+"Tak zase stojíš predo mnou, %c.  Ešte nikto mi neušiel.
+Teraz ťa zabijem."
+#59
+"Začínaš mi liezť na nervy, %c.  Priprav sa na smrť."
+#60
+"Žezlo moci si od teba vezmem, %c.  Zomrieš."
+#61
+Opäť prichádzaš do Jaskýň predkov.
+#62
+["Vezmi si Žezlo moci so sebou.  Pomôže ti pri hľadaní Amuletu z Yendoru."]
+#63
+Šaman Karnov zazrel, že máš Žezlo moci.
+Usmial sa a povedal:
+
+    Dokázal%{u:|a} si to!  Sme zachránení.  Bojím sa však, že Žezlo moci
+    bude navždy lákať sily chaosu, ktoré ho budú chcieť
+    mať pre seba.
+
+    Aby sme predišli ďalšiemu nešťastiu, chcem, %p,
+    aby si Žezlo moci odnies%{u:ol|la} so sebou.  Pomôže ti
+    pri hľadaní Amuletu z Yendoru.
+#64
+["Žezlo moci je odteraz v tvojej opatere.  Vráť sa do Podzemia skazy hľadať Amulet.]
+#65
+Šaman Karnov na chvíľu hrdo zovrel Žezlo moci a potom pozrel na teba.
+
+"Odteraz je v tvojej opatere a nadišiel čas pokračovať v hľadaní
+Amuletu.  Podzemie skazy čaká na tvoj návrat cez
+čarovný portál, ktorý ťa sem priviedol."
+#66
+Z nejakého dôvodu sa ti zdá, že do Jaskýň predkov možno
+vstupuješ naposledy.
+#67
+"%p!  Vitaj späť.
+Ako pokračuje výprava za Amuletom, po ktorom túži %d?"

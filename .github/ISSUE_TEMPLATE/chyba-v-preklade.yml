@@ -1,0 +1,21 @@
+name: Chyba v preklade
+description: Zlý tvar slova, kostrbatá veta, nezmysel alebo zvyšok angličtiny
+labels: [preklad]
+body:
+  - type: textarea
+    id: text
+    attributes:
+      label: Čo hra vypísala
+      description: Odpíš alebo skopíruj text, prípadne prilož snímku obrazovky.
+    validations:
+      required: true
+  - type: textarea
+    id: navrh
+    attributes:
+      label: Ako by to malo byť
+      description: Ak nemáš návrh, nechaj prázdne.
+  - type: textarea
+    id: situacia
+    attributes:
+      label: Čo sa práve dialo
+      description: Napríklad „jedol som mŕtvolu“ alebo „v obchode“. Pomôže aj povolanie a pohlavie postavy.

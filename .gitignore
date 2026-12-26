@@ -1,0 +1,8 @@
+/src/
+/hra/
+/hra-zaloha/
+/testbuild/
+/build.log
+__pycache__/
+*.pyc
+/hlasky_*.txt

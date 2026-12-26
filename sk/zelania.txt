@@ -1,0 +1,174 @@
+# Čo smie hráč napísať po slovensky, keď sa hra pýta na želanie, genocídu alebo premenu.
+# Názvy z prisery.txt, predmety.txt a artefakty sa dopĺňajú samy vo všetkých pádoch
+# (zelania.py); tu sú vlastnosti, synonymá a slová naviac.  Na diakritike nezáleží.
+#
+# @prídavné=anglicky    vlastnosť pred názvom, skloňuje sa samo (viac slov: skloňuje sa posledné)
+# +slovo=anglicky       slovo bez skloňovania pred názvom; číslo = počet
+# &slovo                uvádza pomenovanie („menom Excalibur“)
+# !fráza=anglicky       presne táto fráza, bez skloňovania; %s = názov príšery v ľubovoľnom páde,
+#                       * pred anglickým = množné číslo (bez zadaného počtu dá hra dva kusy)
+# M fráza=anglicky      príšera alebo trieda príšer navyše
+# fráza=anglicky        predmet navyše, skloňuje sa
+@požehnaný=blessed
+@posvätený=blessed
+@prekliaty=cursed
+@neprekliaty=uncursed
+@nehrdzavejúci=rustproof
+@nekorodujúci=corrodeproof
+@nehnijúci=rotproof
+@ohňovzdorný=fireproof
+@nehorľavý=fireproof
+@spevnený=fixed
+@nezničiteľný=erodeproof
+@odolný=erodeproof
+@tvrdený=tempered
+@zhrdzavený=rusty
+@hrdzavý=rusty
+@skorodovaný=corroded
+@obhorený=burnt
+@zhnitý=rotted
+@prasknutý=cracked
+@namastený=greased
+@mastný=greased
+@otrávený=poisoned
+@zriedený=diluted
+@nadjedený=partly eaten
+@prázdny=empty
+@zamknutý=locked
+@odomknutý=unlocked
+@vylomený=broken
+@nastražený=trapped
+@nenastražený=untrapped
+@zapálený=lit
+@horiaci=lit
+@zhasnutý=unlit
+@nepopísaný=blank
+@vlhký=moist
+@mokrý=wet
+@skutočný=real
+@falošný=fake
++veľmi=very
++úplne=thoroughly
++pár=
++páry=
++párov=
++kus=
++kusy=
++kusov=
++jeden=1
++jedna=1
++jedno=1
++jednu=1
++dva=2
++dve=2
++tri=3
++štyri=4
++päť=5
++šesť=6
++sedem=7
++osem=8
++deväť=9
++desať=10
++dvadsať=20
++sto=100
++tisíc=1000
+&menom
+&s menom
+&meno
+&zvaný
+&zvaná
+&zvané
+&nazvaný
+&nazvaná
+&nazvané
+!nič=nothing
+!mŕtvola %s=%s corpse
+!mŕtvolu %s=%s corpse
+!mŕtvoly %s=*%s corpse
+!mŕtvol %s=*%s corpse
+!vajce %s=%s egg
+!vajcia %s=*%s egg
+!vajec %s=*%s egg
+!socha %s=statue of %s
+!sochu %s=statue of %s
+!sochy %s=*statue of %s
+!figúrka %s=figurine of %s
+!figúrku %s=figurine of %s
+!figúrky %s=*figurine of %s
+!figúrok %s=*figurine of %s
+!konzerva %s=tin of %s meat
+!konzervu %s=tin of %s meat
+!konzervy %s=*tin of %s meat
+!konzerv %s=*tin of %s meat
+!konzerva s mäsom %s=tin of %s meat
+!konzervu s mäsom %s=tin of %s meat
+!konzervy s mäsom %s=*tin of %s meat
+!konzerv s mäsom %s=*tin of %s meat
+!konzerva s mäsom z %s=tin of %s meat
+!konzervu s mäsom z %s=tin of %s meat
+!konzervy s mäsom z %s=*tin of %s meat
+!konzerv s mäsom z %s=*tin of %s meat
+!konzerva s mäsom zo %s=tin of %s meat
+!konzervu s mäsom zo %s=tin of %s meat
+!konzervy s mäsom zo %s=*tin of %s meat
+!konzerv s mäsom zo %s=*tin of %s meat
+!konzerva so špenátom=tin of spinach
+!konzervu so špenátom=tin of spinach
+!konzervy so špenátom=*tin of spinach
+svätená voda=potion of holy water
+svätá voda=potion of holy water
+neposvätená voda=potion of unholy water
+nesvätená voda=potion of unholy water
+fixka=magic marker
+čarovná fixka=magic marker
+helma=helmet
+# „Uruk-hai shield“ pôvodná hra nepozná a dá náhodný štít
+urucký štít=white-handed shield
+zlatka=gold piece
+zlato=gold piece
+zorkmid=gold piece
+nepopísaný zvitok=scroll of blank paper
+prázdny zvitok=scroll of blank paper
+prázdna kniha=spellbook of blank paper
+M nič=none
+M žiadna=none
+M žiaden=none
+M žiadne=none
+M nikto=none
+M náhodne=random
+M náhodná=random
+M drak=dragon
+M démon=demon
+M huba=fungus
+M pleseň=mold
+M mravec=ant
+M pes=dog
+M mačka=cat
+M kôň=horse
+M netopier=bat
+M vták=bird
+M pavúk=arachnid
+M hlodavec=rodent
+M štvornožec=quadruped
+M kentaur=centaur
+M elementál=elemental
+M obor=giant
+M had=snake
+M červ=worm
+M vír=vortex
+M múmia=mummy
+M zombia=zombie
+M anjel=angel
+M puding=pudding
+M sliz=ooze
+M rôsol=jelly
+M chuchvalec=blob
+M jednorožec=unicorn
+M golem=golem
+M nymfa=nymph
+M ork=orc
+M jašterica=lizard
+M prízrak=wraith
+M duch=ghost
+M napodobenina=mimic
+M prepichovač=piercer

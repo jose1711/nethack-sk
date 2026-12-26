@@ -1,0 +1,382 @@
+Voľby áno/nie, ktoré nezávisia od volieb zostavenia (v [] je predvolená
+hodnota).  Ktoré voľby má tvoja verzia, zistíš v ich zozname príkazom 'O'.
+
+acoustics      tvoja postava počuje zvuky                         [True]
+armorstatus    ukazovať v stave aj súhrn oblečenej zbroje         [False]
+autodescribe   opisovať terén pod kurzorom                        [False]
+autodig        kopať pri chôdzi s kopacím nástrojom v ruke        [False]
+autoopen       dvere sa pri chôdzi do nich skúsia otvoriť          [True]
+autopickup     automaticky zbierať veci, na ktoré stúpiš           [True]
+autoquiver     pri streľbe s prázdnym tulcom doň vybrať           [False]
+               niečo vhodné z inventára
+BIOS           povoliť volania IBM ROM BIOS                       [False]
+blind          tvoja postava je trvalo slepá                      [False]
+bones          povoliť načítanie úrovní po mŕtvych postavách       [True]
+clicklook      opísať miesto na mape po kliknutí pravým tlačidlom [False]
+cmdassist      pomôcť pri chybne zadanom smere a iných príkazoch   [True]
+color          rozlišovať veci na obrazovke farbami [True na mikropočítačoch]
+confirm        spýtať sa pred útokom na krotkú či mierumilovnú     [True]
+               príšeru
+dark_room      ukázať podlahu mimo dohľadu inou farbou             [True]
+dropped_nopick nezbierať automaticky položené veci                 [True]
+eight_bit_tty  posielať 8-bitové znaky priamo do terminálu        [False]
+extmenu        tty, curses: ponuka pre # (rozšírené príkazy)      [False]
+               X11: ponuka má všetky príkazy (T) alebo len tradičné (F)
+female         zastarané; použi zloženú voľbu gender:female       [False]
+fixinv         snažiť sa ponechať veciam rovnaké písmená           [True]
+force_invmenu  pri otázke na vec z inventára ukázať ponuku        [False]
+goldX          pri triedení podľa požehnania rátať zlato medzi    [False]
+               X (neznáme), nie medzi U (neprekliate)
+help           pri príkaze / vypísať všetky dostupné informácie    [True]
+herecmd_menu   po kliknutí na seba alebo vedľa seba ukázať        [False]
+               ponuku niektorých možných príkazov
+hilite_pet     zvýrazniť zvieratká                                [False]
+hilite_pile    zvýrazniť kôpky vecí                               [False]
+ignintr        ignorovať signál prerušenia                        [False]
+implicit_uncursed  vynechať v inventári "neprekliaty", ak sa dá    [True]
+legacy         zobraziť úvodný príbeh                              [True]
+lit_corridor   ukázať tmavú chodbu v dohľade ako osvetlenú        [False]
+lootabc        pri prehľadávaní truhlíc používať a/b/c, nie o/i/b [False]
+mail           zapnúť poštového démona                             [True]
+mention_decor  oznámiť, že kráčaš po schodoch, oltári, fontáne    [False]
+               a pod., aj keď ich nezakrývajú veci
+mention_walls  oznámiť náraz do steny                             [False]
+menu_overlay   zobraziť ponuky cez mapu, zarovnané vpravo          [True]
+menucolors     zvýrazňovať riadky v ponukách vecí podľa vzorov    [False]
+               MENUCOLOR; ak farby nie sú alebo sú vypnuté, môže zvýrazniť
+               tučným písmom, inverzne a pod.
+nudist         začať hru bez zbroje                               [False]
+null           posielať do terminálu nulové znaky                  [True]
+               vypni, ak sa zdá, že pohybujúce sa veci preskakujú cez
+               miestnosť (NetHack potom použije vlastné oneskorenie)
+pauper         začať hru bez akéhokoľvek majetku                  [False]
+perm_invent    mať inventár stále zobrazený v okne                [False]
+pickup_stolen  pri ukradnutých veciach nehľadieť na pickup_types   [True]
+pickup_thrown  pri hodených veciach nehľadieť na pickup_types      [True]
+price_quotes   ukázať zapamätané ceny neidentifikovaných vecí     [False]
+pushweapon     keď vezmeš do ruky novú zbraň, doterajšia sa       [False]
+               stane záložnou
+quick_farsight pri náhodnom jasnovidectve zvyčajne neponúknuť     [False]
+               prezeranie mapy
+rawio          povoliť priamy vstup a výstup                      [False]
+reroll         povoliť nové losovanie začiatočnej výbavy          [False]
+rest_on_space  medzerník znamená odpočinok                        [False]
+safe_pet       zabrániť ti (vedome) zaútočiť na svoje zvieratko    [True]
+safe_wait      vedľa nepriateľskej príšery vyžadovať predponu 'm'  [True]
+               pred '.' alebo 's' (čakanie a hľadanie)
+sanity_check   kontrolovať neporušenosť údajov                    [False]
+showexp        ukazovať nazbierané body skúseností                [False]
+showrace       zobraziť ťa podľa rasy, nie podľa povolania        [False]
+showvers       ukázať číslo verzie v stavových riadkoch           [False]
+silent         nepoužívať zvonček terminálu                        [True]
+sortpack       zoskupiť v inventári veci rovnakého druhu           [True]
+sparkle        ukázať iskrenie, keď niekto odolá čarovnému útoku   [True]
+               (napr. ohňu)
+standout       zvýrazniť --Viac-- pri správach                    [False]
+status_updates aktualizovať stavové riadky                         [True]
+terrainstatus  ukázať v stave aj opis miesta, kde stojíš          [False]
+time           ukazovať čas hry v ťahoch                          [False]
+tips           ukazovať počas hry užitočné rady                    [True]
+tombstone      po smrti zobraziť náhrobok                          [True]
+toptenwin      ukázať najlepších hráčov v okne, nie na výstupe    [False]
+travel         povoliť cestovanie kliknutím myši, ak sa dá;        [True]
+               vypnutie zabráni tomu, aby kliknutie na mapu pohlo postavou;
+               na cestovanie príkazom '_' nemá vplyv
+use_darkgray   čierne symboly kresliť tučnou čiernou, nie modrou   [True]
+use_inverse    zvýrazniť zistené príšery                          [False]
+verbose        vypisovať počas hry podrobnejšie správy             [True]
+weaponstatus   ukázať v stave aj zbrane v rukách                  [False]
+whatis_menu    pri výbere miesta na mape ukázať ponuku            [False]
+whatis_moveskip pri výbere miesta preskakovať rovnaké symboly     [False]
+
+
+Ďalšie voľby áno/nie závisia od volieb zostavenia.
+
+Ak bolo pri zostavení nastavené INSURANCE:
+checkpoint     po každej zmene úrovne uložiť stav hry,             [True]
+               aby sa dala obnoviť po páde programu
+
+Ak bolo pri zostavení nastavené NEWS:
+news           vypísať pri spustení správy od správcu hry          [True]
+
+Ak bolo pri zostavení nastavené SCORE_ON_BOTL:
+showscore      ukazovať približné priebežné skóre                 [False]
+
+Ak bolo pri zostavení nastavené TIMED_DELAY (len tty alebo curses):
+timed_delay    v systémoch unix a VMS použiť na pauzu pri          [True]
+               zobrazení efektov časovač namiesto posielania
+               ďalších znakov.  V MSDOS bez knižnice termcap
+               určuje, či sa pri efektoch vôbec čaká.
+
+Ak bolo pri zostavení nastavené ALTMETA:
+altmeta        V systémoch unix a VMS brať dvojicu znakov
+               "ESC c" ako M-c (Meta+c, nastavený 8. bit), keď    [False]
+               nethack číta príkaz z klávesnice.
+
+Ak bolo pri zostavení nastavené TILES_IN_GLYPHMAP (MSDOS):
+preload_tiles  načítať dlaždice do pamäte hneď na začiatku hry.    [True]
+               Grafika je potom rýchlejšia, ale zaberie viac
+               pamäte.
+
+Ak bolo pri zostavení nastavené TTY_TILES_ESCCODES (len tty):
+vt_tiledata    vkladať do výstupu značky s údajmi o dlaždiciach   [False]
+
+Ak bolo pri zostavení nastavené TTY_SOUND_ESCCODES (len tty):
+vt_sounddata   vkladať do výstupu značky s údajmi o zvukoch       [False]
+
+Voľby áno/nie, ktoré závisia od toho, s akými rozhraniami bol program
+zostavený.  Ak ich podporuje viac, niektoré voľby sa môžu dať nastaviť, no
+nič neurobia, keď práve používaš iné rozhranie, než pre ktoré sú určené:
+ascii_map      mapa ako text, vypne tiled_map; Qt, X11
+guicolor       curses
+hitpointbar    curses, tty, Windows GUI, ak je zapnuté statushilites;
+               Qt bez statushilites; X11, ak je vypnuté 'fancy_status'
+               (v nastavení aplikácie X) a zapnuté statushilites
+popup_dialog   curses, Qt, Windows GUI
+selectsaved    tty (Qt a Windows GUI to robia vždy)
+splash_screen  curses, Qt, Windows GUI
+tiled_map      mapa z dlaždíc, vypne ascii_map; Qt, X11
+
+Voľby áno/nie dostupné v ladiacom režime (wizard mode):
+menu_tab_sep   formátovanie ponúk--nemeniť
+monpolycontrol hráč vyberá nové podoby príšer, ktoré menia tvar
+montelecontrol hráč vyberá cieľ teleportovaných príšer
+travel_debug   ukázať na mape stav hľadania cesty
+wizweight      ukázať v inventári hmotnosť vecí
+
+Každú voľbu áno/nie zapneš (True) tak, že ju uvedieš medzi nastavovanými
+voľbami, a vypneš (False) tak, že pred jej názov dáš '!' alebo 'no'.  Dá sa
+použiť aj zápis zložených volieb: 'názov:true' a 'názov:false'.
+
+ - - - - -
+
+Zložené voľby sa zapisujú ako názov_voľby:hodnota.  Hodnoty sa zadávajú po
+anglicky.
+
+Zložené voľby, ktoré sa dajú nastaviť počas hry:
+
+autounlock    čo urobiť pri pokuse otvoriť zamknuté dvere       [Apply-Key]
+              alebo prehľadať zamknutú truhlicu: None (nič) alebo
+              ľubovoľné spojenie Untrap + Apply-Key + Kick + Force
+              (pasca, kľúč, kopnutie, vypáčenie);
+              Untrap sa vykoná ako prvé, ostatné vtedy, keď na otázku,
+              či hľadať pasce, odpovieš "nie"; pri odpovedi "áno" sa pasca
+              nemusí nájsť, aj keď tam je, a hľadanie zaberie zvyšok ťahu,
+              či už niečo nájde, alebo nie;
+              Kick má zmysel len pri dverách a Force len pri truhliciach;
+              skúsia sa, len ak Untrap nie je zadané alebo sa preskočí
+              a zároveň Apply-Key nie je zadané, nemáš čím odomykať
+              alebo odomykanie odmietneš
+boulder       iný symbol balvanu                                        [`]
+crash_email   e-mailová adresa do hlásení o páde                         []
+crash_name    meno do hlásení o páde                                     []
+crash_urlmax  najväčšia dĺžka odkazu v hlásení o páde                    []
+disclose      ktoré údaje chceš po skončení hry vidieť   [ni na nv ng nc no]
+              (dvojznakové hodnoty oddelené medzerami;
+              predpona: '+' vždy ukázať, '-' nikdy neukázať,
+              'n' spýtať sa s predvoleným "nie", 'y' s predvoleným "áno",
+              'a' spýtať sa na zoradenie (len pri prípone 'v');
+              prípona: 'i' inventár, 'a' vlastnosti, 'v' porazené príšery,
+              'g' vyhubené a vyhynuté príšery, 'c' výzvy a úspechy,
+              'o' prehľad podzemia)
+fruit         názov tvojho obľúbeného ovocia                   [slime mold]
+              (rozmar, ktorý NetHack tu a tam použije)
+hilite_status pravidlo na zvýraznenie údaja v stave                      []
+              (môže sa opakovať)
+menustyle     spôsob výberu viacerých vecí:                          [Full]
+              Traditional -- otázka na druhy vecí a potom otázka na každú
+                             vec týchto druhov;
+              Combination -- otázka na druhy vecí a potom ponuka vecí;
+              Full        -- ponuka druhov vecí a potom ponuka vecí;
+              Partial     -- bez výberu druhov, rovno ponuka všetkých vecí;
+              záleží len na prvom písmene ('T','C','F','P')
+              (Pri Traditional si pri mnohých činnostiach môžeš zadaním
+              druhu 'm' vyžiadať ponuku: jednorazové Combination.)
+menu_objsyms  ukazovať v ponukách symboly druhov vecí:                  [4]
+              0 - none    -- nepridávať symboly;
+              1 - headers -- pridať symbol druhu do nadpisov;
+              2 - entries -- ukázať symbol pri každej veci (v textových
+                             rozhraniach je to symbol druhu);
+              3 - both    -- 1 a 2 spolu;
+              4 - conditional  -- ako 2, ale len ak ponuka nemá nadpisy;
+              5 - one-or-other -- 1 a 4 spolu;
+              0 a 1 by mali fungovať v každom rozhraní, 2 až 5 v tty
+              a curses
+msg_window    správanie príkazu ^P (staršie správy) v rozhraní tty:     [s]
+              single      -- po jednej správe
+              full        -- celé okno so všetkými uloženými správami
+              reverse     -- celé okno, najnovšie správy prvé
+              combination -- prvé dve ^P za sebou ukážu po jednej
+                             správe, tretie všetky
+msg_window    správanie príkazu ^P (staršie správy) v rozhraní curses:  [r]
+              reverse     -- celé okno, najnovšie správy prvé
+              full        -- celé okno, najstaršie správy prvé; otvorí sa
+                             na poslednej strane, kde sú najnovšie správy
+number_pad    pohyb písmenami alebo číslicami:                          [0]
+               0 -- tradičný pohyb písmenami hjkl + yubn (predvolené);
+               1 -- pohyb číslicami na numerickej klávesnici;
+               2 -- ako 1, ale '5' je predpona 'g', nie 'G';
+               3 -- rozloženie ako na telefóne (1,2,3 hore, 7,8,9 dolu);
+               4 -- rozloženie ako na telefóne (3) a '5' ako pri 2;
+              -1 -- "qwertz"; pohyb písmenami, 'z' vymenené s 'y'.
+              Kladná hodnota number_pad ovplyvní všetky číselné klávesy,
+              nielen tie na numerickej klávesnici.
+packorder     symboly druhov vecí v poradí, v akom sa      [")[%?+!=/(*`0_]
+              má pri zapnutej voľbe 'sortpack' zobraziť inventár
+              (a niečo ďalšie)
+              (Ak uvedieš len niektoré druhy, ostatné sa doplnia na koniec
+              v predvolenom poradí.)
+paranoid_confirmation  zoznam situácií (oddelených medzerami), v ktorých sa
+              má hra pýtať dôkladnejšie       [paranoid_confirm:pray swim]
+              Confirm -- kde treba "yes", vyžadovať na odmietnutie "no";
+                      slovo "yes" vyžadovať aj pri pray, trap a AutoAll
+              quit    -- yes namiesto y pri ukončení hry alebo prechode
+                      do prieskumného režimu
+              die     -- yes namiesto y pri smrti (v prieskumnom alebo
+                      ladiacom režime)
+              bones   -- yes namiesto y pri uložení úrovne po mŕtvej
+                      postave v ladiacom režime
+              attack  -- yes namiesto y pri útoku na mierumilovnú príšeru
+              wand-break  -- yes namiesto y pri zlomení prútika
+              eating  -- yes namiesto y pri otázke, či jesť ďalej
+              Were-change -- yes namiesto y pri premene z lykantropie, ak
+                      postava ovláda svoje premeny;
+              pray    -- y pred modlitbou; predvolene zapnuté
+              trap    -- y pred vstupom do známej pasce, ak nie je neškodná;
+              swim    -- do vody alebo lávy vojsť len s predponou m, ak ju
+                      postava videla a je pri zmysloch; predvolene zapnuté;
+              AutoAll -- y pri menustyle:Full, ak v ponuke druhov vecí
+                      vyberieš 'A';
+              Remove  -- pri 'R' a 'T' vždy vyberať z inventára, aj keď máš
+                      na sebe len jednu vhodnú vec
+perminv_mode  ak rozhranie podporuje stále okno inventára a voľba       [a]
+              perm_invent je zapnutá, určuje, čo sa v ňom ukáže:
+              none/off -- akoby bola voľba perm_invent vypnutá
+              all/on   -- inventár okrem zlata (predvolené)
+              full     -- inventár vrátane zlata
+              in-use   -- len to, čo máš na sebe a v rukách
+              (nepovinná podpora perm_invent v rozhraní tty má ešte niekoľko
+              možností, ktoré sú obmenou all a full)
+pickup_burden ak by po zdvihnutí veci tvoja záťaž presiahla túto úroveň [S]
+              (Unencumbered, Burdened, streSsed, straiNed, overTaxed alebo
+              overLoaded), hra sa spýta, či chceš pokračovať.
+pickup_types  symboly druhov vecí, ktoré sa majú automaticky zbierať,    []
+              keď je zbieranie zapnuté; prázdny zoznam znamená všetky
+pile_limit    od koľkých vecí na zemi sa má pri chôdzi namiesto         [5]
+              ich zoznamu ukázať len správa, že tam nejaké sú
+              (0 znamená vždy vypísať zoznam)
+runmode       ako často prekresľovať mapu pri pohybe o viac           [run]
+              krokov (beh alebo cestovanie):
+              teleport -- až keď sa pohyb skončí;
+              run      -- priebežne (každých sedem krokov);
+              walk     -- po každom kroku;
+              crawl    -- ako walk, ale po každom kroku chvíľu počkať.
+              (Ovplyvňuje to len zobrazenie, nie samotný pohyb.)
+scores        ktoré časti rebríčka chceš po skončení   [!own/3 top/2 around]
+              hry vidieť.  Dajú sa spojiť najlepšie výsledky (top), výsledky
+              okolo tvojho (around) a všetky tvoje výsledky (own).
+sortdiscoveries zoradenie zoznamu objavených vecí                       [o]
+              o -- v rámci druhu podľa poradia objavenia
+              s -- podľa poradia "loot" z voľby sortloot
+              c -- v rámci druhu podľa abecedy
+              a -- všetko spolu podľa abecedy
+sortloot      zoradenie pri prezeraní skupiny vecí                      [n]
+              none -- nezoraďovať
+              loot -- zoradiť kôpky na zemi a obsah truhlíc
+              full -- ako 'loot' a navyše veci v inventári
+sortvanquished zoradenie zoznamu porazených príšer                      [t]
+              t -- tradičné, podľa úrovne príšery
+              d -- podľa obťažnosti príšery
+              a -- podľa abecedy, najprv jedinečné príšery
+              c -- podľa tried, v triede od najnižšej úrovne po najvyššiu
+              n -- podľa počtu, od najväčšieho
+              z -- podľa počtu, od najmenšieho
+statushilites či zvýrazňovať údaje v stave (nenulová hodnota) a koľko   [0]
+              ťahov má trvať dočasné zvýraznenie (pri pravidlách
+              hilite_status 'up', 'down' a 'changed')
+statuslines   rozšírený (3) alebo skrátený (2) stav                     [2]
+              (pre tty a curses; 2 je tradičné, 3 odporúčané;
+              aj pre Qt, kde je 3 tradičné a 2 odporúčané)
+suppress_alert vypnúť upozornenia na zmeny v hre alebo v rozhraní        []
+              podľa verzie, napríklad správu pri príkaze 'Q', že hra sa
+              teraz ukončuje príkazom #quit
+              (napr. suppress_alert:3.3.1 vypne túto správu a všetky
+              upozornenia pridané v tejto alebo staršej verzii)
+versinfo      čo sa ukáže pri zapnutej voľbe showvers              [1 alebo 4]
+              (predvolená hodnota závisí od stavu vývoja programu)
+whatis_coord  či príkazy '/' a ';' pri zapnutom autodescribe ukazujú    [n]
+              aj súradnice.  Hodnota je prvé písmeno z
+              compass      -- (od teba; 'east', '3s' alebo '2n,4w')
+              full compass -- ('east', '3south' alebo '2north,4west')
+              map          -- <x,y>        (stĺpec x=0 sa nepoužíva)
+              screen       -- [riadok,stĺpec] (riadok je posunutý ako v tty)
+              none         -- nezobrazovať súradnice.
+whatis_filter ako obmedziť miesta pri výbere miesta na mape,            [n]
+              napríklad pri cestovaní.  Hodnota je jedna z
+              n - neobmedzovať
+              v - len miesta v dohľade
+              a - len miesta v tej istej oblasti (miestnosť, chodba a pod.)
+
+Zložené voľby, ktoré sa dajú nastaviť len pri spustení:
+
+align      Presvedčenie na začiatku (lawful, neutral, chaotic      [random]
+           alebo random).  Pri mnohých povolaniach je výber obmedzený.
+           Stačí zadať prvé písmeno.
+catname    meno tvojho zvieratka na začiatku, ak je to mačiatko      [none]
+dogname    meno tvojho zvieratka na začiatku, ak je to psík          [none]
+           Pri niektorých povolaniach má pes meno určené vopred (napríklad
+           "Hachi" pri samurajovi), ale voľba dogname má prednosť.
+gender     Pohlavie na začiatku (male, female alebo random).       [random]
+           Stačí zadať prvé písmeno.  Pohlavie sa dá stále určiť aj starými
+           voľbami áno/nie "male" a "female", ale "gender" má prednosť.
+horsename  meno tvojho zvieratka na začiatku, ak je to poník         [none]
+menu_*     jednoznakové klávesy na ovládanie ponúk.
+           Tu je zoznam všetkých príkazov s predvoleným klávesom a za ním
+           rozhrania, ktoré ho podporujú:
+           (t je tty, c je curses, w je Windows GUI, x je X11, q je Qt)
+           menu_first_page    na prvú stranu ponuky                [^](tcwxq)
+           menu_last_page     na poslednú stranu ponuky            [|](tcwxq)
+           menu_next_page     na ďalšiu stranu ponuky              [>](tcwxq)
+           menu_previous_page na predošlú stranu ponuky            [<](tcwxq)
+           menu_shift_left    posunúť doľava (len perm_invent)     [{](cx)
+           menu_shift_right   posunúť doprava (len perm_invent)    [}](cx)
+           menu_select_all    vybrať všetko v ponuke               [.](tcwxq)
+           menu_select_page   vybrať všetko na tejto strane        [,](tcwq)
+           menu_deselect_all  zrušiť výber v celej ponuke          [-](tcwxq)
+           menu_deselect_page zrušiť výber na tejto strane         [\](tcwq)
+           menu_invert_all    obrátiť výber v celej ponuke         [@](tcwxq)
+           menu_invert_page   obrátiť výber na tejto strane        [~](tcwq)
+           menu_search        spýtať sa na text a obrátiť výber    [:](tcwxq)
+                              položiek, ktoré ho obsahujú
+msghistory koľko správ z horného riadka si pamätať                     [20]
+name       meno tvojej postavy  [v systémoch s viacerými používateľmi
+           predvolene meno používateľa; v systémoch s jedným používateľom
+           alebo pri všeobecnom mene (napr. "games") sa hra spýta]
+           MS Windows sa berie ako systém s jedným používateľom, hoci mená
+           používateľov podporuje.  Meno zadané v príkazovom riadku
+           (zvyčajne 'nethack -u moje_meno', podľa systému a spôsobu
+           spustenia) má prednosť pred touto voľbou.
+pettype    aké zvieratko chceš na začiatku (cat, dog, horse,       [random]
+           random alebo none), ak ich tvoje povolanie dovoľuje viac (alebo
+           ak žiadne nechceš).  Väčšina povolaní dovoľuje psa alebo mačku,
+           ale nie koňa.  Ak má povolanie zviera určené, na pettype
+           sa neberie ohľad, okrem hodnoty 'none'.
+playmode   bežná hra (normal), prieskumný režim bez bodovania      [normal]
+           (explore) alebo ladiaci režim (debug)
+race       Rasa na začiatku (napr. race:Human, race:Elf).          [random]
+           Pri väčšine povolaní je výber obmedzený.
+role       Povolanie na začiatku (napr. role:Barbarian, role:Valk). [random]
+           Stačí zadať prvé písmená, vyberie sa však prvé povolanie, ktoré
+           im zodpovedá, takže je lepšie napísať z názvu čo najviac.
+           Povolanie sa stále dá určiť aj príponou vo voľbe "name" (napr.
+           name:Vic-V), ale voľba "role" má prednosť.
+windowtype ktoré rozhranie použiť, ak je na výber viac
+           [závisí od operačného systému a od zostavenia]
+           Niektoré zostavenia programu podporujú len jedno rozhranie; vtedy
+           netreba zadávať nič.  Zoznam podporovaných rozhraní ukáže počas
+           hry príkaz #version a mimo programu textový súbor 'options',
+           ktorý vznikne pri zostavení.
+
+Príklady zoznamov volieb:
+!autopickup,!tombstone,name:Gandalf,scores:own/3 top/2 around
+female,nonews,dogname:Rover,rest_on_space,!verbose,menustyle:traditional

@@ -1,0 +1,26 @@
+# Slovník pojmov: ako sa čo v celej hre volá.  Kontroluje ho testy/pojmy.py.
+# Predmety, príšery, bohovia, miesta a artefakty sa berú z predmety.txt, prisery.txt,
+# bohovia.txt a pojmy.txt; tu je len to, čo v nich nie je, a dovolené druhé preklady.
+# anglicky=slovensky|iný dovolený preklad      (pomlčka = nekontrolovať)
+Wizard of Yendor=Čarodejník z Yendoru
+Yendor=Yendor
+Amulet=Amulet
+Oracle=Orákulum
+Vlad=Vlad
+Medusa=Medúza
+Croesus=Krézus
+Elbereth=Elbereth
+Izchak=Izchak
+Valley of the Dead=Údolie mŕtvych
+Book of the Dead=Kniha mŕtvych
+Candelabrum=svietnik
+Bell of Opening=Zvon otvárania
+Riders=jazdec
+Astral Plane=Astrálna sféra
+Elemental Planes=Sféry živlov
+high priest=veľkňaz|veľkňažka
+genocide=vyhubiť|vyhubenie|genocída
+blessed=požehnaný
+cursed=prekliaty
+uncursed=neprekliaty
+long worm=dlhý červ

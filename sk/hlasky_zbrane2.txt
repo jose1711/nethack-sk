@@ -1,0 +1,102 @@
+# weapon.c, wield.c, mthrowu.c, mkobj.c: zručnosti, zbrane, strely a predmety
+Your left ring sears %s!=>Tvoj ľavý prsteň spálil {1a}!
+Your right ring sears %s!=>Tvoj pravý prsteň spálil {1a}!
+%s shines radiantly in %s %s!=>{^1} žiari {v:3l} {2g} oslnivým svetlom!
+%s shines brilliantly in %s %s!=>{^1} žiari {v:3l} {2g} skvostným svetlom!
+%s shines brightly in %s %s!=>{^1} žiari {v:3l} {2g} jasným svetlom!
+%s shines dimly in %s %s!=>{^1} žiari {v:3l} {2g} slabým svetlom!
+%s shines strangely in %s %s!=>{^1} žiari {v:3l} {2g} zvláštnym svetlom!
+Since %s weapon is welded to %s %s,=>Keďže zbraň {1g} je prirastená {k:3d},
+Since %s weapons are welded to %s %s,=>Keďže zbrane {1g} sú prirastené {k:3d},
+%s weld themselves to %s %s!=>{^1} prirást[1o] {k:3d} {2g}!
+%s welds itself to %s %s!=>{^1} prirást[1o] {k:3d} {2g}!
+Light begins shining in the distance.=>V diaľke sa rozžiarilo svetlo.
+Light begins shining nearby.=>Neďaleko sa rozžiarilo svetlo.
+%s %s dries out.=>{^2} {1g} úplne vyschol[2].
+%s %s dries.=>{^2} {1g} trochu preschol[2].
+%s %s gets damp.=>{^2} {1g} navlhol[2].
+%s %s gets damper.=>{^2} {1g} ešte viac navlhol[2].
+%s %s gets wet.=>{^2} {1g} namokol[2].
+%s %s gets wetter.=>{^2} {1g} ešte viac namokol[2].
+You are now more skilled in %s.=>Už máš väčšiu zručnosť: {1p}.
+You are now most skilled in %s.=>Už máš najvyššiu zručnosť: {1p}.
+Fighting Skills=>Bojové zručnosti
+Weapon Skills=>Zručnosti so zbraňami
+Spellcasting Skills=>Zručnosti v kúzlení
+Skills:=>Zručnosti:
+Advance skills without practice?=>Zvyšovať zručnosti bez cviku?
+Current skills:=>Terajšie zručnosti:
+Pick a skill to advance:=>Vyber zručnosť, ktorú chceš zvýšiť:
+You forget some of your training in %s.=>Zabudol[u] si časť výcviku: {1p}.
+You forget your training in %s.=>Zabudol[u] si výcvik: {1p}.
+%s in %s %s %s shining.=>{^1} {v:3l} {2g} prestal[1] žiariť.
+%s looks apprehensive about your wielding %s %s.=>{^1} s obavami sleduje, že máš v ruke {3a}.
+You are wielding %ld %s.  Ready %ld of them?=>V ruke máš {1n} {2a}.  Pripraviť {3} ks na streľbu?
+You are dual wielding %ld %s.  Ready %ld of them?=>V druhej ruke máš {1n} {2a}.  Pripraviť {3} ks na streľbu?
+Your alternate weapon is %ld %s.  Ready %ld of them?=>Ako náhradnú zbraň máš {1n} {2a}.  Pripraviť {3} ks na streľbu?
+Since your weapon is welded to your %s, you cannot rub that %s.=>Zbraň je prirastená {k:1d}, a tak {2a} trieť nemôžeš.
+Since your weapon is welded to your %s, you cannot rub those %s.=>Zbraň je prirastená {k:1d}, a tak {2a} trieť nemôžeš.
+Since your weapon is welded to your %s, you cannot lash that %s.=>Zbraň je prirastená {k:1d}, a tak {2i} šľahať nemôžeš.
+Since your weapon is welded to your %s, you cannot lash those %s.=>Zbraň je prirastená {k:1d}, a tak {2i} šľahať nemôžeš.
+Since your weapon is welded to your %s, you cannot swing that %s.=>Zbraň je prirastená {k:1d}, a tak sa {2i} zahnať nemôžeš.
+Since your weapon is welded to your %s, you cannot swing those %s.=>Zbraň je prirastená {k:1d}, a tak sa {2i} zahnať nemôžeš.
+Since your weapon is welded to your %s, you cannot cast that %s.=>Zbraň je prirastená {k:1d}, a tak {2a} nahodiť nemôžeš.
+Since your weapon is welded to your %s, you cannot cast those %s.=>Zbraň je prirastená {k:1d}, a tak {2a} nahodiť nemôžeš.
+Since your weapon is welded to your %s, you cannot use that %s.=>Zbraň je prirastená {k:1d}, a tak {2a} použiť nemôžeš.
+Since your weapon is welded to your %s, you cannot use those %s.=>Zbraň je prirastená {k:1d}, a tak {2a} použiť nemôžeš.
+%s being held second to another weapon!=>{^1} odmieta byť až druhou zbraňou!
+%s from your left %s!=>{^1} ti vykĺzol[1] z ľavej ruky!
+%s your grasp and drop from your left %s!=>{^1} sa ti vyšmykol[1] a vypadol[1] z ľavej ruky!
+%s your grasp and drops from your left %s!=>{^1} sa ti vyšmykol[1] a vypadol[1] z ľavej ruky!
+Your %s fuse, and become much sharper now.=>{^1} sa spojil[1] a teraz %{1:je|je|je|sú|sú} oveľa ostrejš[1í].
+Your %s fuse, and become much duller now.=>{^1} sa spojil[1] a teraz %{1:je|je|je|sú|sú} oveľa tupš[1í].
+%s faintly glow %s.=>Okolo {1g} slabo žiari %{=ns}2$s svetlo.
+%s faintly glows %s.=>Okolo {1g} slabo žiari %{=ns}2$s svetlo.
+%s unexpectedly.=>{^1} sa zrazu nečakane rozochvel[1].
+%s violently glow %s for a while and then evaporate.=>Prudké %{=ns}2$s svetlo chvíľu obklopovalo {1a}, potom sa všetko vyparilo.
+%s violently glows %s for a while and then evaporates.=>Prudké %{=ns}2$s svetlo chvíľu obklopovalo {1a}, potom sa všetko vyparilo.
+%s violently glow %s for a while.=>Prudké %{=ns}2$s svetlo chvíľu obklopuje {1a}.
+%s violently glows %s for a while.=>Prudké %{=ns}2$s svetlo chvíľu obklopuje {1a}.
+%s glow %s for a while.=>Okolo {1g} chvíľu žiari %{=ns}2$s svetlo.
+%s glows %s for a while.=>Okolo {1g} chvíľu žiari %{=ns}2$s svetlo.
+Splat!  %s is hit with a %s egg!=>Pľask!  {^1a} zasiahlo vajce {2g}!
+Splat!  %s is hit with an %s egg!=>Pľask!  {^1a} zasiahlo vajce {2g}!
+Splat!  %s is hit with an egg!=>Pľask!  {^1a} zasiahlo vajce!
+It is burned!=>Popálilo to niekoho!
+It is seared!=>Spálilo to niekoho!
+Its flesh is seared!=>Spálilo to niečie mäso!
+You are not interested in %s junk.=>Haraburdy {1g} ťa nezaujímajú.
+You accept %s gift in the spirit in which it was intended.=>Dar {1g} prijímaš v duchu, v akom bol myslený.
+%s as %s throws it!=>{^2d} sa {1} pri hode vyšmykol[1]!
+There's %s sticky all over your %s.=>Po celej tvári máš niečo lepkavé.
+%s %s onto the sink.=>{^1} dopadol[1] na drez.
+%s to %s %s!=>{^1} sa vrátil[1] {2d} do ruky!
+You hear %s land near %s.=>Počuješ, ako niečo dopadlo blízko {2g}.
+%s back toward %s, hitting %s %s!=>{^1} priletel[1] späť {k:2d} a zasiahol[1] {4a}!
+You hear %s hit %s with a thud!=>Počuješ, ako niečo s buchnutím zasiahlo {2a}!
+%s returns back to %s, landing at %s %s.=>{^1} sa vrátil[1] {k:2d} a dopadol[1] k nohám.
+%s returns back to %s, landing beneath %s %s.=>{^1} sa vrátil[1] {k:2d} a dopadol[1] pod nohy.
+A dry rattle comes from %s throat.=>Z hrdla {1g} sa ozval suchý chrapot.
+The iron bars are dissolved!=>Železná mreža sa rozpustila!
+You hear angry snakes!=>Počuješ nahnevané hady!
+You break the bars apart!=>Rozlomil[u] si mrežu!
+%s dissolves completely.=>{^1} sa úplne rozpustil[1].
+%s shrinks.=>{^1} sa zmenšil[1].
+%s becomes lighter.=>{^1} je teraz ľahš[1í].
+%s becomes slightly lighter.=>{^1} je teraz o čosi ľahš[1í].
+%s seems lighter.=>{^1} sa zdá ľahš[1í].
+%s seems slightly lighter.=>{^1} sa zdá o čosi ľahš[1í].
+%s fades away.=>{^1} sa rozplynul[1].
+%s shines brighter.=>{^1} svieti jasnejšie.
+%s shines less brightly.=>{^1} svieti slabšie.
+%s shines much brighter.=>{^1} svieti oveľa jasnejšie.
+%s shines much less brightly.=>{^1} svieti oveľa slabšie.
+It shines brighter.=>Svieti to jasnejšie.
+It shines less brightly.=>Svieti to slabšie.
+A potion spills out.=>Vypadol elixír.
+Some food spills out.=>Vypadlo nejaké jedlo.
+Some potions spill out.=>Vypadli nejaké elixíry.
+You see parts of the floor melting!=>Vidíš, ako sa časti podlahy roztápajú!
+You sense parts of the floor melting!=>Vnímaš, ako sa časti podlahy roztápajú!
+Your pack reaches out and grabs something!=>Tvoj batoh sa načiahol a niečo schmatol!
+You hear a faint sloshing sound.=>Počuješ slabé čľapkanie.

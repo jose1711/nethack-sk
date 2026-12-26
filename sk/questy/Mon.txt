@@ -1,0 +1,204 @@
+#1
+[Nájdi Kláštor Pána zeme a potom brloh majstra Kaena.  Poraz ho a vráť sa s Očami nadsvetia.]
+#2
+"Áno, %p.  Teraz si naozaj pripraven%{u:ý|á}.  Počúvaj ma
+a poviem ti, čo sa prihodilo:
+
+"Nedávno počas jednej z Veľkých meditácií vtrhol majster Kaen
+s légiou elementálov do kláštora Chan-Sune.  Mnoho opátov zabili,
+a medzi nimi aj toho, ktorý mal na sebe Oči nadsvetia.
+
+Opátov teraz ostalo tak málo, že elementálov ledva držia
+od tela.
+
+"Potrebujeme, aby si naš%{u:iel|la} Kláštor Pána zeme a odtiaľ
+sa vydal%{u:|a} do brlohu majstra Kaena.  Ak sa ti ho podarí poraziť
+a Oči nadsvetia vrátiť sem, dokážeme zahnať légie
+elementálov, ktoré vraždia našich žiakov.
+
+"%d nech ťa sprevádza, %p."
+#3
+[Musíš odčiniť svoje viny.  Vráť sa, keď z teba bude mať %d radosť.]
+#4
+"To je hrozné, %p.  Zi%{u:šiel|šla} si z pravej cesty!
+Vieš, že od nášho rádu %d vyžaduje tú najprísnejšiu
+oddanosť.  Naše spoločenstvo musí byť vzorom najväčšej zbožnosti.
+
+"Choď odtiaľto a odčiň svoje hriechy proti vôli %d{g}.  Vráť sa,
+až keď sa očistíš."
+#5
+[Na stretnutie s majstrom Kaenom nie si pripraven%{u:ý|á}.  Vráť sa, keď z teba bude %R.]
+#6
+"Žiaľ, %p, ešte nenadišiel čas.  %{u:Obyčajný|Obyčajná} %r by
+moci majstra Kaena nikdy neodolal%{u:|a}.  Choď znova do sveta a vráť sa,
+keď dosiahneš hodnosť, ktorá znie %R."
+#7
+"Podrob sa mojej vôli, %c, a ušetrím ťa."
+#8
+"Na mňa sú tvoje sily prislabé, %c."
+#9
+"Pre vlastné potešenie ťa dám premeniť na zombiu!"
+#10
+"Zúfaj, %r.  %d ti nepomôže."
+#11
+"Na tvojej duši budem hodovať celé dni, %c."
+#12
+"Tvoja smrť bude pomalá a bolestivá.  To ti sľubujem!"
+#13
+"Moje meno je %n a mňa neporazíš, ty blázon.  Teraz ťa zabijem."
+#14
+"Mojou ďalšou obeťou bude %l, na kom ti tak záleží."
+#15
+"Cítim, ako ťa sily opúšťajú, %r.  Teraz zomrieš."
+#16
+"Vidíš, čo mám?  %oC!  Nič mi nemôže stáť v ceste."
+#17
+"Môžeš zvíťaziť, ak sa spoľahneš na %d{a}."
+#18
+"Pamätaj, že %n vládne mocnou mágiou."
+#19
+"Zachovaj si čistotu, %{u:synu môj|dcéra moja}."
+#20
+"Maj sa na pozore, okolo Kláštora Pána zeme sú hordy zemných elementálov."
+#21
+"Pamätaj na to, čo si sa naučil%{u:|a}, a zvíťazíš!"
+#22
+"Získaj Oči nadsvetia a nasaď si ich, ak môžeš.  Pomôžu ti proti majstrovi Kaenovi."
+#23
+"V najväčšej núdzi vzývaj %d{a}.  Tvoja prosba bude vypočutá."
+#24
+"Nezabudni, že sila elementálov sa dá obrátiť proti nim!"
+#25
+"Nestrácaj vieru, %p.  Ak ju stratíš, %n ešte zosilnie."
+#26
+"Nasaď si Oči nadsvetia.  Pomôžu ti v tvojom úsilí."
+#27
+[Si pri kláštore Chan-Sune, no niečo nie je v poriadku.  Veľmajster potrebuje tvoju pomoc.]
+#28
+Ocitáš sa na dohľad od kláštora Chan-Sune.
+Niečo tu očividne nie je v poriadku.  Okolo kláštora
+sa motajú akési čudné postavy!
+
+Uvedomuješ si, že veľmajster potrebuje tvoju pomoc!
+#29
+[Okolo teba je síra, láva a elementáli.]
+#30
+Všade okolo teba je zápach síry a elementáli sa približujú
+zo všetkých strán!
+
+Pred tebou je medzi bublajúcimi jamami lávy malá čistina...
+#31
+Opäť vstupuješ na územie, kde vládne %n.
+#32
+[Cítiš, že je pri tebe %d a že Oči nadsvetia máš odniesť veľmajstrovi.]
+#33
+Keď dvíhaš Oči nadsvetia, cítiš, ako ti dušu napĺňa
+%d.  Teraz už vieš, prečo ich majster Kaen
+z kláštora Chan-Sune ukradol.  Kto by ich nosil a slúžil pri tom
+správnemu bohu, ten by jeho plány ľahko zmaril.
+
+Vnímaš posolstvo a vieš, že ho posiela %d.  Nemá slová, no
+máš dojem, že sa musíš čo najskôr vrátiť
+k veľmajstrovi.
+#34
+"Pozdravujem ťa, ctihodn%{u:ý|á} %r.  Rád ťa znova vidím."
+#35
+"Á, %p!  Za všetku tvoju pomoc sme ti hlboko vďační."
+#36
+"Pozdravujem ťa, %s.  Nájdeš si chvíľu a pomedituješ s nami?"
+#37
+"Túto skúšku máš za sebou, nech ti %d prinesie osvietenie."
+#38
+"%d nech je s tebou, %s."
+#39
+"Pozdravujem ťa, ctihodn%{u:ý|á} %r.  Rád ťa vidím."
+#40
+"Á, %p!  Ty nám v tejto ťažkej hodine určite pomôžeš."
+#41
+"Pozdravujem ťa, %s.  Tvoju pomoc veľmi potrebuje %l."
+#42
+"Žiaľ, zdá sa, že už aj %d nás opúšťa."
+#45
+"Zvíťazil%{u:|a} si, %p!  %d je určite s tebou.  Teraz
+musíš vziať Amulet a obetovať ho na oltári %d{g} v
+Astrálnej sfére.  Tuším, že v tomto živote ťa už nikdy
+neuvidím, no dúfam, že sa stretneme pri nohách %d{g}."
+#46
+[Majster Kaen zomiera a vyhráža sa, že sa vráti.]
+#47
+Majster Kaen chrčí:
+
+    "Porazil%{u:|a} si len toto smrteľné telo.  Vedz: môj duch
+    je silný.  Vrátim sa a vezmem si, čo je moje!"
+
+S týmito slovami majster Kaen vydýchol naposledy.
+#48
+[Veľmajster skúma, či si pripraven%{u:ý|á} na veľkú úlohu.]
+#49
+"Á, %p, %{u:synu môj|dcéra moja}.  Konečne si opäť medzi nami.
+Náš rád postihla ťažká rana, možno nám dokážeš pomôcť.
+Najprv však musím zistiť, či si na takú veľkú úlohu
+pripraven%{u:ý|á}."
+#50
+[Si kacír%{u:|ka} a úplne si zlyhal%{u:|a}.]
+#51
+"Si kacír%{u:|ka}, %p!  Ako sa len %r môže tak odchýliť od
+učenia %d{g}?  Zmizni z tohto chrámu.  Pre náš rád
+už nie si %s.  V modlitbách poprosíme o inú pomoc, nech ju pošle
+%d, lebo ty si nás úplne sklamal%{u:|a}."
+#52
+"Opäť stojíš predo mnou, %{u:synu môj|dcéra moja}.  Si už pripraven%{u:ý|á} pomôcť nám?"
+#53
+"Znova stojíš vo svätyni, %p.  Si už pripraven%{u:ý|á}?"
+#54
+[Si pri Kláštore Pána zeme.  Niekde ďalej číha majster Kaen.]
+#55
+Spomínaš si, ako ti veľmajster Kláštor Pána zeme
+opisoval.  Stopu majstra Kaena nájdeš
+niekde pred sebou.
+#56
+Znova si tu.  Miesto: %i.
+#57
+[Nie si opát.  Oči nadsvetia nikdy nezískaš.]
+#58
+"Á, tak veľmajster poslal po Oči nadsvetia
+ďalšieho opáta.
+
+"Nie, vidím, že opát nie si.  Možno sa dnes predsa len
+zabavím.  Priprav sa na smrť, %r!  Oči nadsvetia
+nikdy nezískaš."
+#59
+"Tak zase ty, %r.  Znova ma vyzývaš."
+#60
+"Zomri, %r.  %d ti tu pomôcť nemôže."
+#61
+"Zomrieš, %r, a čo mi patrí, bude znova moje: %o."
+#62
+Opäť si späť pred známym miestom: %H.
+#63
+[Oči nadsvetia si nechaj.  Pomôžu ti získať Amulet z Yendoru.]
+#64
+"Si späť, %p.  A vidím, že máš Oči nadsvetia.
+Gratulujem.
+
+"Meditoval som a dostal som pokyn od posla, za ktorým stojí
+%d.  Príkaz znie, aby si si Oči nadsvetia
+nechal%{u:|a}.  S nimi musíš získať Amulet
+z Yendoru.
+
+"Choď a %d nech vedie tvoje kroky."
+#65
+[Oči nadsvetia si nechaj a vráť sa do Podzemia skazy hľadať Amulet.]
+#66
+Veľmajster si chvíľu prezerá Oči nadsvetia
+a potom obracia pohľad späť na teba.
+
+"Oči nadsvetia musia ostať u teba.  Používaj ich,
+keď budeš ďalej hľadať Amulet.
+Podzemie skazy čaká na tvoj návrat cez čarovný portál,
+ktorý ťa sem priviedol."
+#67
+Opäť hľadíš na kláštor Chan-Sune.  Tušíš, že sem možno
+prichádzaš naposledy.
+#68
+"Vitaj späť, %p.  Ako pokračuje tvoja výprava za Amuletom?"

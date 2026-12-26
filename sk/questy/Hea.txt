@@ -1,0 +1,227 @@
+#1
+[Choď do Koiovho chrámu a získaj od Kyklopa späť Aeskulapovu palicu.]
+#2
+Prvý raz si na Hippokratovej tvári postreh%{u:ol|la} úsmev.
+
+    "Naozaj si sa už naučil%{u:|a} všetko, čím sme ťa mohli na túto úlohu
+    pripraviť.  Poviem ti, čo viem o príznakoch, a dúfam,
+    že prídeš na liek.
+
+    "Nedávno bohovia oklamali obávaného Kyklopa a ten uveril,
+    že pomocou Aeskulapovej palice nájde liek na
+    starobu.  Len si to predstav, večná mladosť!  No jeho dobré
+    zdravie je zaplatené zdravím všetkých naokolo.
+
+    "Vlastné zásoby zdravých ľudí už vyčerpal a teraz chce
+    rozšíriť svoj vplyv do nášho sveta.  Musíš mu vziať
+    Aeskulapovu palicu a zlomiť to kúzlo.
+
+    "Musíš ísť do močiarov ku Koiovmu chrámu a odtiaľ sledovať
+    stopu až na ostrov, kde má Kyklop brloh.  Buď opatrn%{u:ý|á}."
+#3
+[Vráť sa, keď sa budeš správať ako %a %c.]
+#4
+"Naučil%{u:|a} si sa veľa o liekoch, čo pomáhajú, no musíš tiež
+vedieť, ktorý liek patrí na ktorý neduh.  Preto k tvojmu výcviku patrí
+aj učenie %d{g}.
+
+"Vráť sa k nám, keď uzdravíš %{u:sám|sama} seba."
+#5
+[Máš primálo skúseností.  Vráť sa, keď z teba bude %R.]
+#6
+"Žiaľ, %p, na nástrahy takej úlohy máš ešte primálo
+skúseností.  Musíš sa vedieť oprieť o znalosti z botaniky,
+alchýmie a zverolekárstva, než ťa na túto výpravu budem môcť
+poslať s čistým svedomím.
+
+"Vráť sa, keď budeš nosiť žezlo s hadmi a volať sa %R."
+#7
+"Nechať ťa čarovať s Aeskulapovou palicou je ako dať čarodejníkom skalpely!"
+#8
+"Dostal som Hippokrata, a to mal okolo seba ošetrovateľov.  Predstav si, čo spravím s tebou!"
+#9
+"Moji felčiari budú mať čo robiť, kým z tvojho popola pripravia liek."
+#10
+"Kým sa tu rozprávame, Hádes zhromažďuje tvojich pacientov, aby ti robili spoločnosť."
+#11
+"Keď skončím s tebou, zničím aj Hippokrata."
+#12
+"Ak sa odtiaľto chceš niekedy dostať, budeš ma musieť zabiť."
+#13
+"Tvoju hlavu napichnem na žezlo s hadmi, nech ju každý vidí."
+#14
+"V tvojom vreci niet lieku, ktorý by ťa vyliečil zo mňa!"
+#15
+"Nebojuj priveľmi, tvoju dušu chcem silnú, nie oslabenú!"
+#16
+"Mal%{u:|a} si skončiť pri zverolekárstve."
+#17
+"Pamätaj, %p, pred operáciou si vždy umy ruky."
+#18
+"Kyklop nemá vlastnú skutočnú mágiu.  V tom je jeho slabina."
+#19
+"Ak zachovávaš vernosť, %d ti dovolí čerpať moc Aeskulapovej palice."
+#20
+"Vezmi si so sebou protijedy."
+#21
+"Pamätaj, Kyklop vie moc Aeskulapovej palice prekrútiť, aby namiesto liečenia škodila."
+#22
+"Poslal som po Cheiróna, no obávam sa, že príde prineskoro."
+#23
+"Možno keď sa vrátiš, začnú sa hady znova zvliekať z kože."
+#24
+"Mor sa šíri, aj kým sa tu rozprávame.  Ponáhľaj sa, %p!"
+#25
+"Kyklop už v tomto kraji narobil veľa zla.  Je čas vyhubiť ho ako choroby, ktoré spôsobil."
+#26
+"Kyklop má len jedno oko, nemalo by byť ťažké oslepiť ho.  Pamätaj na to."
+#27
+[Prichádzaš späť do chrámu v Epidaure a musíš nájsť Hippokrata.]
+#28
+Aké čary ťa priviedli späť do chrámu v Epidaure?  Zápach
+čerstvých pohrebných hraníc ti prezrádza, že s liečivými silami,
+ktoré tu kedysi pôsobili, nie je niečo v poriadku.
+
+O bylinkové záhrady sa nestará ani jeden koreninkár.  A kde sú
+prostí ľudia, čo sem kedysi chodili za liečbou?
+
+Vieš, že sa musíš rýchlo dostať do kolégia, do Hippokratovej
+ordinácie, a zistiť, čo sa tu počas tvojej neprítomnosti stalo.
+#29
+[Si pri Kyklopovom brlohu.  Vezmi mu Aeskulapovu palicu.]
+#30
+Pred tebou leží neslávne známy Kyklopov ostrov.  Ani
+Hippokratove slová ťa na toto nepripravili.
+
+Obrňuješ sa proti nárekom chorých, ktoré ti trhajú uši,
+a ponáhľaš sa za svojou úlohou.  Možno ich cestou späť
+Aeskulapovou palicou vyliečiš, no teraz nie.
+#31
+Opäť v diaľke %x Kyklopov ostrov.
+#32
+[Cítiš liečivú moc Aeskulapovej palice a mal%{u:|a} by si ju vrátiť Hippokratovi.]
+#33
+Keď dvíhaš Aeskulapovu palicu, cítiš, ako ti jej liečivá sila
+začína hriať dušu.  Preklínaš Dia, že ju vzal pravému majiteľovi,
+no aspoň dúfaš, že Hippokratovi bude opäť na
+úžitok.
+#34
+"Čítal%{u:|a} si to nové pojednanie o liečebnom využití pijavíc?"
+#35
+"Namaľuj si na štít červené žezlo s hadmi a príšery ťa nezasiahnu."
+#36
+"Ako sa cítiš?  Možno ti poriadne púšťanie žilou zlepší náladu."
+#37
+"Počul%{u:|a} si tú absurdnú novú teóriu, že choroby spôsobujú drobučké organizmy, a nie zlé šťavy?"
+#38
+"Vidím, že nesieš Aeskulapovu palicu, teraz môžeš ten mor vyliečiť!"
+#41
+"Prešiel som skúškou z krasopisu, tak mi znižujú hodnosť."
+#42
+"Počul som, že Cheiróna nedokázal vyliečiť ani Hippokrates."
+#43
+"Myslíme si, že Kyklop so svojimi alchymistami a Aeskulapovou palicou vypustil do Gehennomu novú chorobu.  Voláme ju 'nádcha'."
+#44
+["Získal%{u:|a} si Amulet.  Choď do Astrálnej sféry a vráť ho.  Čaká naň %d."]
+#45
+"Á, získal%{u:|a} si Amulet, %p.  Výborne!
+
+"Mal%{u:|a} by si vedieť, že teraz musíš prejsť Sférami živlov
+až do Astrálnej a tam vrátiť Amulet do rúk %d{g}.  Choď a
+naše modlitby nech sú ti vetrom v chrbte."
+#46
+[%n zomiera a preklína ťa.]
+#47
+Dobité telo Kyklopa kleslo na zem a s posledným výdychom
+z neho vyšla kliatba:
+
+    "Porazil%{u:|a} si ma, %p, no ja sa pomstím.
+    Ako, to ti nepoviem, no táto kliatba ťa bude
+    žrať ako rakovina."
+
+S týmito slovami Kyklop zahynul.
+#48
+[Hippokrates je po boji s Kyklopom slabý.  Chce ťa vyšetriť.]
+#49
+Hippokrates vyčerpane zdvihol hlavu, aby sa na teba pozrel.
+
+"Rád ťa znova vidím, %p.  V očiach ti vidím starosť,
+ale o mňa sa neboj.  Do Hádu sa ešte nechystám.  Veľkú časť
+liečivých síl sme vyčerpali, kým sme zadržiavali Kyklopa.
+Na pokračovanie v našom diele potrebujem tvoje čerstvé sily.
+
+"Poď bližšie, nech na teba položím ruky a zistím, či máš
+schopnosti, ktoré na splnenie tejto úlohy treba."
+#50
+[Ako %c si úplne zlyhal%{u:|a}.]
+#51
+"Sklamal%{u:|a} si nás, %p.  Si mastičkár!  Šarlatán!
+
+"Hádes sa poteší, keď sa dozvie, že svoje umenie zase
+skúšaš na nič netušiacich ľuďoch."
+#52
+"Znova si u mňa, %p.  Cítim, že s každou cestou späť
+sa do teba viac dostáva zápal pohrudnice a neduhy nášho kraja.  Dúfajme
+a modlime sa k %{d:bohu|bohyni} %d{d}, aby si bol%{u:|a} na svoju úlohu
+pripraven%{u:ý|á} skôr, než podľahneš zlým šťavám."
+#53
+"Cheirón padol, Hermes padol, čo ešte ti mám povedať,
+aby si pochopil%{u:|a}, aká dôležitá je tvoja úloha!  Dúfam,
+že tentoraz prichádzaš pripraven%{u:ý|á}."
+#54
+[Si pri Koiovom chráme, no niečo nie je v poriadku.]
+#55
+Stojíš pred vchodom do Koiovho chrámu.  Zvnútra budovy
+sa ozýva čudné škrabanie.
+
+Bažinatá pôda okolo teba akoby páchla chorobou.
+#56
+Opäť stojíš pri vchode do Koiovho chrámu.
+#57
+["Vezmem ti život a potom porazím Hippokrata."]
+#58
+"Poslať teba bola od nich chyba, %p.
+
+"Keď k svojej mladosti pridám tvoju, o to ľahšie porazím
+Hippokrata."
+#59
+"Na rozdiel od svojich pacientov sa ty zakaždým vrátiš, %p!"
+#60
+"Čo by to malo byť, %p?  Vredy, zápal pohrudnice, kŕče?"
+#61
+"Vezmem si od teba Aeskulapovu palicu späť, %r.  Z tohto
+miesta živ%{u:ý|á} neujdeš."
+#62
+Po poslednej skúsenosti si čakal%{u:|a}, že skončíš tu, no určite
+nie to, že veci budú o toľko horšie.  Tentoraz musíš uspieť.
+#63
+[Hippokrates sa dotkol Aeskulapovej palice, po ňom aj ošetrovatelia.  Máš si ju vziať so sebou.]
+#64
+Len čo Hippokrates uvidel Aeskulapovu palicu, zvolal svojich
+ošetrovateľov.
+
+Jemne vystrel ruku a Aeskulapovej palice sa dotkol.
+Každému z prítomných kázal urobiť to isté.  Keď všetci
+skončili, prehovoril k tebe.
+
+    "Teraz, keď máme nové sily, môžeme ten mor poraziť.  Musíš si
+    Aeskulapovu palicu vziať so sebou a priniesť silu svetom,
+    do ktorých ťa cesta ešte zavolá.  Kiež by si na Cheirónovi moh%{u:ol|la}
+    doraziť až na koniec svojej cesty, no potrebujem, aby mi pomohol
+    šíriť liek.  Choď a pokračuj v ceste."
+#65
+[Hippokrates ti káže nechať si Aeskulapovu palicu a hľadať Amulet v Podzemí skazy.]
+#66
+Hippokrates opatrne berie Aeskulapovu palicu do rúk a pozoruje ťa.
+
+"Odteraz je v tvojej opatere a nadišiel čas pokračovať v hľadaní
+Amuletu.  Podzemie skazy čaká na tvoj návrat cez
+čarovný portál, ktorý ťa sem priviedol."
+#67
+Znova v diaľke %x chrám v Epidaure.
+
+Vzduch je nasiaknutý pachom smrti a choroby.  Aj ten, čí titul neznie
+%R, pochopí, že Kyklop má víťazstvo na dosah.
+#68
+"Znova si medzi nami, %p.  Darilo sa nám tu aj bez teba,
+však?  Ako pokračuje tvoja výprava za Amuletom?"

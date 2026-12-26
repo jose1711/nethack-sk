@@ -1,0 +1,211 @@
+#1
+[Prisluhovač Huhetotla ukradol Guľu odhalenia.  Nájdi hrobku, poraz ho a vráť Guľu.]
+#2
+"Na kolégium doľahli ťažké časy, lebo prisluhovač Huhetotla
+ukradol Guľu odhalenia.  Bez nej správnej rade univerzity
+čoskoro neostane nič iné, než nám zrušiť výskumné granty.
+
+"Musíš nájsť vchod do Hrobky toltéckych kráľov.  V nej
+nájdeš prisluhovača Huhetotla.
+
+"Potom ho musíš poraziť a Guľu odhalenia
+mi vrátiť.
+
+"Len tak dokážeme zabrániť škrtom v rozpočte, ktoré by mohli
+naše kolégium zavrieť.
+
+"Nech ťa vedie múdrosť %d{g}."
+#3
+["%p, takto si %a %c nepočína.  Očisti sa!"]
+#4
+"%p!  Počul som, že pracuješ odfláknuto.  Tvoje
+posledné výsledky sa sotva dajú nazvať dôstojnými titulu %r!
+
+"Ako si moh%{u:ol|la} zabudnúť, čo znamená byť %a?  Odíď a vráť sa,
+až keď sa očistíš."
+#5
+[%p, na toto je %r priveľmi neskúsen%{u:ý|á}.]
+#6
+"%p, na takú náročnú výpravu máš ešte primálo skúseností.
+%{u:Obyčajný|Obyčajná} %r by také skúšky nemoh%{u:ol|la} zvládnuť
+a prežiť.  Choď do sveta a vráť sa sem, keď ťa tvoje dobrodružstvá
+naučia viac."
+#7
+"Snaž sa, ako vieš, %p.  Mňa neporazíš."
+#8
+"Strhnem ti mäso z kostí, kým budeš ešte dýchať!"
+#9
+"Najprv ty, %p, a potom zničím tvojho učiteľa, lorda Carnarvona."
+#10
+"Už ťa zmáha únava, %p?  Ja čerpám silu od svojho pána a neochabnem!"
+#11
+"Vyrvem ti dušu z tela a pohltím ju!"
+#12
+"Si príliš %a, a to ťa oslabuje.  Zahynieš na tomto mieste."
+#13
+"%d ťa opúšťa!  Teraz je po tebe!"
+#14
+"%{u:Obyčajný|Obyčajná} %r ma nemôže poraziť!"
+#15
+"Ak si to najlepšie, čo môže lord Carnarvon poslať, nemám sa čoho báť."
+#16
+"Zomri, %c!  Tvoju mŕtvolu vystavím ako trofej."
+#17
+"Maj sa na pozore, prisluhovač Huhetotla je mocný a prefíkaný."
+#18
+"Kým nájdeš vchod do Hrobky toltéckych kráľov, čaká ťa mnoho pascí."
+#19
+"Na prisluhovača Huhetotla možno platia útoky čarovným chladom."
+#20
+"Keď stretneš prisluhovača Huhetotla, vzývaj %d{a}."
+#21
+"Prisluhovača Huhetotla musíš zničiť.  Inak ťa bude prenasledovať."
+#22
+"Guľa odhalenia je mocný talizman.  S ňou prisluhovača Huhetotla zničíš."
+#23
+"Choď s požehnaním %d{g}."
+#24
+"Moji ľudia budú vyzerať tvoj návrat."
+#25
+"Pamätaj, že %a %c nesmie zísť z pravej cesty."
+#26
+"Keď budeš nablízku, možno prítomnosť Gule odhalenia vycítiš."
+#27
+[Prichádzaš k Archeologickému kolégiu, no niečo nie je v poriadku.]
+#28
+Zrazu sa ocitáš v známom prostredí.  Budovy v diaľke vyzerajú
+ako tvoja stará alma mater, ale niečo tu nesedí.  Akoby tu
+nedávno boli nepokoje alebo akoby Archeologické kolégium
+niekto obliehal.
+
+Všetky okná sú zadebnené a okolo vchodu sa povaľujú
+rozhádzané veci.
+
+V diaľke sa pohybujú akési čudné, hrozivé postavy.
+#29
+Si späť v brlohu, kde vládne %n.
+#30
+[Ten zvláštny pocit musí byť prítomnosť Gule odhalenia.]
+#31
+Zaplavil ťa zvláštny pocit a v mysli sa ti vynorilo všeličo,
+čo odznelo na mnohých prednáškach lorda Carnarvona.
+
+Uvedomuješ si, že je to prítomnosť Gule odhalenia.
+#32
+V éteri sa vznáša známa prítomnosť Gule odhalenia.
+#33
+[Telom ti prúdi moc Gule odhalenia!  Musíš ju vrátiť lordovi Carnarvonovi.]
+#34
+Telom ti prúdi moc Gule odhalenia!  Máš pocit, že by si
+sa teraz moh%{u:ol|la} pustiť aj do samotného Čarodejníka z Yendoru
+a zvíťaziť, ale vieš, že Guľu musíš vrátiť lordovi Carnarvonovi.
+#35
+"Videl%{u:|a} si včera večer Lasha LaRua v Piesni starého Wyomingu?"
+#36
+"Hej, nemáš na predaj nejaké elixíry halucinácií?"
+#37
+"Profesúru máš teraz asi zaručenú."
+#38
+"Tak čo bolo horšie, prisluhovač Huhetotla alebo prijímačky?"
+#39
+"Guľa odhalenia je pôsobivá, ale na kosti, čo som vykopal ja, nemá!"
+#42
+"Videl%{u:|a} si ten artefakt, čo lord Carnarvon doviezol z posledných vykopávok?"
+#43
+"Tak z akého druhu sme sa *podľa teba* vyvinuli?"
+#44
+"Takže ty si ten zázračný objav lorda Carnarvona!  Neviem, čo na tebe vidí."
+#45
+[Vezmi Amulet do Astrálnej sféry a obetuj ho na oltári %d{g}.]
+#46
+"Gratulujem, %p.  Hovoril som si, či vôbec niekto dokáže zvíťaziť
+nad Čarodejníkom a prisluhovačmi Molocha.  Teraz ťa čaká jedno
+posledné dobrodružstvo.
+
+"Vezmi Amulet a nájdi cestu do Astrálnej sféry.
+Tam musíš nájsť oltár %d{g} a Amulet na ňom obetovať,
+aby sa naplnil tvoj osud.
+
+"Pamätaj, tvoja cesta má odteraz viesť stále nahor."
+#47
+Telo prisluhovača Huhetotla sa rozplynulo v oblaku jedovatých výparov.
+#48
+["Vraciaš sa k neľahkej úlohe, %p."]
+#49
+"Konečne si späť, %p.  Vždy si patril%{u:|a} k mojim
+najsľubnejším študentom.  Dovoľ, aby som sa presvedčil, či si pripraven%{u:ý|á}
+na najťažšiu úlohu svojej kariéry."
+#50
+["%p, sklamal%{u:|a} si nás.  Zmizni!"]
+#51
+"%p, sklamal%{u:|a} si nás.  Celý môj starostlivý výcvik bol
+nanič.  Zmizni!  Tvoje miesto na tomto kolégiu sa ruší!
+
+"Robíš hanbu celému odboru!"
+#52
+"Opäť stojíš predo mnou, %p.
+Pozrime sa, či máš medzičasom viac skúseností."
+#53
+"Znova sa vraciaš z terénu, %p.
+Si už konečne pripraven%{u:ý|á} na úlohu, ktorú treba splniť?"
+#54
+[Táto zlovestná stavba určite skrýva vchod do Hrobky toltéckych kráľov.]
+#55
+Otvára sa pred tebou planina.  Za ňou sa týči zlovestná stavba.
+
+Máš pocit, že čoskoro nájdeš vchod do
+Hrobky toltéckych kráľov.
+#56
+Opäť si blízko vchodu do Hrobky toltéckych kráľov.
+#57
+["Poď, %p, zničím ťa!"]
+#58
+"Tak ty si myslíš, %p, že získaš späť Guľu odhalenia,
+hoci tvoj učiteľ, lord Carnarvon, už zlyhal.
+
+"Len poď, ukáž sa!  Zničím ťa a budem ti obhrýzať kosti."
+#59
+["Zase to so mnou skúšaš, %p?  Guľu odhalenia nikdy nedostaneš."]
+#60
+"Zase to so mnou skúšaš, %p?  Nuž, zase neuspeješ.
+
+"Guľu odhalenia nikdy nedostaneš.
+
+"Tvoju dušu odnesiem na Úroveň počiatkov, nech sa môj pán poteší."
+#61
+"Ešte stále sa nevzdávaš, %p!  Dobre.  Teraz zomrieš!"
+#62
+"Vezmem si od teba Guľu odhalenia, %p, a potom si
+pochutím na tvojich vnútornostiach!"
+#63
+Opäť si späť.  Miesto: %H.
+#64
+[Lord Carnarvon ti prikazuje, aby si odteraz Guľu odhalenia strážil%{u:|a} ty.]
+#65
+Lord Carnarvon sa Gule odhalenia na okamih dotkol, zahľadel sa do nej,
+usmial sa na teba a povedal:
+
+"Výborne, %p.  Porazil%{u:|a} si prisluhovača Huhetotla a
+získal%{u:|a} späť Guľu odhalenia.  Bojím sa však, že tu
+nikdy nebude v bezpečí.
+
+Vezmi si ju, prosím, so sebou.  Ty ju teraz, %p,
+ustrážiš oveľa lepšie než ja.
+
+Nech ťa sprevádza a chráni požehnanie %d{g}."
+#66
+["Hľadaj ďalej Amulet za čarovným portálom, v Podzemí skazy."]
+#67
+"Opatrne, %p!  Rozbiť by sa, nedajbože, mohla aj taká vec, ako je
+%o, a bola by to tragická strata.
+Odteraz je v tvojej opatere a nadišiel čas pokračovať v hľadaní
+Amuletu.  Podzemie skazy čaká na tvoj návrat
+cez čarovný portál, ktorý ťa sem priviedol."
+#68
+Si späť.  Miesto: %H.
+Máš zvláštny pocit, že si tu možno naposledy.
+#69
+["Ako pokračuje tvoja výprava za Amuletom z Yendoru, po ktorom túži %d?"]
+#70
+"Vitaj späť, %p.  Ako pokračuje tvoja výprava za Amuletom
+z Yendoru, po ktorom túži %d?"

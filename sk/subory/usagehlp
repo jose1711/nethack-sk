@@ -1,0 +1,136 @@
+Toto je stručný opis argumentov príkazového riadka NetHacku.
+Vychádza zo systému UNIX (vrátane jeho potomkov, ako sú linux a macOS)
+a na iných platformách nemusí byť presný.
+
+Ak pri spustení existuje uložená hra pre zvolené meno postavy, obnoví sa.
+Inak sa začne nová hra s týmto menom.
+
+nethack
+  bez argumentov; meno postavy sa vezme z riadka OPTIONS=name:meno-postavy
+  v konfiguračnom súbore, a ak tam nie je, použije sa meno používateľa.
+
+nethack -u meno-postavy [-X alebo -D]
+  '-u meno-postavy' určuje meno postavy pre túto hru;
+       -u musí byť malým písmenom; medzera medzi ním a menom postavy
+       sa dá vynechať;
+  '-X' prieskumný režim bez bodovania (explore mode, discovery mode);
+       -X musí byť veľkým písmenom; postava začína s prútikom želaní
+       a ak zomrie, môže sa hráč rozhodnúť, že bude pokračovať;
+  '-D' ladiaci režim (debug mode, wizard mode); -D musí byť veľkým písmenom;
+       ak ho hráč nemá dovolený, nethack prejde na -X; ak áno, zmení sa
+       meno postavy na "wizard".
+
+  Meno postavy môže mať príponu, ktorá určuje povolanie, rasu, pohlavie
+  a presvedčenie alebo len niektoré z nich, napríklad -u Conan-Bar-Hum-Mal-Neu
+  alebo -u Tim-Wiz.  Každá časť musí mať aspoň tri písmená, môže ich mať aj
+  viac; na ich veľkosti nezáleží.  Zadávajú sa po anglicky.  Pozri aj -p a -r:
+
+nethack -p Ppp -r Rrr [-@]
+  '-p Ppp' určuje povolanie (profession; -r je už použité na rasu);
+       'Ppp' sú tri alebo viac písmen anglického názvu povolania, napríklad
+       Val ako Valkyrie; na rozdiel od samotného -p na veľkosti písmen v Ppp
+       nezáleží
+  '-r Rrr' určuje rasu: Hum[an], Elf, Orc, Dwa[rf], Gno[me];
+  '-@' spustí hru bez otázok; povolanie, rasa, pohlavie a presvedčenie,
+       ktoré nie sú určené v príkazovom riadku ani v konfiguračnom súbore,
+       sa vyberú náhodne; pred zavináč môže byť potrebné dať opačnú lomku.
+
+  Stále funguje aj starý zápis povolania:  -A alebo -Arc[heologist],
+  -B alebo -Bar[barian], -C alebo -Cav[eman] či -Cavew[oman],
+  -H alebo -Hea[ler], -K alebo -Kni[ght], -M alebo -Mon[k],
+  -P alebo -Pri[est] či -Prieste[ss], -Ran[ger], -R alebo -Rog[ue],
+  -S alebo -Sam[urai], -T alebo -Tou[rist], -V alebo -Val[kyrie],
+  -W alebo -Wiz[ard].  Jednopísmenový tvar musí byť veľkým písmenom, pri
+  tvare z troch a viac písmen na veľkosti nezáleží.  Pre povolanie Ranger
+  (hraničiar) jednopísmenový tvar nie je.
+
+nethack -DEC[graphics]
+nethack -IBM[graphics]
+  zvolí sadu symbolov DEC alebo IBM, ktorá kreslí textovú mapu čiarami;
+  podľa rozhrania sa môže ignorovať a podľa schopností obrazovky môže byť
+  neúčinná alebo zobraziť nezmysly; -DECgraphics a -IBMgraphics sa navzájom
+  vylučujú; na veľkosti písmen nezáleží, ale treba aspoň tri.
+
+nethack -wIii
+nethack --windowtype:Iii
+  kde 'Iii' je názov rozhrania:  tty, curses, X11 alebo Qt; má zmysel, len
+  ak bol program zostavený s viacerými rozhraniami (prezradí to príkaz
+  '#version' v hre); má prednosť pred OPTIONS=windowtype:Iii v konfiguračnom
+  súbore aj pred predvolenou hodnotou zo zostavenia; '-w' a '--windowtype'
+  musia byť malými písmenami, na veľkosti písmen v názve rozhrania nezáleží;
+  fungujú aj zápisy '--windowtype Iii' a '-w Iii'.
+
+  Vo Windows podporuje nethack.exe rozhranie tty, curses alebo obe, podľa
+  nastavenia pri zostavení programu; nethackW.exe podporuje mswin (nazývané
+  aj Win GUI) a prípadne curses.
+  V systéme MS-DOS podporuje program tty, curses alebo obe.
+
+nethack -n
+  nezobraziť súbor 'news', ak v adresári NetHacku je.
+
+nethack --nethackrc:RC-súbor
+  použiť RC-súbor namiesto predvoleného konfiguračného súboru (zvyčajne
+  '~/.nethackrc'); ak súbor nie je v adresári NetHacku, treba zadať celú
+  cestu k nemu;
+nethack --no-nethackrc
+  nepoužiť žiadny konfiguračný súbor; to isté ako --nethackrc:/dev/null,
+  ktoré sa správa ako prázdny súbor.
+
+nethack -dAdr
+nethack --directory:Adr
+  použiť namiesto hodnoty NETHACKDIR zo zostavenia adresár Adr; ak sa
+  použije, má byť pred ostatnými argumentmi.
+
+Uvedené voľby sa dajú kombinovať v jednom príkazovom riadku; samostatne sú
+tu len kvôli prehľadnosti.
+
+*******
+
+Ďalšie voľby niečo vykonajú a program skončí, hra sa nespustí:
+
+nethack -s
+nethack --scores
+  zobraziť skóre predvolenej postavy; dajú sa pridať ďalšie argumenty:
+nethack -s -v
+  zobraziť skóre všetkých verzií v súbore s najlepšími výsledkami (record),
+  ak sú v ňom aj výsledky starších verzií; bez tejto voľby sa ukážu len
+  výsledky súčasnej verzie NetHacku; '-v' má nasledovať hneď za -s alebo
+  --scores, pred menami aj pred -p alebo -r;
+nethack -s meno-postavy [meno-postavy2 [meno-postavy3 [...]]]
+  zobraziť skóre jedného alebo viacerých mien postáv (nemusí fungovať, ak
+  je v súbore sysconf nastavené PERS_IS_UID=1); pred menami môže byť '-u',
+  ale nie je to potrebné; zvláštne meno "all" zobrazí všetky výsledky,
+  ktoré spĺňajú ostatné podmienky;
+nethack -s -p Ppp -r Rrr
+  zobraziť skóre určitých povolaní alebo rás; dajú sa zadať aj viackrát;
+  pri použití '-p' aj '-r' sa zobrazia výsledky, ktoré spĺňajú aspoň jednu
+  z podmienok, nie nutne obe;
+nethack -dAdr -s
+nethack --directory:Adr -s
+  ako vyššie; ak sa zadáva iný adresár, má byť prvý.
+
+nethack --version alebo --version:copy, --version:dump, --version:show
+  '--version' zobraziť číslo verzie a dátum a čas zostavenia programu
+  a skončiť;
+  '--version:copy' zobraziť číslo verzie a skopírovať ho aj do systémovej
+  schránky (malo by fungovať na macOS a Windows, na iných systémoch
+  nemusí), aby sa dalo vložiť do e-mailu alebo webového formulára,
+  a skončiť;
+  '--version:dump' zobraziť niekoľko vnútorných hodnôt a skončiť;
+  '--version:show' to isté ako '--version'.
+
+nethack --showpaths
+  vypísať očakávané umiestnenie rôznych súborov a adresárov a skončiť;
+  vypíše aj názov a umiestnenie konfiguračného súboru, ktoré sa na
+  jednotlivých platformách líši.
+
+nethack --usage
+nethack --help
+  zobraziť tento text; fungujú aj 'nethack -?' a 'nethack ?', ale otáznik
+  môže byť potrebné dať do úvodzoviek, aby ho nespracoval príkazový riadok.
+
+*******
+
+Tento text nájdeš počas hry v ponuke príkazu '?' alebo si ho môžeš zobraziť
+v príkazovom riadku príkazom 'nethack --usage | more'.
+

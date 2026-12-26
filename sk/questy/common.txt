@@ -1,0 +1,108 @@
+#2
+"Kajaj sa a budeš spasen%{u:ý|á}!"
+#3
+"Za svoju bezočivosť zaplatíš!"
+#4
+"Už čoskoro, dieťa moje, sa stretneš so svojím stvoriteľom."
+#5
+"Posiela ma %D, aby si zaplatil%{u:|a} za svoje hriechy!"
+#6
+"Hnev %D{g} ťa práve dostihol!"
+#7
+"Tvoj život teraz patrí %D{d}!"
+#8
+"Praješ si prijať posledné pomazanie?"
+#9
+"Si iba bezbožná prázdnota."
+#10
+"Nie si hod%{u:ný|ná} hľadať Amulet."
+#11
+"Nikto nečaká španielsku inkvizíciu!"
+#12
+"Rozsudok nad tebou padol, %p."
+#13
+"Hodina zúčtovania sa blíži, %p."
+#14
+"Za svoje zločiny sa budeš zodpovedať pred tvárou %D{g}!"
+#15
+"%D je mi svedkom, že ťa zrazím k zemi."
+#16
+[Si vyhosten%{u:ý|á} (%H) za zradu, ktorej obeťou je %d.]
+#17
+"Zradil%{u:|a} si všetkých, čo verne slúžia %d{d}, ako kedysi aj ty.
+Moja vernosť je pevná a nemôžem odpustiť ani prijať
+to, čo si vykonal%{u:|a}.
+
+Odíď odtiaľto.  Už nikdy sem nevkročíš.
+To, čo hľadáš, je odteraz navždy stratené, lebo bez Zvona otvárania
+sa nikdy nedostaneš tam, kde sídli ten, čo má Amulet.
+
+Choď!  Si odtiaľto vyhosten%{u:ý|á}.
+#18
+"Najprv som ťa mal za sochu, keď som uvidel tú kamennú hlavu."
+#19
+"Chodíš sem často?"
+#20
+"Vzrušuje ťa bolesť?  Alebo by si dal%{u:|a} prednosť biču?"
+#21
+"Myslíš, že to bude štekliť, keď ti vytrhnem pľúca?"
+#22
+"Žer sliz a zdochni!"
+#23
+"Len choď, zavolaj si mamu!  Ja počkám."
+#24
+"Choď sa hrať na skákanie cez kozu so stádom jednorožcov!"
+#25
+"Máš vypité, alebo si vždy taký nemotorný kus?"
+#26
+"Tentoraz ťa pustím len s výpraskom na zadok, ale nech sa to neopakuje."
+#27
+"Už som stretol aj bystrejšie (a krajšie) kyselinové chuchvalce."
+#28
+"Pozri!  Rozviazala sa ti šnúrka!"
+#29
+"Zmiluj sa!  Chceš, aby som umrel od smiechu?"
+#30
+"Uteč!  Prežiješ a budeš môcť utekať aj inokedy!"
+#31
+"Dúfam, že bojuješ lepšie, než sa obliekaš!"
+#32
+"Z vás dvoch, z teba a tvojej sesternice Medúzy, je krajšia ona."
+#33
+"Zdá sa mi, že ťa tamtá mŕtvola akosi neprirodzene vzrušila, há, lotor?"
+#34
+"Strč si gumenú hadicu do nosa!"
+#35
+"Veru, ani tvoja mŕtvola by nemohla smrdieť horšie!"
+#36
+"Počkaj!  Premením sa na mriežkového chrobáčika, nech máš aspoň nejakú šancu!"
+#37
+"Načo hľadať Amulet?  Aj tak by si ho len stratil%{u:|a}, ty kretén."
+#38
+"S takými smiešnymi schopnosťami by si sa mal%{u:|a} dať na komédiu!"
+#39
+"Máš taký prázdny pohľad, že si ťa človek pomýli so vznášajúcim sa okom!"
+#40
+"Tvojou hlavou by pohrdol aj požierač mysle!"
+#41
+"Teba by mohol milovať len tvoj odraz v zrkadle!"
+#42
+"Neuvažoval%{u:|a} si o tom, že ten svoj pach niečím prekryješ?"
+#43
+"Stoj!  Tvoja tvár je nanajvýš vyberané mučenie!"
+#44
+"Prdol by som ti do tváre, ale ešte by si potom voňal%{u:|a} lepšie!"
+#45
+[%d si ťa volí, aby si pre svoje božstvo získal%{u:|a} Amulet z Yendoru.]
+#49
+"Strieborný zvon, ktorý si stráži %n, bude nevyhnutný
+na nájdenie Amuletu z Yendoru."
+#50
+Zachytávaš slabé telepatické posolstvo.  Volá ťa %l:
+Naliehavo potrebujeme tvoju pomoc!  Miesto: %H.
+Hľadaj ...ický transportér.
+Tej poslednej správe sa nedalo celkom rozumieť.
+#51
+Znova cítiš, že %l prosí o pomoc.
+#52
+Znova cítiš, že %l žiada, aby si sa dostavil%{u:|a}.

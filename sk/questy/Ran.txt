@@ -1,0 +1,222 @@
+#1
+[Scorpius ukradol Dianin luk.  Vkradni sa do Wumpusovej jaskyne a prines nám ho späť.]
+#2
+"Naozaj si pripraven%{u:ý|á}, %p.  Poviem ti, čo sa prihodilo
+a prečo tak zúfalo potrebujeme tvoju pomoc:
+
+"Nedávno vtrhli do tohto kraja horské kentaury z východu a zotročili
+tunajšie stepné kentaury.  Ich vodca je dnes už len bábka
+a slúži Scorpiovi.
+
+"Počas našej poslednej bohoslužby na nás zaútočili hordy
+nepriateľských kentaurov, ako vieš aj ty.  Hneď v prvom nápore sa skupine,
+ktorú viedol sám Scorpius, podarilo preniknúť do hája a ukradnúť
+Dianin luk.
+
+"Odvtedy sme v obkľúčení.  Nevieme, ako dlho ešte svoje
+čarovné zábrany udržíme.
+
+"Ak máme prežiť, musíš sa ty, %p, vkradnúť do Wumpusovej
+jaskyne.  Nájdeš tam cestu dolu, do Scorpiovej
+podzemnej jaskyne.  Vždy po Dianinom luku túžil
+a určite si ho nechá.
+
+"Získaj nám Dianin luk späť, %p!  Až potom bude %d v bezpečí."
+#3
+[Nie si dosť %a.  Vráť sa, keď sa očistíš.]
+#4
+"Zi%{u:šiel|šla} si z cesty, %p!  Vieš, že od nás %d vyžaduje
+čistú oddanosť.  Kto je naozaj %a, takto nekoná!
+
+"Musíš od nás odísť.  Vráť sa, keď sa očistíš."
+#5
+[Máš primálo skúseností.  Vráť sa, keď z teba bude %R.]
+#6
+"%p, na to, čo od teba potrebujeme, máš ešte primálo
+skúseností.  %{u:Dokázal|Dokázala} by to možno až %R.
+
+"Vráť sa k nám, keď sa naučíš viac, %{u:synu môj|dcéra moja}."
+#7
+"%d nič neznamená, %c.  Teraz mi patríš!"
+#8
+"Utekaj, ty úbohý tvor!  Scorpia nikdy neporazíš!"
+#9
+"Moji sluhovia ťa roztrhajú na kusy!"
+#10
+"Tvoju hlavu si vystavím ako trofej.  Čo povieš na tamtú stenu?"
+#11
+"Orionov háj zničím a všetkých lovcov pobijem!"
+#12
+"%d ťa opúšťa, %c.  Je po tebe."
+#13
+"%rC?  Orion na mňa posiela niekoho takého?  Ha!"
+#14
+"Orion zlyhal, %c.  Dianin luk odtiaľto nikdy neodíde."
+#15
+"Naozaj si myslíš, že ma porazíš, %c?  Mýliš sa!"
+#16
+"Slabneš, %c.  Teraz ťa zabijem."
+#17
+"Povráva sa, že lesné a horské kentaury urovnali svoj dávny spor a teraz sa spojili proti nám."
+#18
+"Scorpius je silný a veľmi bystrý."
+#19
+"Keď Dianin luk nájdeš, použi ho.  Pomôže ti prežiť cestu k nám."
+#20
+"Pamätaj, tvojím sprievodcom nech je %d."
+#21
+"Keď sa postavíš Scorpiovi, vzývaj %d{a}.  Už len tým ho rozzúriš a získaš výhodu."
+#22
+"Scorpius a jemu podobní nás odjakživa nenávidia."
+#23
+"Háj už dlho neudržíme, %p.  Ponáhľaj sa!"
+#24
+"Do Wumpusovej jaskyne sa musíš zakrádať veľmi potichu."
+#25
+"Pamätaj, že Scorpius je chvastúň.  Never tomu, čo hovorí."
+#26
+"Môžeš zvíťaziť, %p, ak sa spoľahneš na %d{a}."
+#27
+[Pradávny lesný háj obkľúčili kentaury.]
+#28
+Prichádzaš do známeho prostredia.  V diaľke %x pradávny
+lesný háj, miesto zasvätené uctievaniu %d{g}.
+
+Niečo však nie je v poriadku.  Okolo hája sú kentaury!
+A už si ťa všimli!
+#29
+[Zostupuješ do podzemného komplexu.  V diaľke klopocú kopytá.]
+#30
+Zostupuješ na čudné miesto, kde nahrubo vytesané jaskynné steny
+prechádzajú do hladkých, dokončených, akoby niekto práve
+dokončoval stavbu podzemného komplexu.
+
+Z diaľky počuješ zvuk, akoby po skale klopkalo množstvo
+kopýt.
+#31
+Opäť vstupuješ do Scorpiovho pokriveného hradu.
+#32
+[Dvíhaš Dianin luk a cítiš moc.  Je čas vrátiť ho Orionovi.]
+#33
+Keď dvíhaš Dianin luk, akoby zažiaril a celým telom sa ti
+rozlialo teplo.  Uvedomuješ si, že práve jeho moc tak dlho
+chránila tvojich druhov pred nepriateľmi.
+
+Musíš ho teraz bez meškania vrátiť Orionovi – od toho, ako
+sa poponáhľaš, závisia ich životy.
+#34
+"%p!  Nevidel som ťa už mnoho mesiacov.  Ako sa ti darí?"
+#35
+"Do hája sa vrátil spev vtákov, to iste znamená, že Scorpius je porazený."
+#36
+"Zdá sa, že Orionovi sa vrátila časť síl."
+#37
+"Tak nám povedz, ako si sa dostal%{u:|a} do Wumpusovej jaskyne, keby tam povstalo nejaké nové zlo."
+#38
+"Naozaj je to Dianin luk, čo to nesieš?"
+#40
+"Scorpius ďalej ohrozuje náš háj.  Ale držíme sa."
+#41
+"Orion slabne.  Mágia, ktorou bránime háj, nás vyčerpáva."
+#42
+"Pamätaj, že do Wumpusovej jaskyne sa ťažko vchádza.  Nenechaj sa rozptýliť netopiermi."
+#43
+"Musíme získať späť Dianin luk.  Bez neho nás premôžu."
+#44
+[Máš Amulet!  Vezmi ho do Astrálnej sféry a obetuj ho.  Čaká naň %d.]
+#45
+"Máš ho!  Získal%{u:|a} si späť Amulet z Yendoru!
+Teraz ma počúvaj, %p, poviem ti, čo treba urobiť:
+
+"V Amulete je mágia, ktorá ťa dokáže preniesť do Astrálnej
+sféry, kde leží hlavný kruh %d{g}.
+
+"Aby táto mágia začala pôsobiť, musíš vystúpiť tak vysoko, ako sa len dá.
+Keď prídeš k chrámu, obetuj tam Amulet na počesť %d{g}.
+
+"Tak sa naplní tvoj osud."
+#47
+Scorpius sa zrútil na zem, preklial teba aj Oriona a povedal:
+
+    "Porazil%{u:|a} si ma, %r!  No s posledným výdychom ťa ešte
+    raz preklínam!  Zomrieš skôr, než opustíš môj hrad!"
+#48
+[Si späť, %p.  Potrebujeme tvoju pomoc.  Si pripraven%{u:ý|á}?]
+#49
+"%p!  Si späť!  Vďaka ti, %d.
+
+"Veľmi ťa potrebujeme.  Najprv však musím zistiť, či máš
+schopnosti, aké si taká zodpovednosť vyžaduje."
+#50
+[Nie si dosť %a.  Zriekame sa ťa.]
+#51
+"%p!  Všetkých si nás odsúdil%{u:|a} na zánik.  Priam z teba sála vplyv
+zákona a oslabuje moc, ktorú sme v tomto háji vzbudili!
+
+"Zmizni!  Nepatríš už medzi nás!  Odteraz si vyhnan%{u:ý|á}!"
+#52
+"Opäť stojíš medzi nami, %p.  Si už pripraven%{u:ý|á}?"
+#53
+"Á, zase si tu, %p.  Dovoľ, nech zistím, či si pripraven%{u:ý|á}..."
+#54
+[Toto je Wumpusova jaskyňa.  Nablízku sú netopiere.  Pozor na wumpusa!]
+#55
+Toto musí byť Wumpusova jaskyňa.
+
+Si v jaskyni s mnohými miestnosťami, ktoré navzájom spájajú
+chodby.  Tvojou úlohou je nájsť a zastreliť zlého wumpusa, ktorý
+býva inde v jaskyni, a pritom nespadnúť do bezodnej priepasti
+ani nevystrieľať obmedzenú zásobu šípov.  Veľa šťastia.
+
+Si v miestnosti 9.  Chodby vedú do miestností
+5, 8 a 10.
+*šuch* *šuch* (nablízku budú netopiere)
+*čuch* (cítim, že zlý wumpus je nablízku!)
+#56
+[Si vo Wumpusovej jaskyni.  Sú tu priepasti.  Nablízku sú netopiere.]
+#57
+Opäť zostupuješ do Wumpusovej jaskyne.
+
+*fííí* (cítim prievan z nejakých priepastí)
+*šuch* *šuch* (nablízku budú netopiere)
+#58
+[Prichádzaš po Dianin luk, no ten si nechám a ty zomrieš.]
+#59
+"Tak, %c.  Orion ťa poslal po Dianin luk.
+
+"Nuž, tú čačku si nechám.  Páči sa mi.  A ty, %c, zomrieš."
+#60
+"Zase späť?  Nuž, %{u:obyčajný|obyčajná} %r mi nebezpečenstvom nie je!  Zomri, %c!"
+#61
+"Nepoučil%{u:|a} si sa, %c.  Mňa nezabiješ!  Teraz zomrieš."
+#62
+"Vezmem si od teba Dianin luk, %r.  Potom ťa
+zabijem."
+#64
+[Podarilo sa ti to.  Vezmi si Dianin luk so sebou a choď hľadať Amulet.]
+#65
+"%p!  Podarilo sa ti to!  Bál som sa, že to nie je možné!
+
+"Vraciaš sa s Dianiným lukom!
+
+"Teraz sa obávam, že kentaury sa opäť zoskupia a vymyslia ďalší nájazd.
+Chvíľu im to potrvá, no ak dovtedy získaš Amulet z Yendoru, po ktorom
+túži %d, budeme naveky v bezpečí.
+
+"Vezmi si Dianin luk so sebou.  Pomôže ti
+pri hľadaní Amuletu."
+#66
+[Dianin luk je odteraz v tvojej opatere.  Choď a nájdi Amulet.]
+#67
+Orion s úctou napína Dianin luk.
+
+"S týmto podivuhodným lukom sa človeku nikdy nemusia minúť šípy.
+Odteraz je v tvojej opatere a nadišiel čas pokračovať
+v hľadaní Amuletu.  Podzemie skazy čaká na tvoj návrat
+cez čarovný portál, ktorý ťa sem priviedol."
+#68
+Máš ten najčudnejší pocit, že do Orionovho tábora
+vstupuješ možno naposledy.
+#69
+"Vitaj, %p.  Ako sa ti darí na výprave za Amuletom
+z Yendoru?"

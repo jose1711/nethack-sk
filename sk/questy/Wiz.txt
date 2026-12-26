@@ -1,0 +1,207 @@
+#1
+[Choď do Veže temnoty, premôž Temného pána a vráť sa s Okom Aethiopiky.]
+#2
+"Áno, %p, na túto hroznú úlohu si naozaj pripraven%{u:ý|á}.
+Počúvaj pozorne, lebo to, čo ti teraz poviem, má životnú dôležitosť.
+
+"Odkedy si nás opustil%{u:|a}, aby si sa vo svete zdokonalil%{u:|a}, nečakane
+na nás zaútočili sily Temného pána.  Ako vieš, mysleli sme si, že
+Temný pán zahynul na konci minulého veku, no, žiaľ, nebolo
+to tak.
+
+"Temný pán na nás poslal armádu ohavností.  Bol medzi nimi
+prisluhovač bez vlastnej mysle, opradený čarami, a tak sa mu v zmätku
+podarilo preniknúť našou obranou.  Žiaľ, ten tvor ukradol
+Oko Aethiopiky a obávam sa, že ho Temnému pánovi už odovzdal.
+
+"Počas rokov som do tohto amuletu vtkala väčšinu svojej moci, a tak
+mi bez neho ostal len tieň niekdajšej sily a obávam sa, že
+čoskoro zahyniem.
+
+"Musíš ísť do Veže temnoty, v jej podzemí nájsť
+a premôcť Temného pána a Oko Aethiopiky mi vrátiť.
+
+"Choď, nech je s tebou %d, a splň túto úlohu, kým nie je neskoro."
+#3
+[Choď; vráť sa, keď z teba bude mať %d radosť.]
+#4
+"Žasnem nad tebou, %p!  Koľkokrát som ti hovorila, že cesta mága je
+náročná.  So svetom treba zaobchádzať opatrne, aby po nás
+neostali len trosky, čo uľahčia prácu Temnému pánovi.
+
+"Musíš sa vrátiť a ukázať, že si toho hod%{u:ný|ná}.  Nechoď sem, kým nebudeš
+na túto výpravu naozaj pripraven%{u:ý|á}.  %d nech ťa pri tejto úlohe vedie."
+#5
+[Choď; vráť sa, keď z teba bude %R.]
+#6
+"Žiaľ, %p, ešte si neukázal%{u:|a}, že kúzla ovládaš, ako sa
+patrí.  Úloha, ktorá ťa čaká, je na teba priťažká, kým si len
+%r.  Choď, rozšír si obzory a vráť sa, keď sa o tebe
+bude hovoriť, že si %R."
+#7
+"Na mňa sú tvoje sily prislabé, ty blázon!"
+#8
+"Keď ťa porazím, budeš trpieť tisíc rokov."
+#9
+"Po tvojom páde, %p, si dám Neferet Zelenú ako dezert!"
+#10
+"Už chceš prosiť o milosť?  Mohol by som byť zhovievavý..."
+#11
+"Tvoja duša sa pridá k zástupu otrokov, ktorým velím!"
+#12
+"Tvoja slabá vôľa je očividná a zomrieš na ňu."
+#13
+"Tvoja viera je márna, %d ti nepomôže!  Poď, podrob sa mi!"
+#14
+"%{u:Obyčajný|Obyčajná} %r sa s mojím umením nemôže rovnať!"
+#15
+"Tak ty si najväčšia nádej Neferet Zelenej?  Aké zábavné."
+#16
+"Pocíť moju moc, %c!  Moje víťazstvo je na dosah!"
+#17
+"Maj sa na pozore, na Temného pána väčšina čarovných útokov neplatí."
+#18
+"Kým vojdeš do Veže temnoty, čaká ťa mnoho pascí."
+#19
+"Na Temného pána možno platia obyčajné zbrane."
+#20
+"Keď zavoláš, %d ti príde na pomoc."
+#21
+"Temného pána musíš úplne zničiť.  Inak ťa bude prenasledovať."
+#22
+"Oko Aethiopiky je mocný artefakt.  S ním môžeš Temného pána zničiť."
+#25
+"Z tamtej truhlice si pokojne vezmi všetko, čo by ti mohlo pomôcť."
+#26
+"Keď bude Oko Aethiopiky nablízku, spoznáš to.  Postupuj opatrne!"
+#27
+[Si pri veži Neferet Zelenej, no niečo vôbec nie je v poriadku.]
+#28
+Zrazu sa ocitáš v známom prostredí.  Neďaleko si všímaš čosi,
+čo vyzerá ako veľká zavalitá kamenná stavba.  Počkať!  Veď to je
+veža tvojej bývalej učiteľky, Neferet Zelenej.
+
+Nie je tu však všetko také ako naposledy.  Vežu obklopujú hmly
+a miesta s nevysvetliteľnou tmou.  V tieňoch sa čosi
+hýbe.
+
+Tvoja učiteľka by také nevkusné útvary okolo veže nikdy
+nestrpela...  iba ak by sa stalo niečo strašné!
+#30
+Cítiš prítomnosť svojej učiteľky; možno je nablízku Oko Aethiopiky.
+#31
+Aura Oka Aethiopiky ti brní na samom okraji vnímania.
+#32
+[Cítiš moc Oka Aethiopiky a vieš, že ho máš vrátiť Neferet Zelenej.]
+#33
+Keď sa dotýkaš Oka Aethiopiky, jeho upokojujúca moc ti vlieva
+nové sily.  Máš pocit, že cez neho vnímaš prúd cudzích
+myšlienok.  Hoci túžiš si Oko Aethiopiky nasadiť a
+zaútočiť na Čarodejníka z Yendoru, vieš, že ho musíš vrátiť
+právoplatnej majiteľke, Neferet Zelenej.
+#34
+"Mám na výmenu mločie oko, nemáš náhodou žihadlo slepúcha?"
+#35
+"Zdá sa, že čarovný portál teraz ostane ešte nejaký čas stabilný."
+#36
+"Všim%{u:ol|la} si si, o koľko silnejšia je Neferet Zelená, odkedy máme Oko Aethiopiky?"
+#37
+"Vďaka ti, %d!  Neboli sme si istí, že Temného pána porazíš."
+#38
+"Aj ja sa vyberiem do sveta, lebo Temný pán bol len jedným z mnohých ziel, ktoré treba poraziť."
+#39
+"Nemáš v tom prepchatom batohu náhodou mločie oko, %s?"
+#40
+"Á, kúzlo na čarovný portál sa podarilo.  Vynikajúce!"
+#41
+"Ponáhľaj sa!  To kúzlo na portál nemusí Neferet Zelená prežiť!"
+#42
+"Kúzla Temného pána boli priveľmi mocné, neodolali sme im."
+#43
+"Aj ja sa vyberiem do sveta, lebo Temný pán je len jedným z mnohých ziel, ktoré treba poraziť."
+#44
+[Vezmi Amulet k oltáru %d{g} v Astrálnej sfére.]
+#45
+"Gratulujem, %p.  Vždy som vedela, že ak niekto dokáže poraziť
+Čarodejníka z Yendoru a jeho prisluhovačov, budeš to ty.
+
+"Choď a vezmi Amulet do Astrálnej sféry.  Tam ho
+polož na oltár %d{g}.  Cestou prejdeš štyrmi
+Sférami živlov.  Tieto sféry sa nepodobajú na nič, čo si doteraz
+zažil%{u:|a}, tak sa priprav!
+
+"Na toto si na svete, %s!  Som na teba veľmi hrdá."
+#47
+Temný pán, ktorému telo začína vysychať, chrapľavo zavrčal:
+
+    "Budem ťa strašiť na každom kroku až do konca vekov.  Tisíc
+    kliatob na teba aj na Neferet Zelenú."
+
+Potom sa telo rozpadlo na oblak dusivého prachu a vietor ho odvial.
+#48
+[Máš za sebou dlhú cestu, no si pripraven%{u:ý|á} na úlohu, ktorú ti chcem dať?]
+#49
+"Poď bližšie, %p, v starobe mi už zlyháva hlas.
+Áno, vidím, že odkedy si odiš%{u:iel|la} do sveta z bezpečia tejto
+veže, preš%{u:iel|la} si dlhú cestu.  Najprv však musím
+zistiť, či máš všetky schopnosti, ktoré si žiada úloha,
+čo ti chcem dať."
+#50
+["Zmizni odtiaľto!"]
+#51
+"Ty blázon, %p!  Načo som premárnila toľké roky tým, že som ťa
+učila tajné umenia?  Zmizni odtiaľto!  Nájdem si niekoho iného."
+#52
+"Nuž, %p, si späť.  Možno si už pripraven%{u:ý|á}..."
+#53
+"Začína to byť únavné, %p, no vytrvalosť je znakom pravého mága.
+Naozaj dúfam, že tentoraz si už pripraven%{u:ý|á}!"
+#54
+Neďaleko víria chumáče hmly.  Cítiš, že brloh Temného pána je blízko.
+#55
+Myslíš si, že by si znova moh%{u:ol|la} vniknúť do Veže temnoty.
+#56
+["Zničiť ťa bude dobrá zábava."]
+#57
+"Á, spoznávam ťa, %p.  Tak Neferet Zelená ťa poslala ukradnúť mi
+Oko Aethiopiky, hmmm?  Nuž, je hlúpa, keď na mňa posiela
+takého duševného slabocha.
+
+"Zničiť ťa však bude dobrá zábava.  Nakoniec ma budeš
+prosiť, aby som ťa zabil!"
+#58
+["Tvoja duša ma bude čoskoro poslúchať."]
+#59
+"Aké milé, že si späť, %p!  Naše posledné stretnutie sa mi páčilo.
+Ešte stále máš chuť na bolesť?
+
+"Poď!  Tvoja duša ma bude čoskoro poslúchať, tak ako Oko Aethiopiky."
+#60
+"O tvojej vytrvalosti určite zložia nespočetné balady, no obávam sa,
+že ty ich už počuť nebudeš!"
+#61
+"Zlodej!  Oko Aethiopiky teraz patrí mne.  Tvojím živým
+mäsom nakŕmim svojich prisluhovačov."
+#63
+[Vezmi si Oko Aethiopiky so sebou na výpravu za Amuletom.]
+#64
+Neferet Zelená si všimla, že máš Oko Aethiopiky, celá sa
+rozžiarila a povedala:
+
+    "Vedela som, že Temného pána dokážeš poraziť a Oko
+    Aethiopiky získať späť.  Na túto statočnú službu
+    nikdy nezabudneme.
+
+    "Vezmi si ho so sebou na výpravu za Amuletom z Yendoru.
+    Cítim, že sa na teba už naladilo.
+
+    "Nech ťa %d na výprave vedie a chráni pred zlom."
+#65
+[Oko Aethiopiky si nechaj, vráť sa portálom do Podzemia skazy a nájdi ten druhý Amulet.]
+#66
+"Oko Aethiopiky je odteraz v tvojej opatere.  Je čas získať
+ten /druhý/ Amulet.  Podzemie skazy čaká na tvoj návrat cez
+čarovný portál, ktorý ťa sem priviedol."
+#68
+"Poď bližšie, %{u:synu môj|dcéra moja}, a podeľ sa so mnou o svoje dobrodružstvá.
+Tak čo, už máš Amulet z Yendoru?"

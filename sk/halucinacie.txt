@@ -1,0 +1,88 @@
+# Vymyslené príšery, ktoré hrdina vidí pri halucinácii (namiesto dat/bogusmon.txt), najviac 100.
+# Jedna na riadok, v tvare ako v prisery.txt; podstatné meno musí byť v podstatne_mena.txt.
+# --- slovenské (a československé) ---
+Pacho
+Jánošík
+Uhorčík
+Maťko
+Kubko
+vodník
+víla
+permoník
+zmok
+bosorka
+strigôň
+ježibaba
+Popolvár
+Valibuk
+Lomidrevo
+Miesiželezo
+Loktibrada
+dvanásťhlavý šarkan
+svetlonos
+poludnica
+Perinbaba
+Rumpľcimprcampr
+škriatok
+Meluzína
+Morena
+mátoha
+zlatá rybka
+Krakonoš
+Rumcajs
+Cipísek
+krtko
+Spejbl
+Hurvínek
+drotár
+hajdúch
+opitý bača
+valach
+tatranský kamzík
+záhradný trpaslík
+medovníkový panáčik
+bryndzový golem
+halušková príšera
+vianočný kapor
+parená buchta
+lietajúca klobása
+zúrivá svokra
+zvedavá babka
+nočný vrátnik
+revízor
+daňový kontrolór
+zaspatý úradník
+zúrivý hubár
+prízračný chalupár
+splašená chladnička
+# --- svetové, z pôvodného zoznamu ---
+vraždiaci králik
+vraždiaca paradajka
+lietajúca špagetová príšera
+neviditeľný ružový jednorožec
+trojhlavá opica
+Godzilla
+terminátor
+šmolko
+dementor
+predátor
+fénix
+grif
+hydra
+guľatá krava
+visiaci smerník
+pretečený zásobník
+gumená kačica
+terakotový bojovník
+čokoládový puding
+tyranosaur
+pterodaktyl
+vtákopysk
+morská uhorka
+pásomnica
+zúrivý vysávač
+obrovský trpaslík
+biela veľryba
+lenivec
+šialený vedec
+zubná víla

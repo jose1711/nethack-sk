@@ -1,0 +1,37 @@
+V Knihe %d{g} je napísané:
+
+    Po Stvorení sa krutý boh Moloch vzbúril
+    proti vláde Marduka Stvoriteľa.
+    Moloch ukradol Mardukovi najmocnejší zo všetkých
+    božských artefaktov, Amulet z Yendoru,
+    a ukryl ho v temných jaskyniach Gehennomu,
+    v Podsvetí, kde teraz číha a čaká na svoj čas.
+
+%{d:Tvoj boh|Tvoja bohyňa} %d túži získať Amulet a s ním
+zaslúženú nadvládu nad ostatnými bohmi.
+
+Ty, %r na začiatku svojej cesty, si od narodenia
+predurčen[uý] byť nástrojom v rukách %d{g}.
+Tvojím osudom je získať Amulet pre svoje božstvo,
+alebo pri tom zahynúť.  Tvoja hodina nadišla.
+Pre dobro nás všetkých: vykroč odvážne
+a %d nech je s tebou!
+====
+V Knihe %d{g} je napísané:
+
+    Po Stvorení sa krutý boh Moloch vzbúril
+    proti vláde Marduka Stvoriteľa.
+    Moloch ukradol Mardukovi najmocnejší zo všetkých
+    božských artefaktov, Amulet z Yendoru,
+    a ukryl ho v temných jaskyniach Gehennomu,
+    v Podsvetí, kde teraz číha a čaká na svoj čas.
+
+%{d:Tvoj boh|Tvoja bohyňa} %d túži získať Amulet a s ním
+zaslúženú nadvládu nad ostatnými bohmi.
+
+Ty, %r bez akéhokoľvek výcviku, nie si riadne
+pripraven[uý] byť nástrojom v rukách %d{g}.
+Aj tak je tvojím osudom získať Amulet pre svoje božstvo,
+alebo pri tom zahynúť.  Tvoja hodina nadišla.
+Pre dobro nás všetkých: vykroč odvážne
+a %d nech je s tebou!

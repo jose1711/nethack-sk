@@ -1,0 +1,202 @@
+        Vitaj v NetHacku!                     ( opis verzie 3.6 )
+
+        NetHack je hra v štýle Dungeons and Dragons, v ktorej ako dobrodruh
+zostupuješ do hlbín podzemia a hľadáš Amulet z Yendoru, ukrytý vraj niekde pod
+dvadsiatou úrovňou.  Dobrodružstvo začínaš so zvieratkom, ktoré ti vie všelijak
+pomáhať a dá sa všeličo naučiť.  Cestou nájdeš užitočné (aj neužitočné) veci,
+neraz s čarovnými vlastnosťami, a rozmanité príšery.  Na príšeru zaútočíš tak,
+že sa pokúsiš vojsť na políčko, na ktorom stojí (často je však oveľa múdrejšie
+nechať ju na pokoji).
+
+        Väčšina dobrodružných hier ti okolie opisuje slovami.  NetHack ti
+namiesto toho ukazuje obraz úrovne podzemia, na ktorej práve si.
+
+        NetHack používa tieto symboly:
+
+        - a |    Steny miestnosti, prípadne otvorené dvere alebo hrob.
+        .        Podlaha miestnosti alebo vchod.
+        #        Chodba, mreže, strom, prípadne kuchynský drez (ak
+                 v tvojom podzemí drezy sú) alebo padací most.
+        >        Schody dolu: cesta na ďalšiu úroveň.
+        <        Schody hore: cesta na predošlú úroveň.
+        @        Ty (zvyčajne) alebo iný človek.
+        )        Nejaká zbraň.
+        [        Zbroj alebo jej časť.
+        %        Niečo na jedenie (nie nutne zdravé).
+        /        Prútik.
+        =        Prsteň.
+        ?        Zvitok.
+        !        Elixír.
+        (        Iná užitočná vec (krompáč, kľúč, lampa...)
+        $        Kôpka zlata.
+        *        Drahokam alebo kameň (možno vzácny, možno bezcenný).
+        +        Zavreté dvere alebo kniha kúziel s kúzlom,
+                 ktoré sa môžeš naučiť.
+        ^        Pasca (keď ju odhalíš).
+        "        Amulet alebo pavučina.
+        0        Železná guľa.
+        _        Oltár alebo železná reťaz.
+        {        Fontána.
+        }        Vodná nádrž, priekopa alebo lávové jazierko.
+        \        Honosný trón.
+        `        Balvan alebo socha.
+        A až Z, a až z a niekoľko ďalších:  Príšery.
+        I        Posledné známe miesto neviditeľnej alebo nevidenej príšery
+
+                 Význam symbolu zistíš tak, že stlačíš '/' a podľa pokynov
+                 presunieš kurzor na daný symbol.  Napríklad z 'd' sa môže
+                 vykľuť pes.
+
+
+y k u   7 8 9   Príkazy na pohyb:
+ \|/     \|/            yuhjklbn: jeden krok daným smerom
+h-.-l   4-.-6           YUHJKLBN: ísť daným smerom, kým nenarazíš na stenu
+ /|\     /|\                        alebo na niečo iné
+b j n   1 2 3           g<smer>:  bežať daným smerom, kým sa neobjaví
+     numerická                      niečo zaujímavé
+    klávesnica          G<smer>,  to isté, ale rozvetvenie chodby sa
+ <  hore                ^<smer>:    neráta za zaujímavé (^ tu znamená
+                                    kláves Control, nie striešku)
+ >  dolu                m<smer>:  pohyb bez zbierania vecí
+                        F<smer>:  útok, aj keď príšeru nevnímaš
+                Pri zapnutej voľbe number_pad sa chodí číselnými klávesmi.
+                Príkazom YUHJKLBN potom podľa platformy zodpovedá Shift+číslo
+                (na numerickej klávesnici), Meta+číslo alebo Alt+číslo.
+                Či pri zapnutom number_pad funguje Control+<smer>, závisí
+                od možností platformy.
+                Číslica '5' slúži ako predpona 'G'; ak je number_pad
+                nastavený na 2, slúži ako 'g'.
+                Pri number_pad 3 sú úlohy kláves 1,2,3 a 7,8,9 vymenené;
+                4 je spojenie možností 3 a 2.
+                Pri number_pad -1 sa chodí písmenami, ale 'y' a 'z' sú
+                vymenené (klávesnica QWERTZ).
+
+Príkazy:
+        NetHack pozná tieto príkazy:
+        ?       Pomocník (táto ponuka).
+        /       Čo znamená symbol.  Môžeš ukázať miesto na mape alebo zadať
+                samotný symbol.  Pri zapnutej voľbe autodescribe sa symbol
+                opíše na každom mieste, na ktoré presunieš kurzor.
+        &       Čo robí daný príkaz.
+        <       Vyjsť po schodoch (ak na nich stojíš).
+        >       Zísť po schodoch (ak na nich stojíš).
+        .       Odpočívať, jeden ťah nič nerobiť.
+        _       Cestovať najkratšou cestou na vybrané miesto na mape.
+        a       Použiť nástroj (krompáč, kľúč, lampu...).
+        A       Vyzliecť celú zbroj.
+        ^A      Zopakovať posledný príkaz.
+        c       Zavrieť dvere.
+        C       Pomenovať príšeru, jednu vec alebo druh vecí.
+        d       Položiť vec.  d7a:  položiť sedem kusov veci a.
+        D       Položiť viac vecí.  Príkaz funguje dvoma spôsobmi.
+                Prvý spôsob:
+                "D" ukáže zoznam všetkých tvojich vecí a ty si vyberieš, čo
+                položíš.  Znak "+" pri veci znamená, že ju položíš, znak "-",
+                že si ju necháš.  Vec vyberieš alebo výber zrušíš písmenom
+                pri jej názve.  "+" vyberie všetko, "=" zruší celý výber.
+                <MEDZERNÍK> prejde na ďalšiu stranu zoznamu.
+                Druhý spôsob:
+                "D" sa spýta "Aké druhy vecí chceš položiť? [!%= au]".
+                Zadaj žiadny, jeden alebo viac symbolov vecí, prípadne
+                za nimi 'a' alebo 'u' (alebo oboje).
+                Da - položiť všetko bez potvrdzovania.
+                Du - položiť len nezaplatené veci (v obchode).
+                D%u - položiť len nezaplatené jedlo.
+        ^D      Kopnúť (zvyčajne do dverí).
+        e       Jesť.
+        E       Vyryť text do podlahy.
+                E- - písať prstom do prachu.
+        f       Vystreliť muníciu z tulca.
+        F       So smerom: bojovať s príšerou (aj keď ju nevnímaš).
+        i       Zobraziť inventár.
+        I       Zobraziť vybranú časť inventára, napríklad:
+                I* - všetky drahokamy v inventári.
+                Iu - všetky nezaplatené veci.
+                Ix - všetky spotrebované veci na účte v obchode.
+                I$ - spočítať peniaze.
+        o       Otvoriť dvere.
+        O       Prezrieť a prípadne zmeniť nastavenie volieb.
+                Zobrazí sa ponuka s voľbami a väčšinu z nich zmeníš tak, že
+                ich jednoducho vyberieš.  Voľby sa zvyčajne nastavujú pred
+                hrou, nie príkazom 'O': v premennej prostredia NETHACKOPTIONS
+                alebo v konfiguračnom súbore (defaults.nh, NetHack Defaults,
+                nethack.cnf, ~/.nethackrc a pod.).
+        p       Zaplatiť účet v obchode.
+        P       Nasadiť si doplnok (prsteň, amulet a pod.).
+        ^P      Zopakovať poslednú správu (ďalšie ^P ukážu staršie správy).
+                Správanie sa dá zmeniť voľbou msg_window.
+        q       Niečo vypiť (elixír, vodu a pod.).
+        Q       Vybrať muníciu do tulca.
+        #quit   Skončiť bez uloženia hry.
+        r       Čítať zvitok alebo knihu kúziel.
+        R       Dať si dolu doplnok (prsteň, amulet a pod.).
+        ^R      Prekresliť obrazovku.
+        s       Hľadať okolo seba tajné dvere a pasce.
+        S       Uložiť hru.  Program sa tým aj ukončí.
+                [Pokračuješ tak, že hru spustíš s rovnakým menom postavy.]
+                [Uložiť hru a hrať pri tom ďalej sa nedá.]
+        t       Hodiť vec alebo vystreliť.
+        T       Vyzliecť zbroj.
+        ^T      Teleportovať sa, ak to vieš.
+        v       Zobraziť číslo verzie.
+        V       Zobraziť podrobnejšie údaje o verzii vrátane histórie hry.
+        w       Vziať zbraň do ruky.  w- znamená nič, teda holé ruky.
+        W       Obliecť si zbroj.
+        x       Vymeniť hlavnú a záložnú zbraň.
+        X       Zapnúť alebo vypnúť boj dvoma zbraňami.
+        ^X      Zobraziť tvoje vlastnosti.
+        #explore  Prejsť do prieskumného režimu, v ktorom môžeš odmietnuť smrť
+                aj zmazanie uloženej hry po jej obnovení.
+        z       Použiť prútik.  (Pri number_pad -1 je to y, nie z.)
+        Z       Čarovať kúzlo.  (Pri number_pad -1 je to Y, nie Z.)
+        ^Z      Odsunúť hru na pozadie.  (Pri number_pad -1 je to ^Y, nie ^Z.)
+                [Späť sa vrátiš príkazom 'fg' v príkazovom riadku.]
+        :       Pozrieť sa, čo je na tomto mieste.
+        ;       Pozrieť sa, čo je na inom mieste.
+        ,       Zobrať veci zo zeme.
+        @       Zapnúť alebo vypnúť automatické zbieranie.
+        ^       Zistiť druh už nájdenej pasce.
+        )       Akú zbraň máš v ruke.
+        [       Akú zbroj máš na sebe.
+        =       Aké máš nasadené prstene.
+        "       Aký amulet máš na krku.
+        (       Aké nástroje používaš.
+        *       Čo všetko používaš; spája päť predošlých príkazov.
+        $       Spočítať zlato.
+        +       Zobraziť známe kúzla a prípadne zmeniť ich poradie.
+        \       Zobraziť objavené druhy vecí.
+        `       Zobraziť objavené veci jedného druhu.
+        !       Odísť do príkazového riadka, ak to verzia a systém dovoľujú.
+                [Do hry sa vrátiš príkazom 'exit'.]
+        #       Uvádza "rozšírený" príkaz.  Zoznam príkazov, ktoré sa dajú
+                po "#" použiť, zobrazíš zadaním "#?".  Ktoré rozšírené
+                príkazy máš, závisí od volieb pri zostavení hry, od tvojho
+                povolania a od toho, na akú príšeru sa práve najviac podobáš.
+                Ak má klávesnica kláves Meta (ten spolu s iným klávesom
+                nastaví ôsmy, "horný" bit), rozšírený príkaz zadáš
+                aj klávesom Meta a prvým písmenom príkazu.
+                Podobne môže fungovať kláves Alt.
+
+        Pri zapnutej voľbe "number_pad" fungujú aj ďalšie písmená:
+
+        h       zobraziť pomocníka, ako '?'
+        j       Skočiť na iné miesto.
+        k       Kopnúť (zvyčajne do dverí).
+        l       Prehľadať truhlicu na zemi.
+        n       a číslo: koľkokrát zopakovať nasledujúci príkaz.
+        N       Pomenovať príšeru, jednu vec alebo druh vecí.
+        u       Zneškodniť pascu na veci alebo na dverách.
+
+        Pred príkaz môžeš napísať číslo a príkaz sa toľkokrát zopakuje,
+        napríklad "40." alebo "20s".  Pri zapnutej voľbe number_pad treba
+        pred číslo napísať 'n', teda "n40." alebo "n20s".
+
+
+        Niektoré údaje sú v spodnom riadku alebo v samostatnom okne, podľa
+        platformy.  Vidíš tam svoje vlastnosti, presvedčenie, úroveň podzemia,
+        na ktorej si, koľko máš životov (a koľko ich môžeš mať najviac),
+        triedu brnenia (čím nižšia, tým lepšia), úroveň skúseností a stav
+        svojho žalúdka.  Podľa nastavenia môžeš vidieť aj ďalšie údaje,
+        napríklad magickú energiu, množstvo zlata a pod.
+
+        Bav sa a veľa šťastia v podzemí!

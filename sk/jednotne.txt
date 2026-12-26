@@ -1,0 +1,47 @@
+# Jednotné výrazy; zostav.py upozorní na vetu, ktorá sa odchýli.
+# anglický výraz (regex) => zakázaný slovenský (regex) => čo použiť
+leash=>vôdzk=>vodidlo
+\bweb\b=>siet|sieť=>pavučina
+trap ?door=>prepadl=>padací poklop
+bear trap=>medved=>železná pasca
+\bsink\b=>umývad|výlevk=>drez
+boulder=>\bskal=>balvan
+potion=>nápoj|lektvar=>elixír
+\bwand=>palič=>prútik
+backpack|knapsack=>ruksak|\bvak=>batoh
+\bpets?\b=>miláč=>zviera
+monster=>monštr|netvor=>príšera
+\bweld=>prilep=>prirásť
+itself to your=>prilep=>prirásť
+barely hear=>ledva=>sotva
+^You die=>zomieraš=>umieraš
+KAABLAMM=>prásk|práá=>BUUUM
+triggers.*land mine|land mine off=>nášľapn=>mína (nášľapná mína je len názov)
+\bsuit\b|\bmail\b=>zbroj=>brnenie (konkrétny kus; zbroj = celá výstroj)
+taking off|take off|remove=>\bdole\b=>dolu
+\bmagic(al)?\b=>magick=>čarovný
+\bboots?\b=>topán=>čižmy (topánky = shoes)
+\bfigurine=>sošk=>figúrka
+leprechaun=>lepri=>škriatok
+Keystone Kop=>keystone=>popletený policajt
+cuts? through=>preť=>prerezať
+\bstiffen=>strnul=>stuhnúť (strnúť = freeze)
+\bmomentarily\b|\bbriefly\b=>okamih=>na chvíľu
+unfortunately=>bohužiaľ|nanešťast=>žiaľ
+\bbarely\b=>ledva=>sotva
+\btransparen=>priesvit=>priehľadný
+\bcloud=>\bmrak=>oblak
+^crash!=>rach=>prásk
+# Vety, ktoré sa líšia len . ! ? a majú mať zámerne iný preklad:
+dvojica=You drop %s
+dvojica=%s catches fire and burns
+dvojica=%s appears close by
+\blevels?\b=>poschod=>úroveň
+Amulet of Yendor=>[Yy]endorov=>Amulet z Yendoru
+rust monster=>hrdzav\w+ netvor=>hrdzožrút
+slime mold=>sliznat=>slizovka
+Astral Plane=>úrov=>Astrálna sféra
+morning star=>palcát=>ostnatá hviezda
+jellyfish=>(?<!morská )(?<!morskej )(?<!morskú )(?<!morskou )(?<!morské )(?<!morských )medúz=>morská medúza
+touchstone=>skúšobn=>prubiarsky kameň
+conduct=>správani|zásad|obmedzen=>dobrovoľné výzvy
