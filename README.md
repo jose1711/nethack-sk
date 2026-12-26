@@ -2,11 +2,18 @@
 
 Slovenský preklad hry [NetHack](https://www.nethack.org/) so skloňovaním: „3 dýky dopadli na padací poklop“, „Zasiahla si ľudskú zombie“. Vety sa prispôsobia aj rodu postavy.
 
+![Mačiatko uhryzlo šakala. Šakal zahynul!](docs/snimky/boj.png)
+
 > **Preložil to jazykový model.** Všetky texty preložila umelá inteligencia (LLM Claude) a s ňou vznikli aj úpravy kódu. Človek skontroloval len časť prekladu. Automatické kontroly strážia skloňovanie, rody a jednotnosť názvov, no kostrbatú či nevhodnú vetu nezachytia. **Ak nejakú nájdeš, [nahlás ju](../../issues/new/choose).** Opravy cez pull request sú tiež vítané.
 
 Preložené sú hlášky, názvy príšer a predmetov, questy, encyklopédia, veštby, pomocník aj tutoriál. Želania sa dajú písať po slovensky, aj bez diakritiky. Pribudla ponuka príkazov na klávese Enter, takže netreba poznať všetky skratky.
 
 Nie je to oficiálna verzia NetHacku. Vychádza z vývojovej vetvy `i18n-wip` (NetHack 5.0), takže môže obsahovať aj chyby samotnej hry.
+
+| | |
+|---|---|
+| ![Úvodný príbeh](docs/snimky/uvod.png) | ![Ponuka príkazov na klávese Enter](docs/snimky/ponuka.png) |
+| ![Inventár samurajky](docs/snimky/inventar.png) | ![Heslo bazilišok v encyklopédii](docs/snimky/encyklopedia.png) |
 
 ## Inštalácia (Linux)
 

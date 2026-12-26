@@ -62,3 +62,4 @@ Testy: `testy/uvod.py n w h f n` (prejde začiatok hry po klávesoch), `python3 
 - `testy/skladane.py súbor…` – vety, ktoré C skladá z kúskov a nie sú v žiadnom katalógu
 - `testy/pojmy.py`, `testy/krizom.py`, `testy/quest_mena.py`, `testy/encyklopedia_mena.py`, `testy/mena_dvojako.py` – krížová kontrola pojmov, mien a encyklopédie; prvé tri a posledný vypisujú zoznam na posúdenie, nie chyby
 - `testy/morf/` – kontrola voči morfologickému slovníku z LanguageTool (`Dump.java` z neho urobí `$NHTMP/morf/sk.tsv`)
+- `testy/snimky.py [priečinok]` – vyrobí snímky obrazovky zo skutočnej hry (~1 min, treba Pillow a písmo DejaVu Sans Mono); hra je náhodná, najlepšie snímky treba vybrať ručne
