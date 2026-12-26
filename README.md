@@ -46,6 +46,21 @@ cd nethack-sk
 
 Texty sú v priečinku `sk/`, jeden riadok je `originál=>preklad`. Po úprave spusti `./zostav.sh`, ktorý zároveň skontroluje značky a jednotnosť názvov. Formát opisuje [docs/VYVOJ.md](docs/VYVOJ.md).
 
+## Prečo to nie je v oficiálnom NetHacku
+
+Preklad vznikol preto, aby sa dalo občas zahrať si NetHack po slovensky, a je tu pre každého, komu sa to tiež hodí. Do oficiálneho projektu ho neponúkam: znamenalo by to dohadovať sa s autormi o úpravách kódu, ktoré si skloňovanie vyžiadalo, a preklad potom dlhodobo udržiavať. Do toho sa mi nechce.
+
+Z rovnakého dôvodu nečakaj pravidelné aktualizácie na nové verzie NetHacku. Ak chce preklad niekto prevziať, rozvíjať alebo ponúknuť autorom, pokojne môže, licencia to dovoľuje.
+
+## Koľko to stálo
+
+Pri platbe cez API by to vyšlo približne na **155 $** (ceny z decembra 2026, bez DPH):
+
+- asi 152 $ Claude Opus 5.6: preklad, úpravy kódu, testy, opravy aj zverejnenie, spolu vyše tisíc volaní modelu,
+- odhadom 2 až 5 $ kontrola časti prekladu a kódu cez OpenAI Codex.
+
+Z toho asi 124 $ padlo, kým bol preklad hotový, zvyšok stáli kontroly a opravy.
+
 ## Licencia
 
 [NetHack General Public License](LICENSE), rovnako ako samotný NetHack. Zmenené súbory NetHacku sú vypísané na začiatku `patches/nethack-sk.patch`.
