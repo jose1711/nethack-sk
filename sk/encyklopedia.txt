@@ -29,7 +29,7 @@ Oltáre sú trojakého druhu:
 „A môže vám dať silu a odvahu.“
 „To už je lepšie,“ povedal Cyril.
 „A cnosť.“
-„To je asi pekné mať,“ povedala Jane, no veľmi ju to nezaujalo.
+„To sa asi tiež zíde,“ povedala Jane, no veľmi ju to nezaujalo.
 „A môže vám dať, po čom vám srdce túži.“
 „To už je iná reč,“ povedal Robert.
 [ Príbeh amuletu, Edith Nesbitová ]
@@ -87,7 +87,7 @@ Netopier, ktorý poletoval vonku v tme, na svojej nočnej obchôdzke zle odboči
 
 = bear*trap
 : medvedia pasca
-Čapacia pasca, ktorá sa ľuďom pri slove pasca vybaví asi najčastejšie, je pomerne jednoduché mechanické zariadenie. Skladá sa z dvoch čeľustí, z nejakej pružiny a zo spúšte uprostred. Keď zviera stúpi na spúšť, pasca sa mu zovrie okolo nohy a drží ho na mieste. Zviera sa na správne miesto zvyčajne priláka návnadou, alebo sa pasca položí na jeho chodník. Tradičné čapacie pasce mali tesne dovierajúce „zuby“, aby zviera neušlo. Zuby zároveň bránili tomu, aby zviera nohou v pasci hýbalo a zničilo si kožušinu. Mnohé zvieratá si však preto nohu odhrýzli, len aby unikli. Novšie pasce majú medzi čeľusťami medzeru a fungujú skôr ako putá. Zovrú nohu nad labou, takže zviera ju nevytiahne, no neničia ju. Lovec tak môže nechcený úlovok aj pustiť.
+Čeľusťová pasca, ktorú si ľudia pri slove pasca predstavia asi najčastejšie, je pomerne jednoduché mechanické zariadenie. Skladá sa z dvoch čeľustí, pružiny a spúšte uprostred. Keď zviera stúpi na spúšť, pasca sa mu zovrie okolo nohy a drží ho na mieste. Zviera sa na správne miesto zvyčajne priláka návnadou, alebo sa pasca položí na jeho chodník. Tradičné čeľusťové pasce mali tesne dovierajúce „zuby“, aby zviera neušlo. Zuby zároveň bránili tomu, aby zviera nohou v pasci hýbalo a zničilo si kožušinu. Mnohé zvieratá si však preto nohu odhrýzli, len aby unikli. Novšie pasce majú medzi čeľusťami medzeru a fungujú skôr ako putá. Zovrú nohu nad labou, takže zviera ju nevytiahne, no neničia ju. Lovec tak môže nechcený úlovok aj pustiť.
 [ Wikipédia, slobodná encyklopédia ]
 
 = *bee
@@ -96,14 +96,14 @@ Táto obrovská odroda užitočnej obyčajnej včely sa zvyčajne objavuje v mal
 
 = * blob
 : chuchvalec, sliz, puding, slizy
-Tieto obrovské tvory podobné amébam nevyzerajú inak než ako kaluže slizu, no žijú a hýbu sa. Živia sa kovom alebo drevom a jedálny lístok si občas spestria prieskumníkom podzemia.
+Tieto obrovské tvory podobné amébam vyzerajú len ako kaluže slizu, no žijú a hýbu sa. Živia sa kovom alebo drevom a jedálny lístok si občas spestria prieskumníkom podzemia.
 
-My sme však nestáli na nástupišti. Boli sme na trati, rovno pred ním, keď sa ten prízračný tvárny stĺp páchnucej čiernej dúhy tesne valil svojou pätnásťstopovou chodbou, naberal bezbožnú rýchlosť a hnal pred sebou víriaci, znova hustnúci oblak bledých výparov z priepasti. Bola to strašná, neopísateľná vec, väčšia než ktorýkoľvek vlak podzemky – beztvará hromada protoplazmových bublín, slabo žiariaca vlastným svetlom, a po celom čele, ktoré vypĺňalo tunel a rútilo sa na nás, sa ako vredy zelenkavého svetla tvorili a strácali myriady dočasných očí. Drvilo to zdesené tučniaky a kĺzalo sa po lesklej podlahe, ktorú ono a jemu podobné tak zlovestne vymietli od všetkej nečistoty.
+My sme však nestáli na nástupišti. Boli sme na trati, rovno pred ním, keď sa ten prízračný tvárny stĺp páchnucej čiernej dúhy tesne valil svojou pätnásťstopovou chodbou, naberal pekelnú rýchlosť a hnal pred sebou víriaci, znova hustnúci oblak bledých výparov z priepasti. Bola to strašná, neopísateľná vec, väčšia než ktorýkoľvek vlak podzemky – beztvará hromada protoplazmových bublín, slabo žiariaca vlastným svetlom, a po celom čele, ktoré vypĺňalo tunel a rútilo sa na nás, sa ako vredy zelenkavého svetla tvorili a strácali myriady dočasných očí. Drvilo to zdesené tučniaky a kĺzalo sa po lesklej podlahe, ktorú ono a jemu podobné tak zlovestne vymietli od všetkej nečistoty.
 [ V horách šialenstva, H. P. Lovecraft ]
 
 = blue jelly
 : rôsol
-Vymyslel som, ako zabrániť, aby sa zámka za mnou zavrela; nebola na to potrebná dômyselnosť, iba dočasná obeta. Samotnými dverami som si pomohol oddeliť časť tela, keď som predtým z kúska, ktorý tam mal zostať, stiahol všetky spomienky. Ten kúsok, na trochu modrého rôsolu nevýslovne milý a opustený, mal držať vonkajšie dvere otvorené, kým sa nevrátim a znova sa s ním nespojím.
+Vymyslel som, ako zabrániť, aby sa zámka za mnou zavrela; nebol na to potrebný dôvtip, iba dočasná obeta. Z kúska tela, ktorý tam mal zostať, som stiahol všetky spomienky a potom som si ho dverami odrezal. Na kúsok modrého rôsolu vyzeral nevýslovne milo a opustene. Mal držať vonkajšie dvere otvorené, kým sa nevrátim a znova sa s ním nespojím.
 [ Beholder's Eye, Julie E. Czernedová ]
 
 = *boot*
@@ -114,7 +114,7 @@ V Krajine fantázie sú pozoruhodné tým, že sa takmer nikdy nezoderú a hodia
 = boulder
 : balvany
 Zasunul som páku hlboko pod kameň a napol chrbát; koniec kameňa sa zdvihol a ja som podeň nohou postrčil podperu. Práve keď som sa chcel do páky oprieť, spomenul som si, že spod kameňa treba niečo vybrať; len čo páku pustím, kameň znova padne. Sadol som si na koreň duba, aby som porozmýšľal, a keď som videl, ako vyčnieva zo zeme, prišiel som na to. Šťastie, že som si vzal dlhšiu páku. Akurát dočiahla, aby sa dala zaprieť pod dubový koreň.
-Stlačiť ju až tam by pre ťažkého muža bola hračka, no pre mňa to bol tuhý boj. Tentoraz som to však chcel dokázať, aj keby ma to malo zabiť, lebo som vedel, že sa to dá. Dva razy som ju tam skoro dostal a dva razy ju váha znova zdvihla; no keď som sa na ňu vrhol tretí raz, začul som v ušiach Poseidónov morský hukot. Vtedy som vedel, že teraz to dokážem; a dokázal som to.
+Pre ťažkého muža by bola hračka stlačiť ju až tam, no ja som s ňou zvádzal tuhý boj. Tentoraz som to však chcel dokázať, aj keby ma to malo zabiť, lebo som vedel, že sa to dá. Dva razy som ju tam skoro dostal a dva razy ju váha znova zdvihla; no keď som sa na ňu vrhol tretí raz, začul som v ušiach Poseidónov morský hukot. Vtedy som vedel, že teraz to dokážem; a dokázal som to.
 [ The King Must Die, Mary Renaultová ]
 
 = carrot
@@ -131,7 +131,7 @@ A tak Ulthar zaspal v márnom hneve; a keď sa ľudia na úsvite prebudili, hľa
 
 = *centaur
 : kentaur, kentauri
-Zo všetkých netvorov, ktoré poskladala grécka predstavivosť, boli kentauri (Kentauroi) triedou samou osebe. Napriek silnému sklonu k zmyselnosti sa zvyčajne správali mravne a ľuďom priali dobre. Nessov pokus znásilniť Déianeiru a útok celého kmeňa kentaurov na lapithské ženy však bohato vyvažujú Folova pohostinnosť a múdrosť Cheiróna, ktorý bol lekárom, prorokom, hráčom na lýre a Achilleovým učiteľom. Zvláštne na kentauroch bolo aj to, že ich telo, spojené z konského trupu a z ľudského drieku s hlavou, si vyžadovalo nepredstaviteľné zdvojenie životne dôležitých orgánov a údov. Taká groteskná zmes pôsobí takmer negrécky. Tieto čudné bytosti vraj žili v jaskyniach a roklinách hôr a mýty ich spájajú najmä s vrchmi Tesálie a s pohorím Erymanthos.
+Zo všetkých netvorov, ktoré poskladala grécka predstavivosť, sa kentauri (Kentauroi) vymykali najväčšmi. Napriek silnému sklonu k zmyselnosti sa zvyčajne správali mravne a ľuďom boli naklonení. Nessov pokus znásilniť Déianeiru a útok celého kmeňa kentaurov na lapithské ženy však bohato vyvažujú Folova pohostinnosť a múdrosť Cheiróna, ktorý bol lekárom, prorokom, hráčom na lýre a Achilleovým učiteľom. Zvláštne na kentauroch bolo aj to, že ich telo, spojené z konského trupu a z ľudského drieku s hlavou, si vyžadovalo nepredstaviteľné zdvojenie životne dôležitých orgánov a údov. Taká groteskná zmes pôsobí takmer negrécky. Tieto čudné bytosti vraj žili v jaskyniach a roklinách hôr a mýty ich spájajú najmä s vrchmi Tesálie a s pohorím Erymanthos.
 [ Mythology of all races, zv. 1, s. 270 – 271 ]
 
 = *cloak*
@@ -190,7 +190,7 @@ Domáce zviera, _pes domáci_ (_Canis familiaris_), ktoré má množstvo plemien
 Na Západe bol drak prirodzeným nepriateľom človeka. Hoci najradšej žil v pustých a bezútešných krajoch, vždy, keď sa ukázal medzi ľuďmi, nechal za sebou spúšť a choroby. A predsa bol každý pokus zabiť túto šelmu nebezpečným podnikom. Kto na draka zaútočil, musel sa totiž vyrovnať nielen s oblakmi sírnych výparov, ktoré sa mu valili z nozdier chrliacich oheň, ale aj so švihaním chvosta, najsmrteľnejšej časti jeho hadieho tela.
 [ Mythical Beasts, Deirdre Headonová (The Leprechaun Library) ]
 
-„Ten, s kým sa draci rozprávajú,“ povedal, „to je dračí pán, alebo aspoň v tom je podstata veci. Nie je to žiadny trik, ako si drakov podrobiť, ako si väčšina ľudí myslí. Draci nemajú pánov. Otázka je pri drakovi vždy tá istá: porozpráva sa s tebou, alebo ťa zje? Ak sa môžeš spoľahnúť, že urobí to prvé a nie to druhé, nuž potom si dračí pán.“
+„Ten, s kým sa draci rozprávajú,“ povedal, „to je dračí pán, alebo aspoň v tom je podstata veci. Väčšina ľudí si myslí, že ide o nejaký trik, ako si drakov podrobiť. Nie je to tak. Draci nemajú pánov. Otázka je pri drakovi vždy tá istá: porozpráva sa s tebou, alebo ťa zje? Ak sa môžeš spoľahnúť, že urobí to prvé a nie to druhé, nuž potom si dračí pán.“
 [ Hrobky Atuanu, Ursula K. Le Guinová ]
 
 = dwarf*
@@ -229,7 +229,7 @@ Sam nikdy nevedel slovami opísať ani si sám jasne predstaviť, čo tej noci c
 [ Spoločenstvo prsteňa, J. R. R. Tolkien ]
 
 = floating eye
-Vznášajúce sa oči sú, ako inak, veľké očné gule, ktoré sa vznášajú a poletujú po podzemí. Samy osebe nie sú nebezpečné, no všetci sa obávajú ich schopnosti ochromiť každého, kto sa im v boji zahľadí do veľkého oka. Rozpráva sa mnoho príbehov o tých, čo do vznášajúceho sa oka udreli, jeho tajomná sila ich ochromila a potom ich na smrť ohlodal iný tvor, ktorý striehol nablízku.
+Vznášajúce sa oči sú, ako inak, veľké očné gule, ktoré sa vznášajú a poletujú po podzemí. Samy osebe nie sú nebezpečné, no všetci sa obávajú ich schopnosti ochromiť každého, kto sa im v boji zahľadí do veľkého oka. Rozpráva sa mnoho príbehov o nešťastníkoch, ktorí do vznášajúceho sa oka udreli, jeho tajomná sila ich ochromila a potom ich zožral iný tvor, čo striehol nablízku.
 
 = *food*
 : jedlo, obed, zásoby
@@ -305,7 +305,7 @@ Na Santa Clausa sa naozaj nepodobal. Bol malý, akoby z kože, s veľkou hrčovi
 
 = goblin
 : goblini
-Goblini sú krutí, zlomyseľní a majú zlé srdce. Nevyrábajú nič krásne, no vyrábajú mnoho dômyselných vecí. Tunely a bane vedia kopať rovnako dobre ako ktokoľvek okrem najzručnejších trpaslíkov, keď si dajú tú námahu, hoci zvyčajne sú neporiadni a špinaví. Kladivá, sekery, meče, dýky, krompáče, kliešte a aj mučiace nástroje vyrábajú veľmi dobre, alebo ich podľa svojich návrhov dávajú vyrábať iným, zajatcom a otrokom, ktorí musia pracovať, kým nezomrú pre nedostatok vzduchu a svetla.
+Goblini sú krutí, zlomyseľní a majú zlé srdce. Nevyrábajú nič krásne, no vyrábajú mnoho dômyselných vecí. Keď si dajú tú námahu, vedia kopať tunely a bane tak dobre, že ich prekonajú iba najzručnejší trpaslíci, hoci zvyčajne sú neporiadni a špinaví. Kladivá, sekery, meče, dýky, krompáče, kliešte a aj mučiace nástroje vyrábajú veľmi dobre, alebo ich podľa svojich návrhov dávajú vyrábať iným, zajatcom a otrokom, ktorí musia pracovať, kým nezomrú pre nedostatok vzduchu a svetla.
 [ Hobit, J. R. R. Tolkien ]
 
 = gold
@@ -379,7 +379,7 @@ V ázijských rozprávkach sa šakal stará levovi o obživu; vyplaší zver, le
 
 = *kobold*
 : koboldi
-Rasa koboldov je vraj umelým výtvorom majstra čarodejníka (poloboha?). Merajú okolo 3 stôp a tvár majú trochu psiu. Elfov z duše neznášajú a kedykoľvek sú ochotní zájsť si, len aby im mohli narobiť problémy.
+Rasa koboldov je vraj umelým výtvorom majstra čarodejníka (poloboha?). Merajú okolo 3 stôp a tvár majú trochu psiu. Elfov z duše neznášajú a nikdy im nie je zaťažko zájsť si, len aby im mohli narobiť problémy.
 
 = *lamp
 : lampa, lampy
@@ -420,7 +420,7 @@ Tento tvor má ľudské telo, okolo zakrytých úst chápadlá a na každej ruke
 
 = mine*
 : baňa, bane, gnómske bane
-Robia ich trpaslíci. Pravidlo znie, že baňa je buď dávno opustená, alebo v nej nanajvýš žije pár pozostalých, ktorí budú zmätene tvrdiť, že ich vyhnali alebo zdecimovali ľudia, iní trpaslíci či prisluhovači Temného pána. Nech je obývaná alebo nie, takáto baňa bude veľmi zložitá, s mnohými poschodiami chodieb, krásne vytesaná a zhotovená. Nie vždy je jasné, čo sa v nej ťažilo, no aspoň občas to vyzerá na drahokamy, lebo je zvykom nachádzať v skale stien nechcené smaragdy a podobne. Bude tam aj kov, ale len spracovaný na zbroj a zbrane (_zázračné_).
+Bane kopú trpaslíci. Pravidlo znie, že baňa je buď dávno opustená, alebo v nej nanajvýš žije pár pozostalých, ktorí budú zmätene tvrdiť, že ich vyhnali alebo zdecimovali ľudia, iní trpaslíci či prisluhovači Temného pána. Nech je obývaná alebo nie, takáto baňa bude veľmi zložitá, s mnohými poschodiami chodieb, krásne vytesaná a dômyselne postavená. Nie vždy je jasné, čo sa v nej ťažilo, no aspoň občas to vyzerá na drahokamy, lebo v skalných stenách zvyčajne ešte trčia smaragdy a podobné kamene, o ktoré nikto nestál. Bude tam aj kov, ale len spracovaný na zbroj a zbrane (_zázračné_).
 [ The Tough Guide to Fantasyland, Diana Wynne Jonesová ]
 
 = *mold
@@ -430,7 +430,7 @@ Pleseň, mnohobunkový organizmus z oddelenia húb, pre ktorý je typické telo 
 
 = *mummy
 : múmia, múmie
-Ak však chceme opísať, ako sa telo ovíjalo, a mať zoznam mastí a iných látok, ktoré sa pri tom používali, ako aj slová moci, ktoré sa vyslovovali pri uložení každého ovínadla, musíme siahnuť po veľmi zaujímavom papyruse, ktorý vydal a preložil pán Maspero pod názvom Le Rituel de l'Embaumement. ...
+Ak však chceme vedieť, ako sa telo ovíjalo, aké masti a iné látky sa pri tom používali a aké slová moci sa vyslovovali pri ukladaní každého ovínadla, musíme siahnuť po veľmi zaujímavom papyruse, ktorý vydal a preložil pán Maspero pod názvom Le Rituel de l'Embaumement. ...
 Všetko, čo sa dalo pre zachovanie tela urobiť, bolo teraz hotové a každý jeho úd bol navždy chránený slovami moci, ktoré menili pominuteľné látky na nepominuteľné; keď naň upevnili posledný obal z purpurového alebo bieleho plátna, telo bolo pripravené do hrobky.
 [ Egyptian Magic, E. A. Wallis Budge ]
 
@@ -473,7 +473,7 @@ Orkovia, dvojnožci podobní človeku, sú príbuzní goblinov, no oveľa väč�
 [ Het Boek van de Regels; Het Oog des Meesters ]
 
 = owlbear
-Sovomedvede sú zrejme krížencami, ktoré stvoril šialený čarodejník; vzhľadom na smrteľnú povahu tohto výtvoru je celkom pravdepodobné, že ten čarodejník už nežije. Ako už naznačuje meno, sovomedveď je kríženec obrovskej sovy a medveďa. Telo mu pokrýva srsť aj perie.
+Sovomedvede sú zrejme krížencami, ktoré stvoril šialený čarodejník; a keďže je to výtvor smrteľne nebezpečný, ten čarodejník už najskôr nežije. Ako už naznačuje meno, sovomedveď je kríženec obrovskej sovy a medveďa. Telo mu pokrýva srsť aj perie.
 
 = pick*ax*
 : krompáče
@@ -599,7 +599,7 @@ Sokoban vytvoril roku 1982 Hirojuki Imabajaši a vydala ho firma Thinking Rabbit
 
 = *soldier
 : vojaci, seržant, poručík, kapitán
-Yendorskí vojaci sú dobre vycvičení vo vojnovom umení, mnohých cvičil sám Čarodejník. Niektorí hovoria, že vojaci sú prieskumníci, ktorí mali tú smolu, že ich zajali a začarovali Čarodejníkovým kúzlom. Tí, čo stretnutie s vojakmi prežili, hovoria, že chodia spolu v čatách a sú to zúriví bojovníci. Pre váhu bojovej výstroje im však človek zvyčajne ujde, a urobiť to sa pokladá za múdre.
+Yendorskí vojaci sú dobre vycvičení vo vojnovom umení, mnohých cvičil sám Čarodejník. Niektorí hovoria, že vojaci sú prieskumníci, ktorí mali tú smolu, že ich zajali a začarovali Čarodejníkovým kúzlom. Tí, čo stretnutie s vojakmi prežili, hovoria, že chodia spolu v čatách a sú to zúriví bojovníci. Pre váhu bojovej výstroje im však človek zvyčajne ujde, čo sa aj pokladá za najmúdrejšie.
 
 = *spellbook*
 : kniha, kniha *, knihy kúziel, kúzelná kniha
@@ -659,7 +659,7 @@ Stúpal hore – najprv veľmi rýchlo, potom pomalšie, potom, o chvíľku, eš
 
 = trap*door
 : padacie dvere, padacie dvierka
-Poznal som svojho Erika príliš dobre, aby som sa po skoku do jeho domu cítil dobre. Vedel som, čo urobil z istého paláca v Mazandaráne. Z najpoctivejšej stavby, akú si možno predstaviť, čoskoro spravil dom samého diabla, kde človek nemohol povedať slovo, aby ho niekto nezačul alebo aby ho neopakovala ozvena. Svojimi padacími dverami mala tá obluda na svedomí nekonečné tragédie všetkého druhu.
+Poznal som svojho Erika príliš dobre, aby som sa po skoku do jeho domu cítil bezpečne. Vedel som, čo urobil z istého paláca v Mazandaráne. Z najpoctivejšej stavby, akú si možno predstaviť, čoskoro spravil dom samého diabla, kde človek nemohol povedať slovo, aby ho niekto nezačul alebo aby ho neopakovala ozvena. Svojimi padacími dverami mala tá obluda na svedomí nekonečné tragédie všetkého druhu.
 [ Fantóm opery, Gaston Leroux ]
 
 = tree
@@ -687,7 +687,7 @@ Odseknutá ruka trola bežala po prstoch ako obrovský zelený pavúk. Po hrboľ
 
 = *unicorn
 : jednorožec, jednorožce, roh jednorožca
-Ľudia odjakživa hľadali nepolapiteľného jednorožca, lebo jediný zatočený roh, ktorý mu vyčnieva z čela, pokladali za mocný talizman. Hovorilo sa, že stačí, aby jednorožec ponoril hrot rohu do kalnej mláky, a voda sa vyčistí. Ľudia tiež verili, že piť z tohto rohu chráni pred každou chorobou a že roh rozomletý na prášok je protijedom na všetky jedy. Ešte pred necelými 200 rokmi sa vo Francúzsku používal roh jednorožca pri obrade, ktorým sa skúšalo, či nie je kráľovské jedlo otrávené.
+Ľudia odjakživa hľadali nepolapiteľného jednorožca, lebo jediný zatočený roh, ktorý mu vyčnieva z čela, pokladali za mocný talizman. Hovorilo sa, že stačí, aby jednorožec ponoril hrot rohu do kalnej mláky, a voda sa vyčistí. Ľudia tiež verili, že kto pije z tohto rohu, toho neskolí nijaká choroba, a že roh rozomletý na prášok je protijedom na všetky jedy. Ešte pred necelými 200 rokmi sa vo Francúzsku používal roh jednorožca pri obrade, ktorým sa skúšalo, či nie je kráľovské jedlo otrávené.
 
 Hoci je jednorožec veľký len ako malý kôň, je to veľmi divá šelma a jediným bodnutím rohu dokáže zabiť slona. Tohto samotára je ťažké chytiť aj preto, že je veľmi rýchly. Skrotiť a chytiť ho však vie panna. Pri pohľade na ňu zjemnie, nechá sa prilákať a položí jej hlavu do lona, a v tejto krotkej nálade ho panna môže priviazať zlatým povrazom.
 [ Mythical Beasts, Deirdre Headonová (The Leprechaun Library) ]
@@ -841,7 +841,7 @@ Anu bol babylonský boh nebies, vládca severnej hviezdy. Bol najstarší z baby
 
 = ape
 : ľudoopi
-Najvyššie vyvinuté spomedzi všetkých primátov, ako ukazujú všetky ich anatomické znaky a najmä vývin mozgu. Ľudoopi žijú na stromoch i na zemi a predné končatiny majú vyvinuté oveľa lepšie než zadné. Chvost úplne chýba. Rastú pomaly a pohlavne dospievajú v dosť pokročilom veku.
+Najvyššie vyvinuté primáty, čo dokazujú všetky ich anatomické znaky a najmä vývin mozgu. Ľudoopi žijú na stromoch i na zemi a predné končatiny majú vyvinuté oveľa lepšie než zadné. Chvost úplne chýba. Rastú pomaly a pohlavne dospievajú v dosť pokročilom veku.
 [ A Field Guide to the Larger Mammals of Africa, Dorst ]
 
 Gorilí samec Aldo mal plán. Bol to dobrý plán. Bol správny. Vedel to. Mľaskal od nedočkavosti, keď naň myslel. Áno. Opice majú byť silné. Opice majú byť pánmi. Opice majú byť hrdé. Pod krokmi opíc sa má triasť zem. Opice majú zemi _vládnuť_.
@@ -884,7 +884,7 @@ Okolo pása mala ovinutý opasok zo skrúteného vrkoča hodvábnych zlatých ni
 Zdvihla obočie. „Mal by si to vedieť, drahý krstný syn. Vieš, že nemôžem povedať nič, čo nie je pravda. Po našom poslednom stretnutí som sa do ríše víl vrátila s veľkou mocou a narušila som životne dôležité rovnováhy. Tie bolo treba napraviť a tvoj dlh bol prostriedkom, ktorý si kráľovná zvolila.“
 Chvíľu som sa na ňu mračil. „Vrátila si sa s veľkou mocou.“ Zrak mi padol na nôž pri jej páse. „To, čo ti dali upíri?“
 Zľahka položila prsty na rukoväť. „Neznevažuj ho. Tento athame nie je ich dielom. A bol to skôr obchod než dar.“
-„Amoracchius a táto vec hrajú tú istú ligu?“ Prehltol som. Moja vília krstná mama bola dosť nebezpečná aj bez poriadneho čarovného artefaktu.
+„Amoracchius a táto vec hrajú v tej istej lige?“ Prehltol som. Moja vília krstná mama bola dosť nebezpečná aj bez poriadneho čarovného artefaktu.
 [ Summer Knight, Jim Butcher ]
 
 = athen*
@@ -904,7 +904,7 @@ Milý starý pán sa na ňu veselo usmial a podobal sa na profesora viac než ke
 
 = b*lzebub
 : belzebub
-„Pán múch“ je preklad hebrejského Ba'alzevuv (po grécky Beelzebub). Podľa niektorých je to zlý preklad zle prepísaného slova, ktorý nám dal toto štipľavé a výrečné meno Diabla, diabla, ktorého meno napovedá, že sa oddal rozkladu, ničeniu, demoralizácii, hystérii a panike...
+„Pán múch“ je preklad hebrejského Ba'alzevuv (po grécky Beelzebub). Podľa niektorých je to zlý preklad zle prepísaného slova, ktorý nám dal toto štipľavé a výrečné meno Diabla. To napovedá, že sa oddal rozkladu, ničeniu, demoralizácii, hystérii a panike...
 [ Poznámky k _Pánovi múch_, E. L. Epstein ]
 
 = balrog
@@ -1043,7 +1043,7 @@ Bugbeari sú príbuzní goblinov, bývajú však väčší a chlpatejší. Sú t
 
 = bullwhip
 : bič
-„Dobre,“ povedal a na neuverenie sa na mňa usmial, úškrnom ako kolieskom zhnitého syra. „Čím ťa tvoj pán bil? Bičom?“
+„Dobre,“ povedal a na moje počudovanie sa usmial. Ten úškrn vyzeral ako koliesko zhnitého syra. „Čím ťa tvoj pán bil? Bičom?“
 [ Melusine, Sarah Monetteová ]
 
 = *camaxtli
@@ -1057,7 +1057,7 @@ Sídlo Artušovej moci v stredovekých románoch. Pôvod mena nie je známy; ozn
 
 = candy bar
 : čokoláda, tyčinka
-Len raz do roka, na narodeniny, ochutnal Charlie Bucket kúsok čokolády. Celá rodina si na túto vzácnu príležitosť šetrila, a keď prišiel ten veľký deň, Charlie vždy dostal jednu malú čokoládu, ktorú mohol zjesť celú sám. A vždy, keď ju v tie nádherné narodeninové rána dostal, starostlivo ju uložil do drevenej škatuľky, ktorú mal, a opatroval ju, akoby bola zo zlata; a niekoľko ďalších dní si dovolil iba pozerať sa na ňu, no nikdy sa jej nedotknúť. A potom, keď to už nemohol vydržať, odlúpol v jednom rohu maličký kúsok obalu, aby vykukol maličký kúsok čokolády, a maličko si odhryzol – akurát toľko, aby sa mu tá krásna sladká chuť pomaly rozliala po jazyku. Na druhý deň si odhryzol ďalší maličký kúsok a tak ďalej, a tak ďalej. A takto Charliemu narodeninová čokoláda za desať centov vydržala viac než mesiac.
+Len raz do roka, na narodeniny, ochutnal Charlie Bucket kúsok čokolády. Celá rodina si na túto vzácnu príležitosť šetrila, a keď prišiel ten veľký deň, Charlie vždy dostal jednu malú čokoládu, ktorú mohol zjesť celú sám. A vždy, keď ju v tie nádherné narodeninové rána dostal, starostlivo ju uložil do drevenej škatuľky, ktorú mal, a opatroval ju, akoby bola zo zlata; a niekoľko ďalších dní sa na ňu iba pozeral a ani sa jej nedotkol. A potom, keď to už nemohol vydržať, odlúpol v jednom rohu maličký kúsok obalu, aby vykukol maličký kúsok čokolády, a maličko si odhryzol – akurát toľko, aby sa mu tá krásna sladká chuť pomaly rozliala po jazyku. Na druhý deň si odhryzol ďalší maličký kúsok a tak ďalej, a tak ďalej. A takto Charliemu narodeninová čokoláda za desať centov vydržala viac než mesiac.
 [ Charlie a továreň na čokoládu, Roald Dahl ]
 
 = s*d*g*r* cat
@@ -1101,7 +1101,7 @@ Kerberos (po latinsky Cerberus) bol trojhlavý pes, ktorý strážil bránu do p
 : chameleón
 Na hnedom kameni sedela malá jašterička. Keď po chodníku prichádzali ľudia, cítila sa ohrozená a premenila sa na žihadlového chrobáka, potom na smradľavca a potom na ohnivú salamandru.
 Bink sa usmial. Tie premeny neboli skutočné. Chameleón na seba vzal podobu protivných malých príšer, no nie ich podstatu. Nevedel bodnúť, smrdieť ani páliť. Svojím čarom len napodobňoval tvory, ktoré boli naozaj nebezpečné.
-No keď sa premenil na baziliška, zazrel naňho tak zúrivo, že Binka veselosť prešla. Keby ho tá zloba mohla zasiahnuť, bol by hroznou smrťou mŕtvy.
+No keď sa premenil na baziliška, zazrel naňho tak zúrivo, že Binka veselosť prešla. Keby ho tá zloba mohla zasiahnuť, zomrel by hroznou smrťou.
 [ A Spell for Chameleon, Piers Anthony ]
 
 = charo*n
@@ -1128,7 +1128,7 @@ Bledožltá odroda kryštalického kremeňa podobná topásu.
 
 = clay golem
 Bola teplá jarná noc, keď na dvere zabúchala päsť tak silno, že sa ohli pánty.
-Dvere otvoril muž a vykukol na ulicu. Od rieky sa valila hmla a noc bola zamračená. Rovnako dobre sa mohol pokúšať vidieť cez biely zamat.
+Dvere otvoril muž a vykukol na ulicu. Od rieky sa valila hmla a noc bola zamračená. Rovnako dobre sa mohol pozerať cez biely zamat.
 Neskôr si však pomyslel, že tam vonku, tesne za svetlom vytekajúcim na cestu, boli akési postavy. Veľa postáv, ktoré ho pozorne sledovali. Zdalo sa mu, že tam možno boli celkom slabé svetielka...
 Postavu priamo pred ním si však nebolo možné pomýliť. Bola veľká, tmavočervená a vyzerala ako panák, ktorého vymodelovalo dieťa z hliny. Oči mala ako dva žeravé uhlíky.
 [ Hlinené nohy, Terry Pratchett ]
@@ -1164,7 +1164,7 @@ Darzi so ženou sa len prikrčili v hniezde a neodpovedali, lebo z hustej trávy
 
 = conical hat
 : kužeľovitý klobúk, špicatý klobúk
-Pred špicatým klobúkom sa však nedalo ujsť. Na špicatom klobúku nebolo nič čarovné okrem toho, že hovoril, že žena pod ním je bosorka. Špicatý klobúk ľudia brali na vedomie.
+Pred špicatým klobúkom sa však nedalo ujsť. Na špicatom klobúku nebolo nič čarovné, iba každému hovoril, že žena pod ním je bosorka. A špicatý klobúk ľudia brali vážne.
 [ Wintersmith, Terry Pratchett ]
 
 = cope
@@ -1289,7 +1289,7 @@ Svorka snehobielych prízračných psov s červenými ušami, ktoré sa niekedy 
 
 = dark one
 : temný pán, temný
-... No vládol skôr silou a strachom, ak len boli na niečo dobré; a tí, čo videli, ako sa jeho tieň šíri svetom, volali ho Temný pán a dali mu meno Nepriateľ; a znova zhromaždil pod svoju vládu všetky zlé stvorenia z čias Morgotha, ktoré ešte ostali na zemi alebo pod ňou, a orkovia ho poslúchali a množili sa ako muchy. Tak sa začali Čierne roky ...
+... No radšej vládol silou a strachom, kde sa to len dalo; a tí, čo videli, ako sa jeho tieň šíri svetom, volali ho Temný pán a dali mu meno Nepriateľ; a znova zhromaždil pod svoju vládu všetky zlé stvorenia z čias Morgotha, ktoré ešte ostali na zemi alebo pod ňou, a orkovia ho poslúchali a množili sa ako muchy. Tak sa začali Čierne roky ...
 [ Silmarillion, J. R. R. Tolkien ]
 
 = dart*
@@ -1372,7 +1372,7 @@ Džinovia sú duchovia z elementárnej sféry Vzduchu. Tam, medzi seberovnými, 
 
 = *dragon*scale*
 : dračie šupiny, dračí krunier
-Stephen tvrdil a skúsený zbrojár neochotne pripustil, že štít alebo zbroj z dračích šupín, ak by sa vôbec dali vyrobiť, by mali mať oproti akémukoľvek kovovému pancieru či štítu skutočné praktické výhody – gram za gram by taká ochrana bola zrejme oveľa odolnejšia a bezpečnejšia než čokoľvek, čo dokážu ľudskí kováči vyrobiť z ocele.
+Stephen tvrdil a skúsený zbrojár neochotne pripustil, že štít alebo zbroj z dračích šupín, ak by sa vôbec dali vyrobiť, by mali mať oproti akémukoľvek kovovému pancieru či štítu skutočné praktické výhody – pri rovnakej hmotnosti by taká ochrana bola zrejme oveľa odolnejšia a bezpečnejšia než čokoľvek, čo dokážu ľudskí kováči vyrobiť z ocele.
 [ The Last Book of Swords: Shieldbreaker's Story, Fred Saberhagen ]
 
 = dragonbane
@@ -1420,7 +1420,7 @@ Tak sa všetci dali na cestu a jedného krásneho rána tesne pred májom odklus
 [ Hobit, J. R. R. Tolkien ]
 
 = earendil
-V neskorších časoch, keď sa pre Morgothovo víťazstvo elfovia a ľudia odcudzili, ako si to najviac želal, elfský rod, ktorý ešte žil v Stredozemi, slabol a bledol a slnečné svetlo si privlastnili ľudia. Vtedy Quendi blúdili po osamelých miestach veľkých krajín a ostrovov, utiahli sa do svetla mesiaca a hviezd, do lesov a jaskýň, a stali sa tieňmi a spomienkami, okrem tých, čo z času na čas vyplávali na Západ a zmizli zo Stredozeme. No na úsvite rokov boli elfovia a ľudia spojencami a pokladali sa za príbuzných a našli sa ľudia, ktorí si osvojili múdrosť Eldar a stali sa veľkými a udatnými medzi veliteľmi Noldor. A na sláve a kráse elfov i na ich osude mali plný podiel potomkovia elfa a smrteľníka Eärendil a Elwing a ich dieťa Elrond.
+V neskorších časoch, keď sa pre Morgothovo víťazstvo elfovia a ľudia odcudzili, ako si to najviac želal, elfský rod, ktorý ešte žil v Stredozemi, slabol a bledol a slnečné svetlo si privlastnili ľudia. Vtedy Quendi blúdili po osamelých miestach veľkých krajín a ostrovov, utiahli sa do svetla mesiaca a hviezd, do lesov a jaskýň, a stali sa tieňmi a spomienkami, okrem tých, čo z času na čas vyplávali na Západ a zmizli zo Stredozeme. No na úsvite rokov boli elfovia a ľudia spojencami a pokladali sa za príbuzných a našli sa ľudia, ktorí si osvojili múdrosť Eldar a stali sa veľkými a udatnými medzi veliteľmi Noldor. A na sláve a kráse elfov i na ich osude mali plný podiel potomkovia elfov a smrteľníkov, Eärendil a Elwing, a ich dieťa Elrond.
 [ Silmarillion, J. R. R. Tolkien ]
 
 = eel
@@ -1473,7 +1473,7 @@ Na žulovej platni sa tam objavili dve tajomné písmená, napoly zahladené ča
 
 „A.S.,“ zvolal strýko. „Arne Saknussemm! Zase Arne Saknussemm!“
 
-[...] pri pohľade na tie dve písmená, vyryté tam pred tristo rokmi, som ostal stáť celkom ohromený. Nielenže sa na skale dal prečítať podpis učeného alchymistu, ale v ruke som držal dýku, ktorá ho vyryla. Ak som nechcel byť až neslýchane neprajný, nemohol som viac pochybovať, že ten cestovateľ žil a že sa jeho cesta naozaj uskutočnila.
+[...] pri pohľade na tie dve písmená, vyryté tam pred tristo rokmi, som ostal stáť celkom ohromený. Nielenže sa na skale dal prečítať podpis učeného alchymistu, ale v ruke som držal dýku, ktorá ho vyryla. Už iba zo zlej vôle by som mohol pochybovať, že ten cestovateľ žil a že sa jeho cesta naozaj uskutočnila.
 [ Cesta do stredu Zeme, Jules Verne ]
 
 = *epidaurus
@@ -1616,7 +1616,7 @@ Pri každom príchode ich ľudia, ktorých bolo viac, takmer vyhubili. Teraz upl
 Títo veľmi čudní ľudia ovládli umenie vkladať úseky génov z jedného organizmu do druhého, čím u obete zvyčajne vyvolajú okamžité mutácie. Na také ohavnosti vôbec nepotrebujú zložité laboratórium, zrejme im stačí obyčajný dotyk.
 []
 
-„Myslel som si, že celý zmysel genetického inžinierstva je vyhnúť sa náhodnému plytvaniu prírodnej evolúcie a nahradiť ho účinnosťou rozumu,“ ozval sa Miles. Všetky tri hautské ženy sa naňho prekvapene otočili, akoby kvet v črepníku zrazu predniesol kritiku svojho hnojenia. „Teda... tak sa mi zdá,“ dokončil Miles oveľa tichším hlasom.
+„Myslel som si, že genetické inžinierstvo má práve nahradiť náhodné plytvanie prírodnej evolúcie účinnosťou rozumu,“ ozval sa Miles. Všetky tri hautské ženy sa naňho prekvapene otočili, akoby kvet v črepníku zrazu predniesol kritiku svojho hnojenia. „Teda... tak sa mi zdá,“ dokončil Miles oveľa tichším hlasom.
 [ Cetaganda, Lois McMaster Bujoldová ]
 
 = geryon
@@ -1697,7 +1697,7 @@ Vtedy Jack potichučky nadvihol medenú pokrievku, zliezol ako myš a po štyroc
 
 = hawaiian*shirt
 : havajská košeľa
-„Jedna z vecí, ktoré nevie, je jazdiť na koni,“ povedal. Potom stuhol, akoby ho nejaká spomienka ovalila vrecom piesku, zjajkol od hrôzy a vrútil sa do šera. Keď sa vrátil, cez plece mu ochabnuto visela bytosť menom Twoflower. Bola malá a chudá a oblečená veľmi čudne do nohavíc po kolená a košele, v ktorej sa farby bili tak prudko a krikľavo, že to Lasicov vyberavý zrak urážalo aj v pološere.
+„Okrem iného nevie ani jazdiť na koni,“ povedal. Potom stuhol, akoby ho nejaká spomienka ovalila vrecom piesku, zjajkol od hrôzy a vrútil sa do šera. Keď sa vrátil, cez plece mu ochabnuto visela bytosť menom Twoflower. Bola malá a chudá a oblečená veľmi čudne do nohavíc po kolená a košele, v ktorej sa farby bili tak prudko a krikľavo, že to Lasicov vyberavý zrak urážalo aj v pološere.
 [ Farba mágie, Terry Pratchett ]
 
 = healer
@@ -1908,7 +1908,7 @@ Ištar (hviezda nebies) je mezopotámska bohyňa plodnosti a vojny. Zvyčajne ju
 [ Encyclopedia of Gods, Michael Jordan ]
 
 = issek
-Issek od Džbána, ktorému sa Fafhrd rozhodol slúžiť, bol kedysi jedným z najnižších a najmenej úspešných bohov, ba skôr bôžikov v Lankhmare. Žil tam asi trinásť rokov a za ten čas sa po Ulici bohov posunul len o dva bloky vyššie a teraz bol znova dolu, pripravený na zabudnutie. Netreba si ho mýliť s Issekom Bezrukým, Issekom Spálených nôh, Issekom Stiahnutým z kože ani s iným z početných a pestro zmrzačených božstiev toho mena. Jeho neobľúbenosť vlastne možno čiastočne spôsobilo to, že spôsob jeho smrti – natiahnutie na škripec – sa nepokladal za zvlášť efektný. ... No keď sa Fafhrd stal jeho akolytom, veci sa akosi začali meniť.
+Issek od Džbána, ktorému sa Fafhrd rozhodol slúžiť, bol kedysi jedným z najnižších a najmenej úspešných bohov, ba skôr bôžikov v Lankhmare. Žil tam asi trinásť rokov a za ten čas sa po Ulici bohov posunul len o dva bloky vyššie a teraz bol znova dolu, pripravený na zabudnutie. Netreba si ho mýliť s Issekom Bezrukým, Issekom Spálených nôh, Issekom Stiahnutým z kože ani s iným z početných a pestro zmrzačených božstiev toho mena. Obľúbený nebol možno aj preto, že jeho smrť – natiahnutie na škripec – sa nepokladala za zvlášť efektnú. ... No keď sa Fafhrd stal jeho akolytom, veci sa akosi začali meniť.
 [ Meče v hmle, Fritz Leiber ]
 
 = izchak
@@ -2006,13 +2006,13 @@ A po týchto slovách pán vstal a odišiel za arcibiskupom, aby mu oznámil, č
 
 = knife
 : nôž, nože, vyskakovací nôž, vreckový nôž
-Svetobežník na ich tvárach možno postrehol výraz pochybnosti, a tak sa ďalej držal svojich dobrodružstiev.
+Svetobežník im azda vyčítal z tvárí pochybnosti, a tak pokračoval v rozprávaní o svojich dobrodružstvách.
 
 – A videl som, ako v Terste jeden Talian zabil človeka. Nôž do chrbta. Taký nôž ako tento.
 
 Pri tých slovách vytiahol nebezpečne vyzerajúci zatvárací nôž, ktorý sa k nemu celkom hodil, a držal ho pripravený na úder.
 
-– V bordeli to bolo, išlo o podraz medzi dvoma pašerákmi. Chlap sa schoval za dvere a prišiel mu odzadu. Takto. Priprav sa na stretnutie s Bohom, vraví. Šup! Vošlo mu to do chrbta až po rukoväť.
+– V bordeli to bolo, išlo o podraz medzi dvoma pašerákmi. Chlap sa schoval za dvere a skočil naňho odzadu. Takto. Priprav sa na stretnutie s Bohom, vraví. Šup! Vošlo mu to do chrbta až po rukoväť.
 [ Ulysses, James Joyce ]
 
 = knight
@@ -2031,7 +2031,7 @@ Pri tých slovách vytiahol nebezpečne vyzerajúci zatvárací nôž, ktorý sa
 : policajt, policajti, popletení policajti, gumová hadica
 Popletení policajti sú skvelý nápad. Vziať hŕbu neschopných strážnikov a znova a znova ich predvádzať v sérii bujaro smiešnych telesných trestov, to má úspech rovnako na bidielku ako v drahých lóžach. Ľudia policajtov neznášajú. Neznášajú ich aj tí, čo s nimi nikdy nemali nič do činenia. Pravdaže, spoliehame sa, že udržia poriadok a ochránia nás, keď ochranu potrebujeme, a milujeme ich v televíznych seriáloch, kde majú nervy z ocele a srdce zo zlata, no vo všeobecnosti ich ako národ kolektívne neznášame. Priveľmi sa podobajú na riaditeľov škôl. Veľmi radi vidíme, ako im padajú nohavice, a s tortou na tvári im to pristane. Popletení policajti sa objavia – a sú za to potrestaní, vrážajú do seba, padajú a znášajú jedno poníženie za druhým. To je čistý filmový pôžitok.
 
-Policajti sú predvedení veľmi zručne. Komická originalita a načasovanie jedinej ich naháňačky si žiada predstavivosť, aby si ju niekto vymyslel, talent, aby ju uskutočnil, porozumenie filmu a, samozrejme, holú odvahu, aby ju zahral. Policajti sú šialenci vydávaní za nešikovníkov, a sú to šialenci, ktorí sa rútia v moderných strojoch. A čo viac, stroje, ktoré vo svojich výstupoch riadili, boli celkom nové a bežný divák s nimi ešte nemal skúsenosť. (V začiatkoch automobilizmu sa písalo, že v celom Kansas City boli prihlásené iba dve autá a že sa zrazili. Je v tom poézia aj filozofia, no najmä humor. Sennett ten humor pochopil.)
+Policajti sú predvedení veľmi zručne. Vymyslieť čo i len jednu takú originálnu a dobre načasovanú naháňačku si žiada predstavivosť, nakrútiť ju talent a porozumenie filmu a zahrať ju, samozrejme, holú odvahu. Policajti sú šialenci vydávaní za nešikovníkov, a sú to šialenci, ktorí sa rútia v moderných strojoch. A čo viac, stroje, ktoré vo svojich výstupoch riadili, boli celkom nové a bežný divák s nimi ešte nemal skúsenosť. (V začiatkoch automobilizmu sa písalo, že v celom Kansas City boli prihlásené iba dve autá a že sa zrazili. Je v tom poézia aj filozofia, no najmä humor. Sennett ten humor pochopil.)
 [ Silent Stars, Jeanine Basingerová ]
 
 = kos
@@ -2079,7 +2079,7 @@ Tvári sa ako ozdobný bezpečnostný kahan, no v skutočnosti je na batérie. N
 
 = lava
 : láva
-Stojíš na okraji, odkiaľ sa ti naskytá úchvatný pohľad. Hlboko pod tebou je činná sopka, z ktorej sa valia veľké prívaly roztavenej lávy a padajú späť do hlbín. Žeravá skala napĺňa jaskyňu do najvzdialenejších kútov krvavočervenou žiarou a všetkému dáva strašidelný, príšerný vzhľad. Vzduch je plný mihotavých iskier popola a ťažkého zápachu síry. Steny sú na dotyk horúce a hrmenie sopky prehlušuje všetky ostatné zvuky. V zubatom strope vysoko nad hlavou je zasadené nespočetné množstvo pokrútených útvarov z čistého bieleho alabastru, ktoré rozptyľujú kalné svetlo do zlovestných prízrakov na stenách. Na jednej strane je hlboká roklina, plná bizarného chaosu zmučenej skaly, ktorú akoby vytvoril sám diabol. Z hlbín sopky sa rúti nesmierna ohnivá rieka, prepaľuje sa roklinou a ďaleko naľavo od teba padá do bezodnej priepasti. Napravo z pustého ostrova uprostred sírového jazera, ktoré zlovestne bublá, nepretržite vyviera obrovský gejzír pľuzgierujúcej pary. Celkom vpravo stena planie vlastnou žiarou, ktorá už beztak pekelnému výjavu pridáva ďalšiu nádheru pekla. Na juh vedie tmavá, zlovestná chodba.
+Stojíš na okraji, odkiaľ sa ti naskytá úchvatný pohľad. Hlboko pod tebou je činná sopka, z ktorej sa valia veľké prívaly roztavenej lávy a padajú späť do hlbín. Žeravá skala napĺňa jaskyňu do najvzdialenejších kútov krvavočervenou žiarou a všetkému dáva strašidelný, príšerný vzhľad. Vzduch je plný mihotavých iskier popola a ťažkého zápachu síry. Steny sú na dotyk horúce a hrmenie sopky prehlušuje všetky ostatné zvuky. V zubatom strope vysoko nad hlavou je zasadené nespočetné množstvo pokrútených útvarov z čistého bieleho alabastru, ktoré rozptyľujú kalné svetlo do zlovestných prízrakov na stenách. Na jednej strane je hlboká roklina, plná bizarného chaosu zmučenej skaly, ktorú akoby vytvoril sám diabol. Z hlbín sopky sa rúti nesmierna ohnivá rieka, prepaľuje sa roklinou a ďaleko naľavo od teba padá do bezodnej priepasti. Napravo z pustého ostrova uprostred sírového jazera, ktoré zlovestne bublá, nepretržite vyviera obrovský gejzír horúcej pary. Celkom vpravo stena planie vlastnou žiarou, ktorá už beztak pekelnému výjavu pridáva ďalšiu nádheru pekla. Na juh vedie tmavá, zlovestná chodba.
 [ Adventure, Will Crowther a Don Woods ]
 
 = leash
@@ -2228,9 +2228,9 @@ Boh vojny a jeden z najvýznamnejších a najuctievanejších bohov. V najstarš
 Schádzal po schodoch a za ním niekoľko vrahov. Keď stál priamo pred Ymorom, povedal: „Prišiel som po turistu.“ ...
 „Ešte krok a odídeš odtiaľto s menším počtom očí, než s akým si prišiel,“ povedal majster zlodejov. „Tak si sadni, Zlorf, daj si niečo a porozprávajme sa rozumne. _Myslel_ som si, že máme dohodu. Ty nekradneš – ja nezabíjam. Teda nie za peniaze,“ dodal po chvíli.
 Zlorf prijal ponúknuté pivo.
-„No a?“ povedal. „Zabijem ho. A potom ho okradneš. Je to ten tamten, čo tak smiešne vyzerá?“
+„No a?“ povedal. „Zabijem ho. A potom ho okradneš. Je to tamten, čo tak smiešne vyzerá?“
 „Áno.“
-Zlorf sa zahľadel na Twoflowera, ktorý sa naňho usmial. Pokrčil plecami. Málokedy strácal čas premýšľaním, prečo ľudia chcú iných ľudí mŕtvych. Bolo to jednoducho živobytie.
+Zlorf sa zahľadel na Twoflowera, ktorý sa naňho usmial. Pokrčil plecami. Málokedy strácal čas premýšľaním, prečo si ľudia navzájom želajú smrť. Jednoducho ho to živilo.
 „Kto je tvoj klient, smiem vedieť?“ povedal Ymor.
 Zlorf zdvihol ruku. „Prosím ťa!“ ohradil sa. „Profesionálna etika.“
 [ Farba mágie, Terry Pratchett ]
@@ -2299,7 +2299,7 @@ _Mithril_! Túžili po ňom všetci. Dal sa kuť ako meď a leštiť ako sklo; a
 Táto prilba dôvtipu má všetky bežné vlastnosti prilby dôvtipu, no každého, kto ju nosí, dokáže navyše chrániť pred ohňom. Ak ju niekto vzýva, posilní mu čarovnú energiu, takže môže čarovať viac.
 
 = mjollnir
-Mjölnir je nezničiteľné vojnové kladivo, ktoré ukovali trpaslíci Eitri a Brokk, keď ich Loki vyzval. Má dve čarovné vlastnosti: po hode sa vždy vrátilo do Thorovej ruky a dalo sa zmenšiť tak, že sa mu zmestilo pod košeľu. Jeho jedinou chybou je krátka rukoväť. Ostatní bohovia vyhlásili Mjölnir za víťaza súťaže, lebo zo všetkých vytvorených pokladov jedine ono ich dokázalo chrániť pred obrami. Ako sa povesti o Mjölnire rozrastali, kladivo nadobúdalo vlastnosť „vigja“ čiže posvätnosť. Thor ním posväcoval narodenia a svadby a dokonca ním kriesil svoje kozly. V severských mýtoch Mjölnir predstavuje Thorovu vládu nad celým kolobehom života – nad plodnosťou, zrodením, skazou a zmŕtvychvstaním.
+Mjölnir je nezničiteľné vojnové kladivo, ktoré ukovali trpaslíci Eitri a Brokk, keď ich Loki vyzval. Má dve čarovné vlastnosti: po hode sa vždy vrátilo do Thorovej ruky a dalo sa zmenšiť tak, že sa mu zmestilo pod košeľu. Jeho jedinou chybou je krátka rukoväť. Ostatní bohovia vyhlásili Mjölnir za víťaza súťaže, lebo zo všetkých vytvorených pokladov ich jedine toto kladivo dokázalo chrániť pred obrami. Ako sa povesti o Mjölnire rozrastali, kladivo nadobúdalo vlastnosť „vigja“ čiže posvätnosť. Thor ním posväcoval narodenia a svadby a dokonca ním kriesil svoje kozly. V severských mýtoch Mjölnir predstavuje Thorovu vládu nad celým kolobehom života – nad plodnosťou, zrodením, skazou a zmŕtvychvstaním.
 
 = mog
 Mog je známy ako pavúčí boh. Podobá sa štvornohému pavúkovi s peknou, hoci nie celkom ľudskou tvárou.
@@ -2330,7 +2330,7 @@ Pri večeri sedel I-siou pred stolom plným jedla, no namiesto toho, aby si ho v
 
 = monkey
 : opice
-„Počúvaj, človečie mláďa,“ povedal medveď a hlas mu hučal ako hrom za horúcej noci. „Naučil som ťa celý zákon džungle pre všetky národy džungle – okrem opičieho ľudu, čo žije na stromoch. Opice nemajú zákon. Sú to vyvrheli. Nemajú vlastnú reč, používajú len kradnuté slová, ktoré začujú, keď načúvajú, vykúkajú a čakajú hore v konároch. Ich cesta nie je naša cesta. Nemajú vodcov. Nemajú pamäť. Chvastajú sa, tárajú a tvária sa, že sú veľký národ, ktorý ide v džungli vykonať veľké skutky, no spadne orech, obrátia myseľ na smiech a všetko je zabudnuté. My z džungle s nimi nič nemáme. Nepijeme, kde pijú opice; nechodíme, kam chodia opice; nelovíme, kde lovia; neumierame, kde umierajú...“
+„Počúvaj, človečie mláďa,“ povedal medveď a hlas mu hučal ako hrom za horúcej noci. „Naučil som ťa celý zákon džungle pre všetky národy džungle – okrem opičieho ľudu, čo žije na stromoch. Opice nemajú zákon. Sú to vyvrheli. Nemajú vlastnú reč, používajú len kradnuté slová, ktoré začujú, keď načúvajú, vykúkajú a čakajú hore v konároch. Ich cesta nie je naša cesta. Nemajú vodcov. Nemajú pamäť. Chvastajú sa, tárajú a tvária sa, že sú veľký národ, ktorý ide v džungli vykonať veľké skutky, no stačí, aby spadol orech, dajú sa do smiechu a všetko je zabudnuté. My z džungle s nimi nič nemáme. Nepijeme, kde pijú opice; nechodíme, kam chodia opice; nelovíme, kde lovia; neumierame, kde umierajú...“
 [ Kniha džunglí, Rudyard Kipling ]
 
 = morning star
@@ -2346,7 +2346,7 @@ Názov „ranná hviezda“ sa často nesprávne dáva bojovému cepu, podobnej 
 
 = mummy wrapping
 : ovínadlo múmie, obväzy múmie
-Pred spodnou časťou tváre si držal bielu látku – bol to obrúsok, ktorý si priniesol so sebou –, takže ústa a čeľuste mal celkom zakryté, a preto hovoril tlmeným hlasom. No to nebolo to, čo pani Hallovú vyľakalo. Bolo to to, že celé čelo nad modrými okuliarmi mu zakrýval biely obväz a ďalší mal cez uši, takže z tváre nebolo vidieť ani kúsok okrem ružového špicatého nosa. Bol jasný, ružový a lesklý, presne ako predtým. Na sebe mal tmavohnedý zamatový kabát s vysokým čiernym golierom podšitým plátnom, vyhrnutým okolo krku. Husté čierne vlasy, ktoré unikali spod skrížených obväzov a pomedzi ne, trčali v čudných chvostíkoch a rožkoch a dávali mu ten najzvláštnejší zjav, aký si možno predstaviť.
+Pred spodnou časťou tváre si držal bielu látku – bol to obrúsok, ktorý si priniesol so sebou –, takže ústa a čeľuste mal celkom zakryté, a preto hovoril tlmeným hlasom. Pani Hallovú však vyľakalo niečo iné: celé čelo nad modrými okuliarmi mu zakrýval biely obväz a ďalší mal cez uši, takže z tváre nebolo vidieť ani kúsok okrem ružového špicatého nosa. Bol jasný, ružový a lesklý, presne ako predtým. Na sebe mal tmavohnedý zamatový kabát s vysokým čiernym golierom podšitým plátnom, vyhrnutým okolo krku. Husté čierne vlasy, ktoré unikali spod skrížených obväzov a pomedzi ne, trčali v čudných chvostíkoch a rožkoch a dávali mu ten najzvláštnejší zjav, aký si možno predstaviť.
 [ Neviditeľný, H. G. Wells ]
 
 = *naga*
@@ -2471,14 +2471,14 @@ Niektorí hráči, ktorí papier podvedome vnímajú ako slabý alebo ako znak k
 [ The Official Rock Paper Scissors Strategy Guide, Douglas a Graham Walkerovci ]
 
 = pelias
-Conan ostro vykríkol, cúvol a odstrčil svojho spoločníka dozadu. Pred nimi sa vztýčila veľká, trblietavá biela postava Sathu s prastarou nenávisťou v očiach. Conan sa napol na jediný šialený berserkerský útok – vraziť horiacu fakľu do tej diabolskej tváre a vložiť život do trhajúceho úderu mečom. No had sa naňho nepozeral. Zazeral mu ponad plece na muža menom Pelias, ktorý tam stál so založenými rukami a usmieval sa. A vo veľkých chladných žltých očiach nenávisť pomaly vyhasla v záblesku číreho strachu – bol to jediný raz, čo Conan videl v očiach plaza taký výraz. So zavírením, ako keď zaduje silný vietor, bol veľký had preč.
+Conan ostro vykríkol, cúvol a odstrčil svojho spoločníka dozadu. Pred nimi sa vztýčila veľká, trblietavá biela postava Sathu s prastarou nenávisťou v očiach. Conan sa napol na jediný šialený berserkerský útok – vraziť horiacu fakľu do tej diabolskej tváre a vložiť život do trhajúceho úderu mečom. No had sa naňho nepozeral. Zazeral mu ponad plece na muža menom Pelias, ktorý tam stál so založenými rukami a usmieval sa. A vo veľkých chladných žltých očiach nenávisť pomaly vyhasla v záblesku číreho strachu – bol to jediný raz, čo Conan videl v očiach plaza taký výraz. Vzduch sa zavíril, akoby zadul silný vietor, a veľký had bol preč.
 „Čo videl, že sa tak naľakal?“ spýtal sa Conan a nepokojne pozrel na spoločníka.
 „Šupinatý ľud vidí to, čo smrteľnému oku uniká,“ odpovedal Pelias záhadne. „Ty vidíš moju telesnú podobu, on videl moju nahú dušu.“
 [ Conan uzurpátor, Robert E. Howard a L. Sprague de Camp ]
 
 = piranha
 : pirane
-Žijú v húfoch. Často čakajú, kým korisť príde na plytčinu rieky. Potom veľká skupina piraní zaútočí. Takéto veľké skupiny dokážu zabiť aj veľké zvieratá... Spodné zuby im dokonale zapadajú do medzier medzi hornými a vytvárajú strašný zovretý stisk ako zverák... Pirane priťahuje akékoľvek vírenie vody.
+Žijú v húfoch. Často čakajú, kým korisť príde na plytčinu rieky. Potom veľká skupina piraní zaútočí. Takéto veľké skupiny dokážu zabiť aj veľké zvieratá... Spodné zuby im dokonale zapadajú do medzier medzi hornými, takže zovrú korisť strašnou silou ako zverák... Pirane priťahuje akékoľvek vírenie vody.
 [ http://www.animalsoftherainforest.com ]
 
 = pit fiend
@@ -2524,7 +2524,7 @@ Poseidón, pán morí a otec riek a prameňov, bol syn Krona a Rhey a brat Dia, 
 
 Poseidón sa v mnohom spája s koňmi, a preto je aj ich bohom. Naučil ľudí jazdiť na zvierati, ktoré vymyslel, a ovládať ho a pokladá sa za pôvodcu a ochranné božstvo konských dostihov.
 
-Jeho symbolom je známy trojzubec, kopija s tromi hrotmi, ktorou dokáže rozštiepiť skaly, vyvolať alebo utíšiť búrku a otriasť zemou, čo z neho robí aj boha zemetrasení. Zobrazujú ho ako silného a mocného vládcu, každým cólom kráľa.
+Jeho symbolom je známy trojzubec, kopija s tromi hrotmi, ktorou dokáže rozštiepiť skaly, vyvolať alebo utíšiť búrku a otriasť zemou, čo z neho robí aj boha zemetrasení. Zobrazujú ho ako silného a mocného vládcu, kráľa od hlavy po päty.
 [ The Encyclopaedia of Myths and Legends of All Nations, Herbert Spencer Robinson a Knox Wilson ]
 
 = pray*
@@ -2630,7 +2630,7 @@ Ak bol Gondor, Boromir, pevnou vežou, my sme hrali inú úlohu. Je veľa zlých
 [ Havran, Edgar Allan Poe ]
 
 = ring of invisibility
-„Keď sa pastieri zišli ako zvyčajne, aby kráľovi pripravili mesačnú správu o stave stád, prišiel aj on a mal na ruke tento prsteň. Keď sedel s ostatnými, náhodou pootočil prsteň tak, že kameň sa dostal k nemu na vnútornú stranu dlane; len čo to urobil, zmizol tým, čo sedeli vedľa neho, z očí a rozprávali sa o ňom, akoby odišiel. Čudoval sa, znova siahol na prsteň, otočil kameň von, a keď ho otočil, zasa sa zjavil. Uvažoval o tom a skúšal, či prsteň naozaj má takú moc, a zistil, že keď otočí kameň dnu, je neviditeľný, a keď von, viditeľný. Keď to spozoroval, hneď sa postaral, aby sa dostal medzi poslov ku kráľovi; tam zviedol jeho manželku, s jej pomocou kráľa napadol, zavraždil ho a zmocnil sa vlády.“
+„Keď sa pastieri zišli ako zvyčajne, aby kráľovi pripravili mesačnú správu o stave stád, prišiel aj on a mal na ruke tento prsteň. Keď sedel s ostatnými, náhodou pootočil prsteň kameňom do dlane; vtom zmizol spolusediacim z očí a začali sa o ňom rozprávať, akoby odišiel. Čudoval sa, znova siahol na prsteň, otočil kameň von, a keď ho otočil, zasa sa zjavil. Uvažoval o tom a skúšal, či prsteň naozaj má takú moc, a zistil, že keď otočí kameň dnu, je neviditeľný, a keď von, viditeľný. Keď to spozoroval, hneď sa postaral, aby sa dostal medzi poslov ku kráľovi; tam zviedol jeho manželku, s jej pomocou kráľa napadol, zavraždil ho a zmocnil sa vlády.“
 [ Ústava, Platón ]
 
 = robe
@@ -2653,7 +2653,7 @@ Hryzavý cicavec (rad _Rodentia_), ktorý má v každej čeľusti dva (zriedka �
 
 = rogue
 : zlodej, zlodejka, zlodeji
-Rozumiem tomu remeslu, počujem ho: mať otvorené ucho, rýchle oko a obratnú ruku, to vreckár potrebuje; treba mu aj dobrý nos, aby vyňuchal robotu pre ostatné zmysly. Vidím, že v tomto čase sa nečestnému darí. ... Aj sám princ má za lubom nepravosť, kradne sa preč od otca so závažím na pätách: keby som si aj myslel, že je poctivé oznámiť to kráľovi, neurobil by som to; pokladám za väčšie šelmovstvo zatajiť to; a v tom som svojmu povolaniu verný.
+Rozumiem, viem, o čo ide: otvorené ucho, rýchle oko a obratnú ruku, to vreckár potrebuje; treba mu aj dobrý nos, aby vyňuchal robotu pre ostatné zmysly. Vidím, že v tomto čase sa nečestnému darí. ... Aj sám princ má za lubom nepravosť, kradne sa preč od otca so závažím na pätách: keby som si aj myslel, že je poctivé oznámiť to kráľovi, neurobil by som to; pokladám za väčšie šelmovstvo zatajiť to; a v tom som svojmu povolaniu verný.
 [ Šibal Autolykus, Zimná rozprávka, William Shakespeare ]
 
 = root
@@ -2759,7 +2759,7 @@ Burnsova postava sa stala dosť populárnou. Pri meste Harrison v Britskej Kolum
 
 = scalpel
 : skalpel, skalpely
-Skalpel je veľmi ostrý nôž používaný v chirurgii ... Ak chceme lekársky skalpel vyskúšať holou rukou, už pri dotyku prereže kožu. ... Čepele lekárskych skalpelov sú mierne zahnuté, aby sa nimi dalo tkanivo rezať presnejšie.
+Skalpel je veľmi ostrý nôž používaný v chirurgii ... Kto chce lekársky skalpel vyskúšať holou rukou, poreže sa už pri dotyku. ... Čepele lekárskych skalpelov sú mierne zahnuté, aby sa nimi dalo tkanivo rezať presnejšie.
 [ Wikipédia, slobodná encyklopédia ]
 
 = *sceptre of might
@@ -2900,7 +2900,7 @@ Túto palicu pokladajú za posvätnú všetci liečitelia, lebo má naozaj moc n
 
 Potom si zložil okuliare a každému v šenku sa zatajil dych. Dal si dolu klobúk a prudkým pohybom si trhal bokombrady a obväzy. Chvíľu mu vzdorovali. Šenkom prebehol záblesk hroznej predtuchy. „Preboha!“ povedal ktosi. A vtom povolili.
 
-Bolo to horšie než čokoľvek. Pani Hallová, čo tam stála s otvorenými ústami a bez seba od hrôzy, pri tom pohľade zvrieskla a vrhla sa k dverám. Všetci sa pohli. Čakali jazvy, znetvorenie, hmatateľné hrôzy, no nič! Obväzy a falošné vlasy preleteli chodbou do šenku, až pred nimi akýsi výrastok odskočil. Všetci sa jeden cez druhého rútili dolu schodmi. Lebo muž, ktorý tam stál a vykrikoval akési nesúvislé vysvetlenie, bol po golier kabáta pevná, rozhadzujúca rukami postava, a potom – ničota, vôbec nič viditeľné!
+Bolo to horšie než čokoľvek. Pani Hallová, čo tam stála s otvorenými ústami a bez seba od hrôzy, pri tom pohľade zvrieskla a vrhla sa k dverám. Všetci sa pohli. Čakali jazvy, znetvorenie, hmatateľné hrôzy, no nič! Obväzy a falošné vlasy preleteli chodbou do šenku, až pred nimi akýsi výrastok odskočil. Všetci sa jeden cez druhého rútili dolu schodmi. Lebo muž, ktorý tam stál a vykrikoval akési nesúvislé vysvetlenie, bol po golier kabáta skutočná postava, ktorá rozhadzovala rukami, a nad ním – ničota, vôbec nič viditeľné!
 [ Neviditeľný, H. G. Wells ]
 
 = statue*
@@ -3147,7 +3147,7 @@ Opičí kráľ povedal hroznej príšere: „Si vodný démon, ktorému patrí t
 [ Buddhist Tales for Young and Old, zv. 1 ]
 
 = water troll
-Nebolo to tak, že by bol ten trol _hrozný_. Namiesto hnijúcej príšery s chápadlami, ktorú Mrakoplaš čakal, hľadel na dosť zavalitého, no nie zvlášť škaredého starca, ktorý by na ktorejkoľvek mestskej ulici celkom ľahko prešiel ako normálny, pravda, za predpokladu, že ľudia na tej ulici sú zvyknutí vídať starcov, ktorí sa zrejme skladajú z vody a takmer z ničoho iného. Bolo to, akoby sa oceán rozhodol stvoriť život bez všetkej tej únavnej evolúcie a jednoducho časť seba sformoval do dvojnožca a poslal ho čvachtať hore plážou. Trol mal príjemnú priesvitnú modrú farbu. Ako naňho Mrakoplaš zízal, hruďou sa mu mihol malý húf strieborných rybičiek.
+Ten trol vlastne ani nebol _hrozný_. Namiesto hnijúcej príšery s chápadlami, ktorú Mrakoplaš čakal, hľadel na dosť zavalitého, no nie zvlášť škaredého starca, ktorý by na ktorejkoľvek mestskej ulici celkom ľahko prešiel ako normálny, pravda, za predpokladu, že ľudia na tej ulici sú zvyknutí vídať starcov, ktorí sa zrejme skladajú z vody a takmer z ničoho iného. Bolo to, akoby sa oceán rozhodol stvoriť život bez všetkej tej únavnej evolúcie a jednoducho časť seba sformoval do dvojnožca a poslal ho čvachtať hore plážou. Trol mal príjemnú priesvitnú modrú farbu. Ako naňho Mrakoplaš zízal, hruďou sa mu mihol malý húf strieborných rybičiek.
 [ Farba mágie, Terry Pratchett ]
 
 = *whistle
@@ -3155,7 +3155,7 @@ Nebolo to tak, že by bol ten trol _hrozný_. Namiesto hnijúcej príšery s ch�
 Na píšťalke boli nápisy vpredu aj vzadu. Jeden znel takto:
 
 FLA FUR BIS FLE a druhý: QUIS EST ISTE QUI VENIT
-„Mal by som to rozlúštiť,“ pomyslel si, „no latinčinu mám asi trochu hrdzavú. Keď sa nad tým zamyslím, neverím, že viem čo len slovo píšťalka. Ten dlhý sa zdá dosť jednoduchý. Mal by znamenať: ‚Kto je to, kto prichádza?‘
+„Mal by som to rozlúštiť,“ pomyslel si, „no moja latinčina asi trochu zahrdzavela. Keď sa nad tým zamyslím, neviem ani, ako sa povie píšťalka. Ten dlhý sa zdá dosť jednoduchý. Mal by znamenať: ‚Kto je to, kto prichádza?‘
 
 Nuž, najlepšie to zrejme zistím tak, že naňho zapískam.“
 [ „Ó, zapískaj a ja k tebe prídem, chlapče“, Ghost Stories of an Antiquary, Montague Rhodes James ]
