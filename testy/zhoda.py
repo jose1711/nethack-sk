@@ -1,7 +1,7 @@
 """python3 testy/zhoda.py výstup_vety… - skontroluje rod podmetu a rod hrdinu v príčastiach a zvyšky angličtiny/značiek"""
 import sys,re
 R={'m':'Šakal|Mravčí vojak|Obrovský chrobák|Horský ork|Sovomedveď|Mlok|Goblin|Malý pes|Trpaslík|Homunkulus|Stokový potkan|Lišajník|Dlhý meč|Plášť ochrany|Elixír liečenia|Malý štít|Zvitok svetla|Prútik spánku|Prsteň hladu|Univerzálny kľúč|Luk|Izchak|Odin|Loki|Týr|Ohnivý lúč|Uspávací lúč',
-'f':'Ľudská zombia|Vodná nymfa|Želatínová kocka|Zabijácka včela|Medúza|Elfská dýka|Dýka|Mŕtvola|Konzerva špenátu|Truhlica|Prilba|Čarovná strela|Ohnivá guľa','n':'Mačiatko|Žlté svetlo|Jablko|Kožené brnenie|Vajce|Rúcho'}
+'f':'Ľudská zombie|Vodná nymfa|Želatínová kocka|Zabijácka včela|Medúza|Elfská dýka|Dýka|Mŕtvola|Konzerva špenátu|Truhlica|Prilba|Čarovná strela|Ohnivá guľa','n':'Mačiatko|Žlté svetlo|Jablko|Kožené brnenie|Vajce|Rúcho'}
 rod={n:r for r,s in R.items() for n in s.split('|')}; K={'m':r'(?<![aoi])l','f':'la','n':'lo'}
 P=r'\b([a-zá-ž]*[^\W\d_](?:%s))\b'; N=re.compile('^('+'|'.join(sorted(rod,key=len,reverse=True))+r')\b(.*)')
 NIE={'žiaľ','bol','mal'}; n=0; zle={}

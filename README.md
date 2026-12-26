@@ -1,6 +1,6 @@
 # NetHack po slovensky
 
-Slovenský preklad hry [NetHack](https://www.nethack.org/) so skloňovaním: „3 dýky dopadli na padací poklop“, „Zasiahla si ľudskú zombiu“. Vety sa prispôsobia aj rodu postavy.
+Slovenský preklad hry [NetHack](https://www.nethack.org/) so skloňovaním: „3 dýky dopadli na padací poklop“, „Zasiahla si ľudskú zombie“. Vety sa prispôsobia aj rodu postavy.
 
 > **Preložil to jazykový model.** Všetky texty preložila umelá inteligencia (LLM Claude) a s ňou vznikli aj úpravy kódu. Človek skontroloval len časť prekladu. Automatické kontroly strážia skloňovanie, rody a jednotnosť názvov, no kostrbatú či nevhodnú vetu nezachytia. **Ak nejakú nájdeš, [nahlás ju](../../issues/new/choose).** Opravy cez pull request sú tiež vítané.
 

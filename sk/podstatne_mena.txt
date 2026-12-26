@@ -148,7 +148,7 @@ opica u g=opíc
 sovomedveď zs
 yeti x gs=yetiho ds=yetimu as=yetiho ls=yetim is=yetim pn=yetiovia g=yetiov pd=yetiom pa=yetiov pl=yetioch pi=yetimi c=m
 sasquatch ch pn=sasquatchovia
-zombia x gs=zombie ds=zombii as=zombiu ls=zombii is=zombiou pn=zombie g=zombií pd=zombiám pa=zombie pl=zombiách pi=zombiami c=f
+zombie x gs=zombie ds=zombie as=zombie ls=zombie is=zombie pn=zombie g=zombie pd=zombie pa=zombie pl=zombie pi=zombie c=f   # nesklonné
 ghúl ch pn=ghúli
 kostlivec ch kostlivc
 golem ch pn=golemovia

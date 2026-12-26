@@ -27,7 +27,9 @@ if [ -d "$H" ]; then
 fi
 vrat() { [ ! -d "$Z" ] || [ ! -d "$H" ] || cp -a "$Z/." "$H/"; }
 trap vrat EXIT
-make -j"$(nproc)" WANT_WIN_TTY=1 WANT_WIN_CURSES=1 PREFIX="$D/hra" VARDIR="$H" HACKDIR="$H" SHELLDIR="$D/hra/bin" install >"$D/build.log" 2>&1 || { tail -20 "$D/build.log"; exit 1; }
+# hacklib a makedefs najprv: pri paralelnom zostavení od nuly by hacklib.a vznikala dvakrát naraz a zostavenie by občas zlyhalo
+{ make -C src WANT_WIN_TTY=1 WANT_WIN_CURSES=1 hacklib.a && make -C util WANT_WIN_TTY=1 WANT_WIN_CURSES=1 makedefs; } >"$D/build.log" 2>&1 || { tail -20 "$D/build.log"; exit 1; }
+make -j"$(nproc)" WANT_WIN_TTY=1 WANT_WIN_CURSES=1 PREFIX="$D/hra" VARDIR="$H" HACKDIR="$H" SHELLDIR="$D/hra/bin" install >>"$D/build.log" 2>&1 || { tail -20 "$D/build.log"; exit 1; }
 grep -E 'warning' "$D/build.log" | grep -v '^cc' || true
 sed -i 's/^WIZARDS=.*/WIZARDS=*/' "$H/sysconf"   # súkromná inštalácia: ladiaci režim (-D) smie každý
 # pohodlné ovládanie: predvoľby, ktoré prebije ~/.nethackrc aj NETHACKOPTIONS

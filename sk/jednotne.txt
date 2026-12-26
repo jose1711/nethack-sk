@@ -45,3 +45,4 @@ morning star=>palcát=>ostnatá hviezda
 jellyfish=>(?<!morská )(?<!morskej )(?<!morskú )(?<!morskou )(?<!morské )(?<!morských )medúz=>morská medúza
 touchstone=>skúšobn=>prubiarsky kameň
 conduct=>správani|zásad|obmedzen=>dobrovoľné výzvy
+zombie=>zombi[aiuí]=>zombie (nesklonné, ženský rod)

@@ -37,7 +37,7 @@ keď dosiahneš hodnosť, ktorá znie %R."
 #8
 "Na mňa sú tvoje sily prislabé, %c."
 #9
-"Pre vlastné potešenie ťa dám premeniť na zombiu!"
+"Pre vlastné potešenie ťa dám premeniť na zombie!"
 #10
 "Zúfaj, %r.  %d ti nepomôže."
 #11

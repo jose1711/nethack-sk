@@ -6,5 +6,5 @@ for _,n in ipairs{"uncursed lenses","blessed potion of healing","uncursed tin of
   local ok,o = pcall(obj.new, n)
   if ok and o then local d = o:doname(true); add(n .. " => " .. d); f("You hit %s.", d); f("You begin bashing monsters with %s.", d); f("%s is locked.", d) end
 end
-local M = {"{f}veľká mačka","{m}divoký šakal","{m}kráľ škriatkov","{n}malé mláďa krokodíla","{m}ľudský zombi"}
+local M = {"{f}veľká mačka","{m}divoký šakal","{m}kráľ škriatkov","{n}malé mláďa krokodíla","{f}ľudská zombie"}
 nh.text(table.concat(t, "\n"))
